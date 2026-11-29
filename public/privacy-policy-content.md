@@ -1,5 +1,5 @@
 # PRIVACY POLICY
-Last updated November 19, 2026
+Last updated November 29, 2026
 
 This Privacy Notice for 10D Labs LLC ("we," "us," or "our"), describes how and why we might access, collect, store, use, and/or share ("process") your personal information when you use our services ("Services"), including when you:
 - Visit our website at https://forgetrainer.ai or any website of ours that links to this Privacy Notice
@@ -131,6 +131,8 @@ The App does not read any other Apple Health data, such as calories, workout rou
 
 **Turning it off.** You can turn off Apple Health in the App's settings or change the App's permissions in the Health app at any time. This stops new data moving between the App and Apple Health. Workouts and weights the App already saved to Apple Health stay there until you delete them in the Health app. Data already imported stays in your account: you can delete weights in the App, and step counts, body fat percentage, lean body mass, sleep, resting heart rate, workout heart rate, and workouts from other apps are deleted with your account.
 
+**Apple Health and your trainer.** Apple Health is off until you turn it on. When it is on, your trainer reads your sleep, heart rate and steps to coach you. Forge saves and sends to the AI providers listed in "When and With Whom Do We Share Your Personal Information?" below: each day's total sleep, each day's resting heart rate, daily step totals, body weight, body fat percentage, lean body mass, a short summary of workouts you log in other apps or on an Apple Watch (kind, start time, minutes and distance), and the average heart rate of each Forge workout. Bed and wake times, sleep stages, single heart rate readings, routes and calories never leave your phone. Health data is never used for advertising, never sold, and never sent to PostHog, Meta or any analytics or advertising service. Turn Apple Health off in Forge's Profile at any time to stop it. You can delete weights in the App, and deleting your account deletes the other Health data Forge saved.
+
 ### Information received from third parties
 
 *In Short: We may receive limited information from third-party services you use to interact with us.*
@@ -143,7 +145,7 @@ We may receive personal information about you from third parties, including:
 
 ### Information automatically collected
 
-*In Short: Some information -- such as your device information, usage data, and interaction recordings -- is collected automatically when you use our Services.*
+*In Short: Some information -- such as your device information and usage data -- is collected automatically when you use our Services.*
 
 We automatically collect certain information when you visit, use, or navigate our Services. This information does not reveal your specific identity but may include device and usage information, such as:
 - Device identifiers (such as your device ID, app instance ID, and advertising identifier)
@@ -151,13 +153,12 @@ We automatically collect certain information when you visit, use, or navigate ou
 - Usage data (such as features used, actions taken, screens visited, and time spent in the app)
 - Advertising data (such as app install attribution, in-app events, and ad interaction data collected through third-party advertising SDKs)
 - Approximate location (such as the city or region derived from your IP address by our analytics and advertising attribution providers). Device location is used only for gym search and for runs you record, as described in "Device location and calendar" above.
-- Session recordings and touch interaction data (we may record how you interact with the App, including screen views and touch gestures, to understand usage patterns and improve the product)
 - Push notification tokens (to send you notifications if you have enabled them)
 - App version and update information
 
 This information is primarily needed to maintain the security and operation of our Services, and for our internal analytics and reporting purposes.
 
-**Session Recordings.** We use product analytics tools that may record your interactions with the App, including the screens you view and how you navigate the interface. These recordings help us understand how users interact with the App and identify areas for improvement. Session recordings may capture information displayed on screen, including health and fitness data. We use these tools to improve our Services, not to identify or track individual users.
+**Session Recordings.** Session recording is turned off in the App. We will update this policy before we turn it on.
 
 All personal information that you provide to us must be true, complete, and accurate, and you must notify us of any changes to such personal information.
 
@@ -175,7 +176,7 @@ We process your personal information for a variety of reasons, depending on how 
 - **To track your outdoor runs.** If you record a run, we use your device's location during the run to measure distance and pace, draw your route, and save the run to your workout history.
 - **To facilitate account creation and authentication and otherwise manage user accounts.** We may process your information so you can create and log in to your account, as well as keep your account in working order.
 - **To manage subscriptions and AI usage.** We process information about your subscription status and track your AI feature usage to manage access to Services features and enforce usage limits.
-- **To improve our Services through analytics.** We process usage data, interaction patterns, and session recordings to understand how users engage with the App, identify issues, and improve the user experience.
+- **To improve our Services through analytics.** We process usage data and interaction patterns to understand how users engage with the App, identify issues, and improve the user experience.
 - **To monitor, debug, and maintain service quality.** Authorized team members may review user interactions with AI features, including conversation content and related usage data, to identify and resolve technical issues, monitor AI safety and response quality, and improve the Services. This access is limited to personnel with a legitimate need, subject to internal access controls, and conducted solely for service operation and improvement purposes.
 - **To process feedback and support requests.** We process feedback submissions, including any screenshots you provide, to investigate issues and improve the Services.
 - **To request feedback.** We may process your information when necessary to request feedback and to contact you about your use of our Services.
@@ -211,7 +212,7 @@ The General Data Protection Regulation (GDPR) and UK GDPR require us to explain 
 - **Legitimate Interests.** We may process your information when we believe it is reasonably necessary to achieve our legitimate business interests and those interests do not outweigh your interests and fundamental rights and freedoms. For example, we may process your personal information for some of the purposes described in order to:
   - Send users information about special offers and discounts on our products and services
   - Understand how our users use our products and services so we can improve user experience
-  - Analyze usage patterns and session recordings to improve the App
+  - Analyze usage patterns to improve the App
   - Review AI coaching interactions to debug technical issues, monitor AI safety, and maintain service quality
 - **Legal Obligations.** We may process your information where we believe it is necessary for compliance with our legal obligations, such as to cooperate with a law enforcement body or regulatory agency, exercise or defend our legal rights, or disclose your information as evidence in litigation in which we are involved.
 - **Vital Interests.** We may process your information where we believe it is necessary to protect your vital interests or the vital interests of a third party, such as situations involving potential threats to the safety of any person.
@@ -245,7 +246,7 @@ We may need to share your personal information in the following situations:
 **Third-Party Service Providers.** We share your information with the following categories of third-party service providers to perform services on our behalf:
 
 - **AI and machine learning service providers** that process your data to generate workout plans, coaching responses, progress analysis, and other AI-powered features. This includes providers of language model inference, text embedding, AI workflow orchestration, and AI system monitoring and observability. Relevant portions of your profile, fitness data, conversation history, and workout performance may be shared with these providers to deliver our AI coaching features.
-- **Analytics and product improvement providers** that help us understand how our Services are used, including providers of usage analytics, session recording, and interaction analysis. We do not send your location, ZIP code, saved gym, or run routes to these providers.
+- **Analytics and product improvement providers** that help us understand how our Services are used, including providers of usage analytics, interaction analysis, and crash reporting. We do not send your location, ZIP code, saved gym, or run routes to these providers.
 - **Subscription and payment management providers** that manage your subscription status, billing periods, and entitlement verification. These providers receive your user identifier and subscription status but do not receive your credit card or payment information, which is handled directly by Apple or Google.
 - **Paywall and feature management providers** that manage access to premium features based on your subscription status
 - **Cloud infrastructure and database providers** that host, store, and process your data securely, including your account information, workout data, AI coaching profiles, and conversation history
@@ -259,6 +260,10 @@ We may need to share your personal information in the following situations:
 These service providers have access to your personal information only to perform specific tasks on our behalf and are obligated not to disclose or use it for any other purpose, except for advertising and attribution providers which may use data as described in their own privacy policies. We do not sell your personal information to any third party.
 
 **Apple Health Data.** We do not share Apple Health data with advertising or analytics providers or use it for advertising, marketing, or data mining. Apple Health data stored in your account is processed only by the providers that store your account and deliver your coaching (cloud infrastructure, database, and AI service providers), like data you enter yourself.
+
+**AI Providers.** Forge's AI trainer runs on our own servers. To write each reply, plan or workout review, our servers send the trainer's prompt to AI model providers. The prompt can include your profile, goals, injuries, training plan, workout history, chat messages, what the trainer remembers about you, and, if you turn on Apple Health, the Health data listed in "Apple Health (iPhone)" above. These providers receive it: OpenRouter, which routes each request to the model; xAI (Grok), the trainer's main model, which also turns voice messages into text; Anthropic (Claude), a backup model when Grok is unavailable, which also tidies the trainer's saved memories each night; Z.ai (GLM), which decides what the trainer remembers and summarizes long chats; and OpenAI, which turns memories and exercise searches into search data (embeddings) and does not run the trainer. They process the data only to give you the service. Their privacy policies: [OpenRouter](https://openrouter.ai/privacy), [xAI](https://x.ai/legal/privacy-policy), [Anthropic](https://www.anthropic.com/legal/privacy), [Z.ai](https://docs.z.ai/legal-agreement/privacy-policy), [OpenAI](https://openai.com/policies/privacy-policy).
+
+**Analytics and Crash Reports.** We use PostHog to see how the App is used: taps, screens and results, tied to your account ID. PostHog never receives your chat messages, the trainer's prompts or replies, or any health data. We use Sentry to collect crash and error reports, which include device details, your account ID and email.
 
 **AI Service Provider Data Practices.** When your data is processed by third-party AI service providers to deliver our coaching features, it is subject to those providers' data handling practices. We select providers whose terms prohibit the use of customer data for training their AI models. We do not train our own AI models on your personal data, and we do not intentionally provide your data to any third party for the purpose of training general-purpose AI models.
 
@@ -368,7 +373,7 @@ The table below shows the categories of personal information we have collected i
 | E. Biometric information | Fingerprints and voiceprints | NO |
 | F. Internet or other similar network activity | Browsing history, search history, online behavior, interest data, and interactions with our and other websites, applications, systems, and advertisements | YES |
 | G. Geolocation data | Approximate location, such as the city or region derived from your IP address by our analytics and advertising attribution providers; device location used to search for gyms (not stored); the gym you save as a training location; and the precise routes of outdoor runs you record | YES |
-| H. Audio, electronic, sensory, or similar information | Images, session recordings of app interactions, and audio recordings created in connection with our business activities | YES |
+| H. Audio, electronic, sensory, or similar information | Images and audio recordings created in connection with our business activities | YES |
 | I. Professional or employment-related information | Business contact details in order to provide you our Services at a business level or job title, work history, and professional qualifications if you apply for a job with us | NO |
 | J. Education Information | Student records and directory information | NO |
 | K. Inferences drawn from collected personal information | Inferences drawn from any of the collected personal information listed above to create a profile or summary about, for example, an individual's preferences, characteristics, fitness patterns, and coaching needs. This includes AI-generated coaching profiles, progress analysis, and behavioral insights. | YES |
@@ -387,7 +392,7 @@ We will use and retain the collected personal information as needed to provide t
 - Category D - As long as the user has an account with us, plus any period required for tax and legal compliance
 - Category F - As long as the user has an account with us
 - Category G - IP-based location retained by our analytics and advertising attribution providers in accordance with their retention policies; device location and ZIP codes used for gym search are not stored by us; saved gyms and run routes kept as long as the user has an account with us
-- Category H - Session recordings retained for up to 90 days; profile pictures retained as long as the user has an account
+- Category H - Profile pictures retained as long as the user has an account
 - Category K - As long as the user has an account with us; AI-derived profiles deleted upon account deletion
 - Category L - As long as the user has an account with us
 
