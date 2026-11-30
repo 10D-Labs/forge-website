@@ -5,7 +5,6 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
-import ThemeToggle from "./ThemeToggle";
 
 const links = [
   { href: "/#how-it-works", label: "The app" },
@@ -36,7 +35,6 @@ export default function Header() {
         </nav>
         <div className="header-actions">
           <a href="/download" className="forge-button header-download" onClick={() => setIsOpen(false)}>Get Forge</a>
-          <span className="desktop-theme"><ThemeToggle /></span>
           <button ref={toggle} className="menu-toggle" aria-label={isOpen ? "Close menu" : "Open menu"} aria-expanded={isOpen} aria-controls={isOpen ? "mobile-navigation" : undefined} onClick={() => setIsOpen(!isOpen)}>
             {isOpen ? <X /> : <Menu />}
           </button>
@@ -44,7 +42,6 @@ export default function Header() {
       </div>
       {isOpen && <nav id="mobile-navigation" className="mobile-nav site-width" aria-label="Mobile navigation">
         {links.map(({ href, label }) => <Link key={href} href={href} onClick={() => setIsOpen(false)}>{label}</Link>)}
-        <div className="mobile-theme"><span>Appearance</span><ThemeToggle /></div>
       </nav>}
     </header>
   );

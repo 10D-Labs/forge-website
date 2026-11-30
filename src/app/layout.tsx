@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import { Barlow, Barlow_Condensed } from "next/font/google";
-import { ThemeProvider } from "next-themes";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -84,18 +83,16 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" suppressHydrationWarning className={`${barlow.variable} ${barlowCondensed.variable}`}>
+    <html lang="en" className={`dark ${barlow.variable} ${barlowCondensed.variable}`} style={{ colorScheme: "dark" }}>
       <body className={barlow.className}>
-        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem>
-          <TooltipProvider>
-            <Toaster />
-            <Sonner />
-            <Header />
-            <div id="main-content" tabIndex={-1}>{children}</div>
-            <Footer />
-            <CookieConsentWrapper />
-          </TooltipProvider>
-        </ThemeProvider>
+        <TooltipProvider>
+          <Toaster />
+          <Sonner />
+          <Header />
+          <div id="main-content" tabIndex={-1}>{children}</div>
+          <Footer />
+          <CookieConsentWrapper />
+        </TooltipProvider>
         <Analytics />
         <SpeedInsights />
         <PostHogAnalytics />
