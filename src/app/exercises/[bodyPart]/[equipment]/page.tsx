@@ -294,12 +294,12 @@ export default async function ComboPage({ params }: ComboPageProps) {
             Get a personalized {BODY_PART_SINGULAR[bodyPart]} workout plan using{" "}
             {EQUIPMENT_DESC_TEXT[equipment]}. Our AI trainers design programs for your specific goals.
           </p>
-          <Link
+          <a
             href="/download"
             className="inline-flex items-center justify-center px-8 py-3 font-barlow-condensed font-bold uppercase tracking-wide text-primary-foreground rounded-[14px] bg-primary border border-primary hover:bg-forge-orange-dark transition-colors"
           >
             <span>Download Forge</span>
-          </Link>
+          </a>
         </div>
       </section>
     </div>

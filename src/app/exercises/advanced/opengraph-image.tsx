@@ -1,3 +1,4 @@
+export const dynamic = "force-static";
 import { getExercisesByDifficulty } from "@/lib/exercises";
 import { generateHubOGImage } from "@/lib/og-hub-template";
 import { OG_WIDTH, OG_HEIGHT, ogImageConfig } from "@/lib/og-utils";

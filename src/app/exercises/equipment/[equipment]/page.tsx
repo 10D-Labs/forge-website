@@ -224,12 +224,12 @@ export default async function EquipmentPage({ params }: EquipmentPageProps) {
             equipment. Tell us what you have, and we'll build the perfect
             program.
           </p>
-          <Link
+          <a
             href="/download"
             className="inline-flex items-center justify-center px-8 py-3 font-barlow-condensed font-bold uppercase tracking-wide text-primary-foreground rounded-[14px] bg-primary border border-primary hover:bg-forge-orange-dark transition-colors"
           >
             <span>Download Forge</span>
-          </Link>
+          </a>
         </div>
       </section>
     </div>

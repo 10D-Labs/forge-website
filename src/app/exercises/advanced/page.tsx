@@ -117,12 +117,12 @@ export default function AdvancedExercisesPage() {
             Our AI trainers can help you program these advanced movements
             safely and effectively. Get a plan that matches your ambition.
           </p>
-          <Link
+          <a
             href="/download"
             className="inline-flex items-center justify-center px-8 py-3 font-barlow-condensed font-bold uppercase tracking-wide text-primary-foreground rounded-[14px] bg-primary border border-primary hover:bg-forge-orange-dark transition-colors"
           >
             <span>Download Forge</span>
-          </Link>
+          </a>
         </div>
       </section>
     </div>

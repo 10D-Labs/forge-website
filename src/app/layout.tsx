@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import { Barlow, Barlow_Condensed } from "next/font/google";
-import { Analytics } from "@vercel/analytics/next";
-import { SpeedInsights } from "@vercel/speed-insights/next";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
@@ -93,8 +91,6 @@ export default function RootLayout({
           <Footer />
           <CookieConsentWrapper />
         </TooltipProvider>
-        <Analytics />
-        <SpeedInsights />
         <PostHogAnalytics />
 
         {/* Google Ads tag (gtag.js) with Consent Mode v2 */}

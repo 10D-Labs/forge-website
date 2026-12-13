@@ -1,3 +1,5 @@
+export const dynamic = "force-static";
+export { generateStaticParams } from "./page";
 import { getExercisesByTarget } from "@/lib/exercises";
 import { generateHubOGImage } from "@/lib/og-hub-template";
 import { OG_WIDTH, OG_HEIGHT, ogImageConfig } from "@/lib/og-utils";

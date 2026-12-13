@@ -6,7 +6,10 @@ const exerciseRedirects = JSON.parse(readFileSync(new URL("./src/data/exercise-r
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: "export",
+  trailingSlash: false,
   images: {
+    unoptimized: true,
     qualities: [75, 90],
     // Allow images from current domains if needed
     remotePatterns: [],
@@ -17,17 +20,7 @@ const nextConfig = {
     optimizePackageImports: ["lucide-react", "framer-motion"],
   },
 
-  // Rewrite markdown files for AI crawlers
-  async rewrites() {
-    return [];
-  },
 
-  async redirects() {
-    return [
-      { source: "/markdown/about.md", destination: "/markdown/home.md", permanent: true },
-      ...exerciseRedirects.map(({ source, destination }) => ({ source, destination, permanent: true })),
-    ];
-  },
 };
 
 export default nextConfig;

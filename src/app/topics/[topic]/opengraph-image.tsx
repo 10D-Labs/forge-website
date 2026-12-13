@@ -1,3 +1,5 @@
+export const dynamic = "force-static";
+export { generateStaticParams } from "./page";
 import { ImageResponse } from "next/og";
 import { getTopicBySlug } from "@/content/topics";
 import { blogPosts } from "@/content/blog";
