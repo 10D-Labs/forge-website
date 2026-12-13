@@ -1,0 +1,9 @@
+# Cloudflare Pages: share images are written without a file extension, so set their type.
+/opengraph-image
+  Content-Type: image/png
+/:a/opengraph-image
+  Content-Type: image/png
+/:a/:b/opengraph-image
+  Content-Type: image/png
+/:a/:b/:c/opengraph-image
+  Content-Type: image/png
