@@ -9,7 +9,6 @@ import { Menu, X } from "lucide-react";
 const links = [
   { href: "/#how-it-works", label: "The app" },
   { href: "/#trainers", label: "Your coaches" },
-  { href: "/exercises", label: "Exercises" },
   { href: "/tools", label: "Free tools" },
   { href: "/blog", label: "Blog" },
 ];

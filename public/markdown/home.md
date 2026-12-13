@@ -59,7 +59,6 @@ Forge Trainer: Gym & Strength is available on iPhone and Android. Use the App St
 
 ## Explore Forge
 
-- [Exercise library](https://forgetrainer.ai/exercises)
 - [Free workout calculators](https://forgetrainer.ai/tools)
 - [Blog](https://forgetrainer.ai/blog)
 - [Workout app comparisons](https://forgetrainer.ai/compare)

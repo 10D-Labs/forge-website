@@ -38,7 +38,6 @@ Choose your coach in the Forge app. You can switch coaches in the app.
 
 ## Explore Forge
 
-- [Exercise library](https://forgetrainer.ai/exercises)
 - [Free workout calculators](https://forgetrainer.ai/tools)
 - [Training journal](https://forgetrainer.ai/blog)
 - [Workout app comparisons](https://forgetrainer.ai/compare)

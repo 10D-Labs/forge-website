@@ -6,7 +6,6 @@ User-agent: *
 Allow: /
 Disallow: /api/
 Disallow: /*.json$
-Disallow: /exercises/videos/
 
 # Google
 User-agent: Googlebot
@@ -50,7 +49,6 @@ Allow: /
 
 # Sitemap location
 Sitemap: https://forgetrainer.ai/sitemap.xml
-Sitemap: https://forgetrainer.ai/sitemap-images.xml
 
 # LLMs.txt - AI instruction files
 # See https://llmstxt.org for specification

@@ -90,9 +90,8 @@ export default function HomePage() {
 
     <section className="resources-section section-space" aria-labelledby="resources-heading">
       <div className="site-width resources-layout">
-        <div><p className="eyebrow"><span>03</span> Keep learning</p><h2 id="resources-heading">A little knowledge.<br />A better session.</h2><p>Explore the exercise library or work out your next lifting target. These resources are free to use.</p></div>
+        <div><p className="eyebrow"><span>03</span> Keep learning</p><h2 id="resources-heading">A little knowledge.<br />A better session.</h2><p>Work out your next lifting target or read up on your training. These resources are free to use.</p></div>
         <div className="resource-links">
-          <Link href="/exercises"><span><small>Learn the movement</small>Exercise library</span><ArrowRight aria-hidden="true" /></Link>
           <Link href="/tools"><span><small>Do the numbers</small>Workout calculators</span><ArrowRight aria-hidden="true" /></Link>
           <Link href="/blog"><span><small>Understand your training</small>Blog</span><ArrowRight aria-hidden="true" /></Link>
         </div>

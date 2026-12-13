@@ -200,7 +200,7 @@ Each exercise entry includes:
 - Equipment required
 - Form tips and common mistakes to avoid
 
-Browse at: https://forgetrainer.ai/exercises
+Available inside the Forge app.
 
 ---
 
