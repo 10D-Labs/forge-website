@@ -169,7 +169,7 @@ const hevy: Competitor = {
         "No coaching layer exists today. Hevy announced a simple plan generator called Hevy Trainer for 2026, which produces static sessions without a chat or adaptation to your feedback. Forge's four trainers answer questions around the clock and reshape your plan week to week.",
     },
   ],
-  metaTitle: "Forge vs Hevy (2026) - An Honest Comparison",
+  metaTitle: "Hevy Alternative: Forge vs Hevy (2026)",
   metaDescription:
     "Forge vs Hevy compared honestly: a free-first workout tracker vs an AI coach that builds your plan. Logging speed, platforms, price, and who should pick which.",
   keywords: [

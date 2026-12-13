@@ -175,7 +175,7 @@ const freeletics: Competitor = {
         "Freeletics sells a separate Nutrition Coach add-on. Forge is workout-only by design and puts its entire effort into training, logging, and coaching.",
     },
   ],
-  metaTitle: "Forge vs Freeletics (2026) - An Honest Comparison",
+  metaTitle: "Freeletics Alternative: Forge vs Freeletics (2026)",
   metaDescription:
     "Forge vs Freeletics compared honestly: bodyweight HIIT and audio coaching vs real strength training with a trainer you can message. Prices, rows, verdict.",
   keywords: [

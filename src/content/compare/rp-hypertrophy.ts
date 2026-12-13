@@ -169,7 +169,7 @@ const rpHypertrophy: Competitor = {
         "RP adapts deeper for hypertrophy. Its mesocycle logic and volume landmarks come from published bodybuilding methods, and Forge has no equivalent to that specialization. Forge adapts across your broader progress and feedback, and adds a coach you can talk to about every adjustment.",
     },
   ],
-  metaTitle: "Forge vs RP Hypertrophy (2026) - An Honest Comparison",
+  metaTitle: "RP Hypertrophy Alternative: Forge vs RP Hypertrophy (2026)",
   metaDescription:
     "Forge vs RP Hypertrophy App compared honestly: mesocycle periodization vs an AI coach with 24/7 chat. $59.99 vs $299.99 a year. See who wins each row.",
   keywords: [

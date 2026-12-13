@@ -169,7 +169,7 @@ const boostcamp: Competitor = {
         "There is no importer, so your Boostcamp history stays put. Start the 7-day trial, log a week of training in Forge, and compare how it feels to have the plan respond to you.",
     },
   ],
-  metaTitle: "Forge vs Boostcamp (2026) - An Honest Comparison",
+  metaTitle: "Boostcamp Alternative: Forge vs Boostcamp (2026)",
   metaDescription:
     "Forge vs Boostcamp compared honestly: a free library of 11,000 strength programs vs an adaptive AI coach. Same $59.99 a year. See what each one buys.",
   keywords: [

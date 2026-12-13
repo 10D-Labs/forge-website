@@ -175,7 +175,7 @@ const juggernautai: Competitor = {
         "The Powerbuilding mode covers hypertrophy alongside strength, which widens the scope some. Cardio, mobility, and general fitness sit outside the app's interest. Forge builds plans for any goal and adjusts them from your feedback.",
     },
   ],
-  metaTitle: "Forge vs JuggernautAI (2026) - An Honest Comparison",
+  metaTitle: "JuggernautAI Alternative: Forge vs JuggernautAI (2026)",
   metaDescription:
     "Forge vs JuggernautAI compared honestly: elite powerlifting programming vs a coach for every goal, at $59.99 vs $349.99 a year. See who wins each row.",
   keywords: [

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { getAllPosts } from "@/lib/blog";
 import StructuredData from "@/components/StructuredData";
 import { topics } from "@/content/topics";
+import { ToolCTA } from "@/components/tools/ToolParts";
 
 export const metadata: Metadata = {
   title: "Forge Fitness Blog - Training Tips, Workouts & Guidance",
@@ -131,6 +132,13 @@ export default function BlogPage() {
             </div>
           </div>
         </section>
+
+        <ToolCTA
+          headline="Reading is done."
+          headlineAccent="Go train."
+          subline="Your AI trainer builds the plan, adapts it as you log workouts, and answers your questions any time."
+          utmContent="blog-index"
+        />
       </main>
     </div>
   );

@@ -175,7 +175,7 @@ const strong: Competitor = {
         "Strong hands a beginner an empty logbook and no guidance, which is why its fans are lifters who already follow a program. Forge starts a beginner with a plan and a trainer who explains every choice along the way.",
     },
   ],
-  metaTitle: "Forge vs Strong (2026) - An Honest Comparison",
+  metaTitle: "Strong Alternative: Forge vs Strong (2026)",
   metaDescription:
     "Forge vs Strong compared honestly: the fastest gym logbook vs an adaptive AI trainer. Logging, Apple Watch, lifetime pricing, and who each app is built for.",
   keywords: [

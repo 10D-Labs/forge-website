@@ -163,7 +163,7 @@ const drMuscle: Competitor = {
         "Nothing imports automatically, so your logged history stays behind. Start Forge's trial, train a normal week, and let the plan calibrate from your fresh numbers before you cancel anything.",
     },
   ],
-  metaTitle: "Forge vs Dr. Muscle (2026) - An Honest Comparison",
+  metaTitle: "Dr. Muscle Alternative: Forge vs Dr. Muscle (2026)",
   metaDescription:
     "Forge vs Dr. Muscle compared honestly: research-grade periodization vs coaching personality, and $59.99 vs $399.99 a year. See who wins each row.",
   keywords: [

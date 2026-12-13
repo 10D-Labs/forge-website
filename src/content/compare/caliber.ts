@@ -169,7 +169,7 @@ const caliber: Competitor = {
         "For programming and questions, mostly yes, and at a tenth of Premium's price. For watching your bar path on video and catching the form break you did not feel, no. That gap is the honest reason to pay Caliber's rate.",
     },
   ],
-  metaTitle: "Forge vs Caliber (2026) - An Honest Comparison",
+  metaTitle: "Caliber Alternative: Forge vs Caliber (2026)",
   metaDescription:
     "Forge vs Caliber compared honestly: AI coaching at $19.99/mo vs human coaches from $19 to $200+/mo, plus the best free tier in the category. See each row.",
   keywords: [

@@ -175,7 +175,7 @@ const zing: Competitor = {
         "There is no importer, so your Zing history stays in Zing. Set up your Forge plan, tell your trainer your current numbers in chat, and log your first week. The plan adapts from there.",
     },
   ],
-  metaTitle: "Forge vs Zing (2026) - An Honest Comparison",
+  metaTitle: "Zing Alternative: Forge vs Zing (2026)",
   metaDescription:
     "Forge vs Zing compared honestly: camera form checks and body scans vs 24/7 trainer chat, billing transparency, Android parity, and price. See who wins each row.",
   keywords: [

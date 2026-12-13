@@ -175,7 +175,7 @@ const ladder: Competitor = {
         "Ladder assumes you can move under a bar already. The video demos help, though nothing watches your form or answers mid-set panic. Forge's trainer chat lets a beginner ask anything at any hour, and Maya exists precisely for people who find the gym intimidating. New lifters tend to last longer with a trainer who talks back.",
     },
   ],
-  metaTitle: "Forge vs Ladder (2026) - An Honest Comparison",
+  metaTitle: "Ladder Alternative: Forge vs Ladder (2026)",
   metaDescription:
     "Forge vs Ladder compared honestly: human coaches vs an adaptive AI trainer, team programming vs personal plans, nutrition, and price. $59.99 vs $179.99 a year.",
   keywords: [

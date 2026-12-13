@@ -8,6 +8,7 @@ import { getAllPosts, getPostBySlug, getRelatedPosts, getRelatedExercisesForPost
 import { slugify } from "@/lib/exercises";
 import StructuredData from "@/components/StructuredData";
 import { topics } from "@/content/topics";
+import { ToolCTA } from "@/components/tools/ToolParts";
 
 interface BlogPostPageProps {
   params: Promise<{ slug: string }>;
@@ -316,6 +317,13 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             </div>
           </div>
         </article>
+
+        <ToolCTA
+          headline="Put it to work."
+          headlineAccent="Train with Forge."
+          subline="Your AI trainer builds the plan, adapts it as you log workouts, and answers your questions any time."
+          utmContent={`blog-${post.slug}`}
+        />
       </main>
     </div>
   );

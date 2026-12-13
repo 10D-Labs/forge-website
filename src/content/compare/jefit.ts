@@ -175,7 +175,7 @@ const jefit: Competitor = {
         "There is no importer, so your JEFIT history stays in JEFIT. Set up your plan in Forge, log the next week of training there, and let it learn your numbers from fresh data.",
     },
   ],
-  metaTitle: "Forge vs JEFIT (2026) - An Honest Comparison",
+  metaTitle: "JEFIT Alternative: Forge vs JEFIT (2026)",
   metaDescription:
     "Forge vs JEFIT compared honestly: an adaptive AI coach vs a 1,400-exercise logbook, free tier, watch apps, and price. $59.99 vs $69.99 a year.",
   keywords: [

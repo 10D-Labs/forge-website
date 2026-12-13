@@ -9,6 +9,7 @@ import { getTopicBySlug, topics } from "@/content/topics";
 import { blogPosts } from "@/content/blog";
 import { staggerContainer, fadeInUp } from "@/lib/animations";
 import { Calendar } from "lucide-react";
+import { ToolCTA } from "@/components/tools/ToolParts";
 
 interface TopicPageContentProps {
   topicSlug: string;
@@ -127,6 +128,13 @@ export default function TopicPageContent({ topicSlug }: TopicPageContentProps) {
             </div>
           </div>
         </section>
+
+        <ToolCTA
+          headline="Reading is done."
+          headlineAccent="Go train."
+          subline="Your AI trainer builds the plan, adapts it as you log workouts, and answers your questions any time."
+          utmContent={`topic-${topic.slug}`}
+        />
       </main>
     </div>
   );

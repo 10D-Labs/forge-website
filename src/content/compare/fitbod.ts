@@ -169,7 +169,7 @@ const fitbod: Competitor = {
         "There is no importer, so your Fitbod history stays in Fitbod. Set up your plan in Forge, log your next week of training there, and let it learn your numbers from fresh data. A week of double-logging tells you more than a month of reading reviews.",
     },
   ],
-  metaTitle: "Forge vs Fitbod (2026) - An Honest Comparison",
+  metaTitle: "Fitbod Alternative: Forge vs Fitbod (2026)",
   metaDescription:
     "Forge vs Fitbod compared honestly: workout generation vs real coaching, exercise libraries, Apple Watch, and price. $59.99 vs $95.99 a year. See who wins each row.",
   keywords: [

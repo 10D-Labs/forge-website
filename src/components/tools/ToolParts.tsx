@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowRight, Calculator } from "lucide-react";
 import PageIntro from "@/components/PageIntro";
 import StoreLinks from "@/components/home/StoreLinks";
-import { pricing, pricingSummary } from "@/content/pricing";
+import { pricing } from "@/content/pricing";
 import { tools, type ToolEntry } from "@/content/tools";
 
 interface ToolHeroProps {
@@ -49,7 +49,7 @@ export function ToolCTA({ headline, headlineAccent, subline, utmContent }: ToolC
   return <section className="resource-cta section-space">
     <div className="site-width resource-cta-grid">
       <div><p className="eyebrow"><span className="status-dot" /> Your next workout</p><h2>{headline}<br /><span>{headlineAccent}</span></h2><p className="resource-cta-description">{subline}</p></div>
-      <div className="resource-cta-download"><p>{pricing.trialDays}-day free trial.</p><StoreLinks placement={utmContent} /><small>{pricingSummary}</small></div>
+      <div className="resource-cta-download"><p>{pricing.trialDays}-day free trial.</p><StoreLinks placement={utmContent} /></div>
     </div>
   </section>;
 }

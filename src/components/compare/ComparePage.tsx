@@ -54,7 +54,7 @@ export default function ComparePage({ competitor }: { competitor: Competitor }) 
       <StructuredData type="faq" questions={competitor.faqs} />
 
       <main className="resource-page">
-        <PageIntro eyebrow="Workout app comparison" title="Forge vs" accent={competitor.name} description={competitor.heroSubtitle} id="compare-heading" />
+        <PageIntro eyebrow={`${competitor.name} alternative`} title="Forge vs" accent={competitor.name} description={competitor.heroSubtitle} id="compare-heading" />
 
         {/* Verdict */}
         <section className="py-14 md:py-20 bg-surface-1 border-t border-border-subtle">
