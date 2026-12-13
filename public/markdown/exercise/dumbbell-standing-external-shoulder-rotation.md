@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A standing shoulder rotation with your upper arm held out at shoulder height, turning a dumbbell from pointing down to pointing up. It works the rear shoulder and the small muscles that rotate it. Intermediate shoulders exercise using dumbbell. Targets shoulders, also works rotator cuff, trapezius.
+A standing shoulder rotation with your upper arm held out at shoulder height, turning a dumbbell from pointing down to pointing up. It works the rear shoulder and the small muscles that rotate it. Intermediate shoulders exercise using dumbbell. Targets shoulders, also works rotator cuff, traps.
 
 - **Body Part:** Shoulders
 - **Equipment:** Dumbbell
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Rotator Cuff, Trapezius
+- **Secondary Muscles:** Rotator Cuff, Traps
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ As part of your shoulder warmup before any pressing or overhead work. They can a
 
 ### What muscles does the Dumbbell Standing External Shoulder Rotation work?
 
-The Dumbbell Standing External Shoulder Rotation primarily targets the shoulders, with secondary activation in the rotator cuff, trapezius. It's classified as a strength exercise for the shoulders.
+The Dumbbell Standing External Shoulder Rotation primarily targets the shoulders, with secondary activation in the rotator cuff, traps. It's classified as a strength exercise for the shoulders.
 
 ### Is the Dumbbell Standing External Shoulder Rotation good for beginners?
 

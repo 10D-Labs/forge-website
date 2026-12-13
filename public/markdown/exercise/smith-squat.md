@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A back squat in a Smith machine, with the bar across your upper back. It works the glutes, with help from the quads and hamstrings. Intermediate legs exercise using smith machine. Targets glutes, also works quadriceps, hamstrings, calves.
+A back squat in a Smith machine, with the bar across your upper back. It works the glutes, with help from the quads and hamstrings. Intermediate legs exercise using smith machine. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Smith Machine
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -49,7 +49,7 @@ Yes. Squatting to at least parallel with your feet slightly forward works the gl
 
 ### What muscles does the Smith Squat work?
 
-The Smith Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Smith Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Smith Squat good for beginners?
 

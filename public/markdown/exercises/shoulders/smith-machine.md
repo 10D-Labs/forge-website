@@ -12,7 +12,7 @@
 
 ### Beginner (3 exercises)
 
-- **Smith Rear Delt Row** — Target: Shoulders | Secondary: Trapezius, Rhomboids, Biceps
+- **Smith Rear Delt Row** — Target: Shoulders | Secondary: Traps, Rhomboids, Biceps
 - **Smith Seated Shoulder Press** — Target: Shoulders | Secondary: Triceps, Upper Back
 - **Smith Wide Grip Shoulder Press** — Target: Shoulders | Secondary: Triceps, Upper Back
 

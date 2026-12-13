@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A jumping drill where you switch your feet front to back in midair while your arms swing the opposite way. It raises your heart rate and works the legs. Intermediate cardio exercise using body weight. Targets cardiovascular, also works quadriceps, hamstrings, calves.
+A jumping drill where you switch your feet front to back in midair while your arms swing the opposite way. It raises your heart rate and works the legs. Intermediate cardio exercise using body weight. Targets cardiovascular, also works quads, hamstrings, calves.
 
 - **Body Part:** Cardio
 - **Equipment:** Body Weight
 - **Target Muscle:** Cardiovascular
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Cardio
 
@@ -48,7 +48,7 @@ No, Scissor Jumps cross the legs front to back in a scissors pattern, while jump
 
 ### What muscles does the Scissor Jumps work?
 
-The Scissor Jumps primarily targets the cardiovascular, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a cardio exercise for the cardio.
+The Scissor Jumps primarily targets the cardiovascular, with secondary activation in the quads, hamstrings, calves. It's classified as a cardio exercise for the cardio.
 
 ### Is the Scissor Jumps good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A one-arm raise out to the side while you hold a bench with your other hand for balance. It works the sides of the shoulders. Beginner shoulders exercise using dumbbell. Targets shoulders, also works trapezius, rotator cuff.
+A one-arm raise out to the side while you hold a bench with your other hand for balance. It works the sides of the shoulders. Beginner shoulders exercise using dumbbell. Targets shoulders, also works traps, rotator cuff.
 
 - **Body Part:** Shoulders
 - **Equipment:** Dumbbell
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Rotator Cuff
+- **Secondary Muscles:** Traps, Rotator Cuff
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Yes. The support makes it easier to maintain strict form and learn the Lateral R
 
 ### What muscles does the Dumbbell Single Arm Lateral Raise with Support work?
 
-The Dumbbell Single Arm Lateral Raise with Support primarily targets the shoulders, with secondary activation in the trapezius, rotator cuff. It's classified as a strength exercise for the shoulders.
+The Dumbbell Single Arm Lateral Raise with Support primarily targets the shoulders, with secondary activation in the traps, rotator cuff. It's classified as a strength exercise for the shoulders.
 
 ### Is the Dumbbell Single Arm Lateral Raise with Support good for beginners?
 

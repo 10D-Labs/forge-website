@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-Cardio on a fan bike, pedaling while you push and pull the handles, with the fan pushing back harder the faster you go. It works your heart and lungs and your whole body. Beginner cardio exercise using cardio machine. Targets cardiovascular, also works quadriceps, hamstrings, glutes, shoulders, arms.
+Cardio on a fan bike, pedaling while you push and pull the handles, with the fan pushing back harder the faster you go. It works your heart and lungs and your whole body. Beginner cardio exercise using cardio machine. Targets cardiovascular, also works quads, hamstrings, glutes, shoulders, arms.
 
 - **Body Part:** Cardio
 - **Equipment:** Cardio Machine
 - **Target Muscle:** Cardiovascular
-- **Secondary Muscles:** Quadriceps, Hamstrings, Glutes, Shoulders, Arms
+- **Secondary Muscles:** Quads, Hamstrings, Glutes, Shoulders, Arms
 - **Difficulty:** Beginner
 - **Category:** Cardio
 
@@ -49,7 +49,7 @@ It is considered one of the best tools for HIIT because the air resistance scale
 
 ### What muscles does the Assault Bike work?
 
-The Assault Bike primarily targets the cardiovascular, with secondary activation in the quadriceps, hamstrings, glutes, shoulders, arms. It's classified as a cardio exercise for the cardio.
+The Assault Bike primarily targets the cardiovascular, with secondary activation in the quads, hamstrings, glutes, shoulders, arms. It's classified as a cardio exercise for the cardio.
 
 ### Is the Assault Bike good for beginners?
 

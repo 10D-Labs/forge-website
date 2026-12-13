@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A seated pulldown, pulling a long bar from a high cable down to your upper chest. It works the lats, plus the biceps, upper back and backs of the shoulders. Beginner back exercise using cable. Targets lats, also works biceps, rhomboids, rear deltoids.
+A seated pulldown, pulling a long bar from a high cable down to your upper chest. It works the lats, plus the biceps, upper back and backs of the shoulders. Beginner back exercise using cable. Targets lats, also works biceps, rhomboids, rear delts.
 
 - **Body Part:** Back
 - **Equipment:** Cable
 - **Target Muscle:** Lats
-- **Secondary Muscles:** Biceps, Rhomboids, Rear Deltoids
+- **Secondary Muscles:** Biceps, Rhomboids, Rear Delts
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -45,7 +45,7 @@ Lat pulldowns work the same muscles and are excellent for building strength when
 
 ### What muscles does the Cable Lat Pulldown work?
 
-The Cable Lat Pulldown primarily targets the lats, with secondary activation in the biceps, rhomboids, rear deltoids. It's classified as a strength exercise for the back.
+The Cable Lat Pulldown primarily targets the lats, with secondary activation in the biceps, rhomboids, rear delts. It's classified as a strength exercise for the back.
 
 ### Is the Cable Lat Pulldown good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A kettlebell swung from between your legs up to rest at your shoulder, powered by a quick drive of the hips. It works the hamstrings, with the glutes, quads and calves helping. Intermediate legs exercise using kettlebell. Targets hamstrings, also works glutes, quadriceps, calves.
+A kettlebell swung from between your legs up to rest at your shoulder, powered by a quick drive of the hips. It works the hamstrings, with the glutes, quads and calves helping. Intermediate legs exercise using kettlebell. Targets hamstrings, also works glutes, quads, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Kettlebell
 - **Target Muscle:** Hamstrings
-- **Secondary Muscles:** Glutes, Quadriceps, Calves
+- **Secondary Muscles:** Glutes, Quads, Calves
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -45,7 +45,7 @@ Learn to insert your hand around the bell at the top rather than letting it flip
 
 ### What muscles does the Kettlebell Hang Clean work?
 
-The Kettlebell Hang Clean primarily targets the hamstrings, with secondary activation in the glutes, quadriceps, calves. It's classified as a strength exercise for the legs.
+The Kettlebell Hang Clean primarily targets the hamstrings, with secondary activation in the glutes, quads, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Kettlebell Hang Clean good for beginners?
 

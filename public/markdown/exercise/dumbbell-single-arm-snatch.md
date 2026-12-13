@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-An explosive move that lifts one dumbbell from the floor to overhead in one motion, driven by your hips and legs. It works the glutes, hamstrings and quads, plus the shoulders and abs. Advanced legs exercise using dumbbell. Targets glutes, also works hamstrings, quadriceps, core.
+An explosive move that lifts one dumbbell from the floor to overhead in one motion, driven by your hips and legs. It works the glutes, hamstrings and quads, plus the shoulders and abs. Advanced legs exercise using dumbbell. Targets glutes, also works hamstrings, quads, core.
 
 - **Body Part:** Legs
 - **Equipment:** Dumbbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Hamstrings, Quadriceps, Core
+- **Secondary Muscles:** Hamstrings, Quads, Core
 - **Difficulty:** Advanced
 - **Category:** Strength
 
@@ -49,7 +49,7 @@ Technically simpler because you don't need the same wrist flexibility or overhea
 
 ### What muscles does the Dumbbell Single Arm Snatch work?
 
-The Dumbbell Single Arm Snatch primarily targets the glutes, with secondary activation in the hamstrings, quadriceps, core. It's classified as a strength exercise for the legs.
+The Dumbbell Single Arm Snatch primarily targets the glutes, with secondary activation in the hamstrings, quads, core. It's classified as a strength exercise for the legs.
 
 ### Is the Dumbbell Single Arm Snatch good for beginners?
 

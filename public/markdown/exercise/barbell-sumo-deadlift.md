@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A deadlift with a wide stance and toes pointed out, lifting a barbell from the floor to standing. It works the glutes, with help from the hamstrings, quads and lower back. Intermediate legs exercise using barbell. Targets glutes, also works hamstrings, quadriceps, lower back.
+A deadlift with a wide stance and toes pointed out, lifting a barbell from the floor to standing. It works the glutes, with help from the hamstrings, quads and lower back. Intermediate legs exercise using barbell. Targets glutes, also works hamstrings, quads, lower back.
 
 - **Body Part:** Legs
 - **Equipment:** Barbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Hamstrings, Quadriceps, Lower Back
+- **Secondary Muscles:** Hamstrings, Quads, Lower Back
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Yes. Many lifters benefit from training both styles. Each strengthens different 
 
 ### What muscles does the Barbell Sumo Deadlift work?
 
-The Barbell Sumo Deadlift primarily targets the glutes, with secondary activation in the hamstrings, quadriceps, lower back. It's classified as a strength exercise for the legs.
+The Barbell Sumo Deadlift primarily targets the glutes, with secondary activation in the hamstrings, quads, lower back. It's classified as a strength exercise for the legs.
 
 ### Is the Barbell Sumo Deadlift good for beginners?
 

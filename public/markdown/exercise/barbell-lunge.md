@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A forward lunge with a barbell across your upper back, alternating legs. It works the glutes, plus the quads, hamstrings and calves. Intermediate legs exercise using barbell. Targets glutes, also works quadriceps, hamstrings, calves.
+A forward lunge with a barbell across your upper back, alternating legs. It works the glutes, plus the quads, hamstrings and calves. Intermediate legs exercise using barbell. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Barbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Lower until your back knee is about 1-2 inches from the ground and your front th
 
 ### What muscles does the Barbell Lunge work?
 
-The Barbell Lunge primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Barbell Lunge primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Barbell Lunge good for beginners?
 

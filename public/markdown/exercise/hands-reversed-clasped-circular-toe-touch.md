@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A standing stretch with your hands clasped overhead: fold down to touch your toes, then circle your arms back up. It works the glutes and stretches the backs of the legs. Beginner legs exercise using body weight. Targets glutes, also works hamstrings, quadriceps, calves.
+A standing stretch with your hands clasped overhead: fold down to touch your toes, then circle your arms back up. It works the glutes and stretches the backs of the legs. Beginner legs exercise using body weight. Targets glutes, also works hamstrings, quads, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Hamstrings, Quadriceps, Calves
+- **Secondary Muscles:** Hamstrings, Quads, Calves
 - **Difficulty:** Beginner
 - **Category:** Stretching
 
@@ -48,7 +48,7 @@ It works well as part of a cool-down routine or a dedicated mobility session. It
 
 ### What muscles does the Hands Reversed Clasped Circular Toe Touch work?
 
-The Hands Reversed Clasped Circular Toe Touch primarily targets the glutes, with secondary activation in the hamstrings, quadriceps, calves. It's classified as a stretching exercise for the legs.
+The Hands Reversed Clasped Circular Toe Touch primarily targets the glutes, with secondary activation in the hamstrings, quads, calves. It's classified as a stretching exercise for the legs.
 
 ### Is the Hands Reversed Clasped Circular Toe Touch good for beginners?
 

@@ -1,13 +1,13 @@
-# Stairmaster (Time)
+# Stairmaster
 
 ## Quick answer
 
-Cardio on a stair-climbing machine, stepping up moving stairs while you hold the handrails. It works your heart and lungs, plus your legs. Beginner cardio exercise using cardio machine. Targets cardiovascular, also works quadriceps, hamstrings, glutes, calves.
+Cardio on a stair-climbing machine, stepping up moving stairs while you hold the handrails. It works your heart and lungs, plus your legs. Beginner cardio exercise using cardio machine. Targets cardiovascular, also works quads, hamstrings, glutes, calves.
 
 - **Body Part:** Cardio
 - **Equipment:** Cardio Machine
 - **Target Muscle:** Cardiovascular
-- **Secondary Muscles:** Quadriceps, Hamstrings, Glutes, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Glutes, Calves
 - **Difficulty:** Beginner
 - **Category:** Cardio
 
@@ -19,7 +19,7 @@ Cardio on a stair-climbing machine, stepping up moving stairs while you hold the
 2. Step onto the stairs and rest your hands on the handrails for support.
 3. Climb one step at a time, stepping up with one foot and then the other.
 4. Stay upright and keep your abs tight.
-5. Keep going for the set time.
+5. Keep going for the set time or distance.
 
 ## Pro tips
 
@@ -47,13 +47,13 @@ For cardiovascular health and fat loss, 20-40 minutes at a moderate intensity is
 
 It provides moderate glute activation, especially when you drive through the whole foot and skip steps. For significant glute growth, combine it with resistance training exercises like squats and hip thrusts.
 
-### What muscles does the Stairmaster (Time) work?
+### What muscles does the Stairmaster work?
 
-The Stairmaster (Time) primarily targets the cardiovascular, with secondary activation in the quadriceps, hamstrings, glutes, calves. It's classified as a cardio exercise for the cardio.
+The Stairmaster primarily targets the cardiovascular, with secondary activation in the quads, hamstrings, glutes, calves. It's classified as a cardio exercise for the cardio.
 
-### Is the Stairmaster (Time) good for beginners?
+### Is the Stairmaster good for beginners?
 
-Yes, the Stairmaster (Time) is rated as a beginner-level exercise. It's a great starting point for building cardiovascular strength.
+Yes, the Stairmaster is rated as a beginner-level exercise. It's a great starting point for building cardiovascular strength.
 
 ## Related exercises
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A reverse fly done lying face down on an incline bench, so the bench holds your body still. It works the rear shoulders and the upper back. Intermediate shoulders exercise using dumbbell. Targets shoulders, also works trapezius, rhomboids.
+A reverse fly done lying face down on an incline bench, so the bench holds your body still. It works the rear shoulders and the upper back. Intermediate shoulders exercise using dumbbell. Targets shoulders, also works traps, rhomboids.
 
 - **Body Part:** Shoulders
 - **Equipment:** Dumbbell
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Rhomboids
+- **Secondary Muscles:** Traps, Rhomboids
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Most people do well with 8-12 sets per week of direct rear delt work, split acro
 
 ### What muscles does the Dumbbell Incline Reverse Fly work?
 
-The Dumbbell Incline Reverse Fly primarily targets the shoulders, with secondary activation in the trapezius, rhomboids. It's classified as a strength exercise for the shoulders.
+The Dumbbell Incline Reverse Fly primarily targets the shoulders, with secondary activation in the traps, rhomboids. It's classified as a strength exercise for the shoulders.
 
 ### Is the Dumbbell Incline Reverse Fly good for beginners?
 

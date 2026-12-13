@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A front squat in a Smith machine, with the bar resting across the front of your shoulders and your hands holding it in place. It works the glutes, with help from the quads and hamstrings. Intermediate legs exercise using smith machine. Targets glutes, also works quadriceps, hamstrings, calves, core.
+A front squat in a Smith machine, with the bar resting across the front of your shoulders and your hands holding it in place. It works the glutes, with help from the quads and hamstrings. Intermediate legs exercise using smith machine. Targets glutes, also works quads, hamstrings, calves, core.
 
 - **Body Part:** Legs
 - **Equipment:** Smith Machine
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves, Core
+- **Secondary Muscles:** Quads, Hamstrings, Calves, Core
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -49,7 +49,7 @@ The front squat places more emphasis on the quads and requires more upper back a
 
 ### What muscles does the Smith Machine Clean Grip Front Squat work?
 
-The Smith Machine Clean Grip Front Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves, core. It's classified as a strength exercise for the legs.
+The Smith Machine Clean Grip Front Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves, core. It's classified as a strength exercise for the legs.
 
 ### Is the Smith Machine Clean Grip Front Squat good for beginners?
 

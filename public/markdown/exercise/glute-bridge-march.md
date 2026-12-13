@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A glute bridge held at the top while you lift one knee at a time, as if marching. It works the glutes, with help from the hamstrings and quads. Intermediate legs exercise using body weight. Targets glutes, also works hamstrings, quadriceps.
+A glute bridge held at the top while you lift one knee at a time, as if marching. It works the glutes, with help from the hamstrings and quads. Intermediate legs exercise using body weight. Targets glutes, also works hamstrings, quads.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Hamstrings, Quadriceps
+- **Secondary Muscles:** Hamstrings, Quads
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Excellent. They build single-leg glute stability, which is exactly what's needed
 
 ### What muscles does the Glute Bridge March work?
 
-The Glute Bridge March primarily targets the glutes, with secondary activation in the hamstrings, quadriceps. It's classified as a strength exercise for the legs.
+The Glute Bridge March primarily targets the glutes, with secondary activation in the hamstrings, quads. It's classified as a strength exercise for the legs.
 
 ### Is the Glute Bridge March good for beginners?
 

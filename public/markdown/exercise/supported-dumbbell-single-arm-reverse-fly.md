@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A one-arm raise done bent forward with your free hand braced on an incline bench, lifting the dumbbell out in front of you to shoulder height. It works the shoulders and upper back. Beginner shoulders exercise using dumbbell. Targets shoulders, also works trapezius, rhomboids.
+A one-arm raise done bent forward with your free hand braced on an incline bench, lifting the dumbbell out in front of you to shoulder height. It works the shoulders and upper back. Beginner shoulders exercise using dumbbell. Targets shoulders, also works traps, rhomboids.
 
 - **Body Part:** Shoulders
 - **Equipment:** Dumbbell
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Rhomboids
+- **Secondary Muscles:** Traps, Rhomboids
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ The hand on the bench provides stability that eliminates lower back strain and l
 
 ### What muscles does the Supported Dumbbell Single Arm Reverse Fly work?
 
-The Supported Dumbbell Single Arm Reverse Fly primarily targets the shoulders, with secondary activation in the trapezius, rhomboids. It's classified as a strength exercise for the shoulders.
+The Supported Dumbbell Single Arm Reverse Fly primarily targets the shoulders, with secondary activation in the traps, rhomboids. It's classified as a strength exercise for the shoulders.
 
 ### Is the Supported Dumbbell Single Arm Reverse Fly good for beginners?
 

@@ -2,16 +2,15 @@
 
 ## Quick Answer
 
-34 exercises targeting your cardio. Build strength and muscle with exercises organized by equipment type.
+25 exercises targeting your cardio. Build strength and muscle with exercises organized by equipment type.
 
 ---
 
 ## All Cardio Exercises by Equipment
 
-### Body Weight (16 exercises)
+### Body Weight (13 exercises)
 
-- **Run (Time)** — Beginner | Target: Cardiovascular
-- **Run (Distance)** — Beginner | Target: Cardiovascular
+- **Run** — Beginner | Target: Cardiovascular
 - **Mountain Climber** — Beginner | Target: Cardiovascular
 - **Burpee** — Intermediate | Target: Cardiovascular
 - **Semi Squat Jump** — Intermediate | Target: Cardiovascular
@@ -19,26 +18,20 @@
 - **Mountain Climber (Time)** — Beginner | Target: Cardiovascular
 - **Burpee (Time)** — Intermediate | Target: Cardiovascular
 - **Scissor Jumps** — Intermediate | Target: Cardiovascular
-- **Bear Crawl (Time)** — Intermediate | Target: Cardiovascular
+- **Bear Crawl** — Intermediate | Target: Cardiovascular
 - **Skater Hops** — Intermediate | Target: Cardiovascular
 - **High Knee Against Wall** — Beginner | Target: Cardiovascular
-- **Short Stride Run (Time)** — Beginner | Target: Cardiovascular
+- **Short Stride Run** — Beginner | Target: Cardiovascular
 - **Ski Step** — Beginner | Target: Cardiovascular
-- **Short Stride Run (Distance)** — Beginner | Target: Cardiovascular
-- **Bear Crawl (Distance)** — Intermediate | Target: Cardiovascular
 
-### Cardio Machine (10 exercises)
+### Cardio Machine (6 exercises)
 
-- **Stationary Bike Walk** — Beginner | Target: Cardiovascular
+- **Stationary Bike** — Beginner | Target: Cardiovascular
 - **Assault Bike** — Beginner | Target: Cardiovascular
-- **Hands Bike (Time)** — Beginner | Target: Cardiovascular
-- **Elliptical (Time)** — Beginner | Target: Cardiovascular
-- **Ski Ergometer (Time)** — Beginner | Target: Cardiovascular
-- **Stairmaster (Time)** — Beginner | Target: Cardiovascular
-- **Stairmaster (Distance)** — Beginner | Target: Cardiovascular
-- **Elliptical (Distance)** — Beginner | Target: Cardiovascular
-- **Ski Ergometer (Distance)** — Beginner | Target: Cardiovascular
-- **Hands Bike (Distance)** — Beginner | Target: Cardiovascular
+- **Hands Bike** — Beginner | Target: Cardiovascular
+- **Elliptical** — Beginner | Target: Cardiovascular
+- **Ski Ergometer** — Beginner | Target: Cardiovascular
+- **Stairmaster** — Beginner | Target: Cardiovascular
 
 ### Dumbbell (2 exercises)
 
@@ -50,12 +43,10 @@
 - **Jump Rope** — Beginner | Target: Cardiovascular
 - **Jump Rope (Time)** — Beginner | Target: Cardiovascular
 
-### Treadmill (4 exercises)
+### Treadmill (2 exercises)
 
-- **Treadmill Run (Time)** — Beginner | Target: Cardiovascular
-- **Walking on Incline Treadmill (Time)** — Beginner | Target: Cardiovascular
-- **Treadmill Run (Distance)** — Beginner | Target: Cardiovascular
-- **Walking on Incline Treadmill (Distance)** — Beginner | Target: Cardiovascular
+- **Treadmill Run** — Beginner | Target: Cardiovascular
+- **Walking on Incline Treadmill** — Beginner | Target: Cardiovascular
 
 ---
 

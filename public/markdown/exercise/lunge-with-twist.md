@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A forward lunge with a twist of your upper body toward the front leg. It works the abs, with the quads, glutes and hamstrings helping, and trains balance. Intermediate core exercise using body weight. Targets abs, also works quadriceps, glutes, hamstrings.
+A forward lunge with a twist of your upper body toward the front leg. It works the abs, with the quads, glutes and hamstrings helping, and trains balance. Intermediate core exercise using body weight. Targets abs, also works quads, glutes, hamstrings.
 
 - **Body Part:** Core
 - **Equipment:** Body Weight
 - **Target Muscle:** Abs
-- **Secondary Muscles:** Quadriceps, Glutes, Hamstrings
+- **Secondary Muscles:** Quads, Glutes, Hamstrings
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -49,7 +49,7 @@ Excellent. The combination of lunging and rotating trains the body for rotationa
 
 ### What muscles does the Lunge with Twist work?
 
-The Lunge with Twist primarily targets the abs, with secondary activation in the quadriceps, glutes, hamstrings. It's classified as a strength exercise for the core.
+The Lunge with Twist primarily targets the abs, with secondary activation in the quads, glutes, hamstrings. It's classified as a strength exercise for the core.
 
 ### Is the Lunge with Twist good for beginners?
 

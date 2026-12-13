@@ -1,4 +1,4 @@
-# Bear Crawl (Time)
+# Bear Crawl
 
 ## Quick answer
 
@@ -19,7 +19,7 @@ Crawling forward on your hands and feet with your knees just off the floor. It r
 2. Lift your knees slightly off the floor, keeping your back flat.
 3. Move your right hand and left foot forward together, then your left hand and right foot.
 4. Keep crawling forward at a steady pace, alternating sides.
-5. Keep going for the set time.
+5. Keep going for the set time or distance.
 
 ## Pro tips
 
@@ -47,13 +47,13 @@ Yes, it activates the core, shoulders, hips, and legs simultaneously, making it 
 
 It targets the core, shoulders, and quads as primary movers, with the glutes, hamstrings, and triceps working as stabilizers. It's a true full-body exercise.
 
-### What muscles does the Bear Crawl (Time) work?
+### What muscles does the Bear Crawl work?
 
-The Bear Crawl (Time) primarily targets the cardiovascular, with secondary activation in the core, shoulders, triceps. It's classified as a cardio exercise for the cardio.
+The Bear Crawl primarily targets the cardiovascular, with secondary activation in the core, shoulders, triceps. It's classified as a cardio exercise for the cardio.
 
-### Is the Bear Crawl (Time) good for beginners?
+### Is the Bear Crawl good for beginners?
 
-The Bear Crawl (Time) is rated as intermediate. Beginners should build a base of cardiovascular strength with easier variations first.
+The Bear Crawl is rated as intermediate. Beginners should build a base of cardiovascular strength with easier variations first.
 
 ## Related exercises
 

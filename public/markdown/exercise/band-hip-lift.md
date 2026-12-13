@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A glute bridge with a band across your hips, held down by weight plates at your sides. It works the glutes, with help from the hamstrings and quads. Beginner legs exercise using resistance band. Targets glutes, also works hamstrings, quadriceps.
+A glute bridge with a band across your hips, held down by weight plates at your sides. It works the glutes, with help from the hamstrings and quads. Beginner legs exercise using resistance band. Targets glutes, also works hamstrings, quads.
 
 - **Body Part:** Legs
 - **Equipment:** Resistance Band
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Hamstrings, Quadriceps
+- **Secondary Muscles:** Hamstrings, Quads
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Yes, it is one of the best glute activation exercises to do before squats or Dea
 
 ### What muscles does the Band Hip Lift work?
 
-The Band Hip Lift primarily targets the glutes, with secondary activation in the hamstrings, quadriceps. It's classified as a strength exercise for the legs.
+The Band Hip Lift primarily targets the glutes, with secondary activation in the hamstrings, quads. It's classified as a strength exercise for the legs.
 
 ### Is the Band Hip Lift good for beginners?
 

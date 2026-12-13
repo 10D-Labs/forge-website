@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A standing band row pulled toward your face with your elbows high and wide. It works the rear shoulders, along with the upper back and biceps. Beginner shoulders exercise using resistance band. Targets shoulders, also works trapezius, rhomboids, biceps.
+A standing band row pulled toward your face with your elbows high and wide. It works the rear shoulders, along with the upper back and biceps. Beginner shoulders exercise using resistance band. Targets shoulders, also works traps, rhomboids, biceps.
 
 - **Body Part:** Shoulders
 - **Equipment:** Resistance Band
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Rhomboids, Biceps
+- **Secondary Muscles:** Traps, Rhomboids, Biceps
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ They help by strengthening the posterior shoulder and mid-back muscles that pull
 
 ### What muscles does the Band Standing Rear Delt Row work?
 
-The Band Standing Rear Delt Row primarily targets the shoulders, with secondary activation in the trapezius, rhomboids, biceps. It's classified as a strength exercise for the shoulders.
+The Band Standing Rear Delt Row primarily targets the shoulders, with secondary activation in the traps, rhomboids, biceps. It's classified as a strength exercise for the shoulders.
 
 ### Is the Band Standing Rear Delt Row good for beginners?
 

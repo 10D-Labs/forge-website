@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A wall sit where you lift one knee at a time toward your chest, like marching in place. It works the glutes, plus the quads, hamstrings and calves. Intermediate legs exercise using body weight. Targets glutes, also works quadriceps, hamstrings, calves.
+A wall sit where you lift one knee at a time toward your chest, like marching in place. It works the glutes, plus the quads, hamstrings and calves. Intermediate legs exercise using body weight. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Yes. It builds single-leg stability, quad endurance, and hip flexor strength, al
 
 ### What muscles does the Wall March Sit work?
 
-The Wall March Sit primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Wall March Sit primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Wall March Sit good for beginners?
 

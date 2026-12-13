@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A machine press done sitting back, pushing a weighted footplate up and away from you on a 45-degree slant. It works the glutes, plus the quads, hamstrings and inner thighs. Beginner legs exercise using machine. Targets glutes, also works quadriceps, hamstrings, calves.
+A machine press done sitting back, pushing a weighted footplate up and away from you on a 45-degree slant. It works the glutes, plus the quads, hamstrings and inner thighs. Beginner legs exercise using machine. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Machine
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ It's a solid supplement but not a full replacement. The Leg Press removes the co
 
 ### What muscles does the Leg Press work?
 
-The Leg Press primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Leg Press primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Leg Press good for beginners?
 

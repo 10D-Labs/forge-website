@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A lateral raise where you sweep your arms forward at shoulder height, then lower them from the front. It works the side and front of the shoulders. Intermediate shoulders exercise using dumbbell. Targets shoulders, also works trapezius, biceps.
+A lateral raise where you sweep your arms forward at shoulder height, then lower them from the front. It works the side and front of the shoulders. Intermediate shoulders exercise using dumbbell. Targets shoulders, also works traps, biceps.
 
 - **Body Part:** Shoulders
 - **Equipment:** Dumbbell
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Biceps
+- **Secondary Muscles:** Traps, Biceps
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Yes. Seated versions eliminate leg drive and momentum, making the exercise stric
 
 ### What muscles does the Dumbbell Lateral to Front Raise work?
 
-The Dumbbell Lateral to Front Raise primarily targets the shoulders, with secondary activation in the trapezius, biceps. It's classified as a strength exercise for the shoulders.
+The Dumbbell Lateral to Front Raise primarily targets the shoulders, with secondary activation in the traps, biceps. It's classified as a strength exercise for the shoulders.
 
 ### Is the Dumbbell Lateral to Front Raise good for beginners?
 

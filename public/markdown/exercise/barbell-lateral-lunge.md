@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A side lunge with a barbell across your upper back, bending one knee while the other leg stays straight. It works the glutes, with help from the quads and hamstrings. Intermediate legs exercise using barbell. Targets glutes, also works quadriceps, hamstrings, calves.
+A side lunge with a barbell across your upper back, bending one knee while the other leg stays straight. It works the glutes, with help from the quads and hamstrings. Intermediate legs exercise using barbell. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Barbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Either works. Alternating legs gives each side brief recovery between reps. Doin
 
 ### What muscles does the Barbell Lateral Lunge work?
 
-The Barbell Lateral Lunge primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Barbell Lateral Lunge primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Barbell Lateral Lunge good for beginners?
 

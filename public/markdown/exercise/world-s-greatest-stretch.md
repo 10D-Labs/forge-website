@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A deep lunge stretch with both hands on the floor inside your front foot. It stretches the hamstrings, glutes, quads and calves. Intermediate legs exercise using body weight. Targets hamstrings, also works glutes, quadriceps, calves.
+A deep lunge stretch with both hands on the floor inside your front foot. It stretches the hamstrings, glutes, quads and calves. Intermediate legs exercise using body weight. Targets hamstrings, also works glutes, quads, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Hamstrings
-- **Secondary Muscles:** Glutes, Quadriceps, Calves
+- **Secondary Muscles:** Glutes, Quads, Calves
 - **Difficulty:** Intermediate
 - **Category:** Mobility
 
@@ -49,7 +49,7 @@ Two to three reps per side with 2-3 breath holds at each position is enough for 
 
 ### What muscles does the World's Greatest Stretch work?
 
-The World's Greatest Stretch primarily targets the hamstrings, with secondary activation in the glutes, quadriceps, calves. It's classified as a mobility exercise for the legs.
+The World's Greatest Stretch primarily targets the hamstrings, with secondary activation in the glutes, quads, calves. It's classified as a mobility exercise for the legs.
 
 ### Is the World's Greatest Stretch good for beginners?
 

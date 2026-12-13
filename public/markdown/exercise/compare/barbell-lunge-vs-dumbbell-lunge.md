@@ -15,7 +15,7 @@ Barbell Lunge targets the glutes using barbell (Intermediate), while Dumbbell Lu
 | Equipment | Barbell | Dumbbell |
 | Difficulty | Intermediate | Intermediate |
 | Category | Strength | Strength |
-| Secondary | Quadriceps, Hamstrings, Calves | Quadriceps, Hamstrings, Calves |
+| Secondary | Quads, Hamstrings, Calves | Quads, Hamstrings, Calves |
 
 ## FAQ
 

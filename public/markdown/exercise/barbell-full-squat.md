@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A back squat with the barbell across your upper back, going down until your thighs are level with the floor or lower. It works the glutes, plus the quads, hamstrings and calves. Intermediate legs exercise using barbell. Targets glutes, also works quadriceps, hamstrings, calves, core.
+A back squat with the barbell across your upper back, going down until your thighs are level with the floor or lower. It works the glutes, plus the quads, hamstrings and calves. Intermediate legs exercise using barbell. Targets glutes, also works quads, hamstrings, calves, core.
 
 - **Body Part:** Legs
 - **Equipment:** Barbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves, Core
+- **Secondary Muscles:** Quads, Hamstrings, Calves, Core
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -49,7 +49,7 @@ A full squat descends until your hip crease is below your knee (below parallel).
 
 ### What muscles does the Barbell Full Squat work?
 
-The Barbell Full Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves, core. It's classified as a strength exercise for the legs.
+The Barbell Full Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves, core. It's classified as a strength exercise for the legs.
 
 ### Is the Barbell Full Squat good for beginners?
 

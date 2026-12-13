@@ -22,7 +22,7 @@
 - **Dumbbell Bent Over Row** — Target: Upper Back | Secondary: Biceps, Forearms
 - **Dumbbell Incline Row** — Target: Upper Back | Secondary: Biceps, Shoulders
 - **Dumbbell Lying Rear Delt Row** — Target: Upper Back | Secondary: Shoulders, Biceps
-- **Dumbbell Incline Y-raise** — Target: Upper Back | Secondary: Shoulders, Rear Deltoids
+- **Dumbbell Incline Y-raise** — Target: Upper Back | Secondary: Shoulders, Rear Delts
 - **Dumbbell Palm Rotational Bent Over Row** — Target: Upper Back | Secondary: Biceps, Forearms
 
 ### Advanced (2 exercises)

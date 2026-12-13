@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A squat with the barbell balanced on the front of your shoulders and your arms held straight out, which makes you stay upright. It works the glutes, quads and hamstrings. Intermediate legs exercise using barbell. Targets glutes, also works quadriceps, hamstrings, calves.
+A squat with the barbell balanced on the front of your shoulders and your arms held straight out, which makes you stay upright. It works the glutes, quads and hamstrings. Intermediate legs exercise using barbell. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Barbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -49,7 +49,7 @@ Use very light weight (an empty bar or 50-65 lbs). This exercise is a technique 
 
 ### What muscles does the Frankenstein Squat work?
 
-The Frankenstein Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Frankenstein Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Frankenstein Squat good for beginners?
 

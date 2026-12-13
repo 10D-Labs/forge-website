@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A front squat that flows straight into an overhead press with a barbell. It works the front of the shoulders, with the legs helping drive the bar up. Intermediate shoulders exercise using barbell. Targets shoulders, also works quadriceps, glutes, hamstrings, core.
+A front squat that flows straight into an overhead press with a barbell. It works the front of the shoulders, with the legs helping drive the bar up. Intermediate shoulders exercise using barbell. Targets shoulders, also works quads, glutes, hamstrings, core.
 
 - **Body Part:** Shoulders
 - **Equipment:** Barbell
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Quadriceps, Glutes, Hamstrings, Core
+- **Secondary Muscles:** Quads, Glutes, Hamstrings, Core
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Start with just the bar (45 lbs) or even a training bar (35 lbs). The combinatio
 
 ### What muscles does the Barbell Thruster work?
 
-The Barbell Thruster primarily targets the shoulders, with secondary activation in the quadriceps, glutes, hamstrings, core. It's classified as a strength exercise for the shoulders.
+The Barbell Thruster primarily targets the shoulders, with secondary activation in the quads, glutes, hamstrings, core. It's classified as a strength exercise for the shoulders.
 
 ### Is the Barbell Thruster good for beginners?
 

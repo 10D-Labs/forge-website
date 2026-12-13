@@ -1,13 +1,13 @@
-# Walking on Incline Treadmill (Time)
+# Walking on Incline Treadmill
 
 ## Quick answer
 
-Uphill walking on a treadmill, with the incline raised to make it harder. It raises your heart rate and works the quads, hamstrings and calves. Beginner cardio exercise using treadmill. Targets cardiovascular, also works quadriceps, hamstrings, calves.
+Uphill walking on a treadmill, with the incline raised to make it harder. It raises your heart rate and works the quads, hamstrings and calves. Beginner cardio exercise using treadmill. Targets cardiovascular, also works quads, hamstrings, calves.
 
 - **Body Part:** Cardio
 - **Equipment:** Treadmill
 - **Target Muscle:** Cardiovascular
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Beginner
 - **Category:** Cardio
 
@@ -18,7 +18,7 @@ Uphill walking on a treadmill, with the incline raised to make it harder. It rai
 1. Set the treadmill incline to suit how hard you want to work.
 2. Stand on the treadmill with your feet shoulder-width apart.
 3. Start walking at a comfortable pace, keeping your back straight.
-4. Keep going for the set time.
+4. Keep going for the set time or distance.
 
 ## Pro tips
 
@@ -46,13 +46,13 @@ Incline walking can burn comparable calories per hour to light jogging while bei
 
 It primarily builds muscular endurance in the glutes, hamstrings, and calves. For actual muscle growth, you'll need to supplement with resistance training.
 
-### What muscles does the Walking on Incline Treadmill (Time) work?
+### What muscles does the Walking on Incline Treadmill work?
 
-The Walking on Incline Treadmill (Time) primarily targets the cardiovascular, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a cardio exercise for the cardio.
+The Walking on Incline Treadmill primarily targets the cardiovascular, with secondary activation in the quads, hamstrings, calves. It's classified as a cardio exercise for the cardio.
 
-### Is the Walking on Incline Treadmill (Time) good for beginners?
+### Is the Walking on Incline Treadmill good for beginners?
 
-Yes, the Walking on Incline Treadmill (Time) is rated as a beginner-level exercise. It's a great starting point for building cardiovascular strength.
+Yes, the Walking on Incline Treadmill is rated as a beginner-level exercise. It's a great starting point for building cardiovascular strength.
 
 ## Related exercises
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A squat where one leg steps back and across behind the other, like a curtsy. It works the glutes, with help from the quads and hamstrings. Beginner legs exercise using body weight. Targets glutes, also works quadriceps, hamstrings, calves.
+A squat where one leg steps back and across behind the other, like a curtsy. It works the glutes, with help from the quads and hamstrings. Beginner legs exercise using body weight. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ They can stress the knee if your front knee caves inward or if you have existing
 
 ### What muscles does the Curtsey Squat work?
 
-The Curtsey Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Curtsey Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Curtsey Squat good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A squat down to a bench behind you with a dumbbell in each hand, so the bench sets how low you go. It works the glutes and quads. Beginner legs exercise using dumbbell. Targets glutes, also works quadriceps, hamstrings, calves.
+A squat down to a bench behind you with a dumbbell in each hand, so the bench sets how low you go. It works the glutes and quads. Beginner legs exercise using dumbbell. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Dumbbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -43,7 +43,7 @@ Yes, this is an excellent beginner squat variation. The bench provides a safety 
 
 ### What muscles does the Dumbbell Bench Squat work?
 
-The Dumbbell Bench Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Dumbbell Bench Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Dumbbell Bench Squat good for beginners?
 

@@ -17,7 +17,7 @@
 - **Kettlebell Double Push Press** — Target: Shoulders | Secondary: Triceps, Core
 - **Kettlebell Seated Press** — Target: Shoulders | Secondary: Triceps, Core
 - **Kettlebell Seesaw Press** — Target: Shoulders | Secondary: Triceps, Core
-- **Kettlebell Thruster** — Target: Shoulders | Secondary: Quadriceps, Glutes, Core
+- **Kettlebell Thruster** — Target: Shoulders | Secondary: Quads, Glutes, Core
 - **Kettlebell Two Arm Clean** — Target: Shoulders | Secondary: Traps, Forearms
 - **Kettlebell Seated Two Arm Military Press** — Target: Shoulders | Secondary: Triceps, Upper Back
 - **Kettlebell Alternating Press** — Target: Shoulders | Secondary: Triceps, Core
@@ -25,9 +25,9 @@
 
 ### Advanced (3 exercises)
 
-- **Kettlebell Double Snatch** — Target: Shoulders | Secondary: Trapezius, Forearms, Core
+- **Kettlebell Double Snatch** — Target: Shoulders | Secondary: Traps, Forearms, Core
 - **Kettlebell Single Arm Clean and Jerk** — Target: Shoulders | Secondary: Triceps, Core
-- **Kettlebell Single Arm Snatch** — Target: Shoulders | Secondary: Trapezius, Forearms, Core
+- **Kettlebell Single Arm Snatch** — Target: Shoulders | Secondary: Traps, Forearms, Core
 
 ---
 

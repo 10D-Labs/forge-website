@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A squat paired with an arm sweep: you stand up from a squat while moving straight arms from in front of you out to a T. It works the shoulders, plus the quads and glutes. Intermediate shoulders exercise using dumbbell. Targets shoulders, also works quadriceps, glutes.
+A squat paired with an arm sweep: you stand up from a squat while moving straight arms from in front of you out to a T. It works the shoulders, plus the quads and glutes. Intermediate shoulders exercise using dumbbell. Targets shoulders, also works quads, glutes.
 
 - **Body Part:** Shoulders
 - **Equipment:** Dumbbell
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Quadriceps, Glutes
+- **Secondary Muscles:** Quads, Glutes
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Very similar. The iron cross emphasizes holding the arms at parallel (the T-shap
 
 ### What muscles does the Dumbbell Iron Cross work?
 
-The Dumbbell Iron Cross primarily targets the shoulders, with secondary activation in the quadriceps, glutes. It's classified as a strength exercise for the shoulders.
+The Dumbbell Iron Cross primarily targets the shoulders, with secondary activation in the quads, glutes. It's classified as a strength exercise for the shoulders.
 
 ### Is the Dumbbell Iron Cross good for beginners?
 

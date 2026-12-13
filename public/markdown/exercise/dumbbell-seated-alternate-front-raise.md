@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A front raise done sitting on a bench, lifting one dumbbell at a time straight out in front of you to shoulder height. It works the front of the shoulders. Beginner shoulders exercise using dumbbell. Targets shoulders, also works trapezius, biceps.
+A front raise done sitting on a bench, lifting one dumbbell at a time straight out in front of you to shoulder height. It works the front of the shoulders. Beginner shoulders exercise using dumbbell. Targets shoulders, also works traps, biceps.
 
 - **Body Part:** Shoulders
 - **Equipment:** Dumbbell
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Biceps
+- **Secondary Muscles:** Traps, Biceps
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Minimally. Front raises primarily target the anterior (front) deltoid. For side 
 
 ### What muscles does the Dumbbell Seated Alternate Front Raise work?
 
-The Dumbbell Seated Alternate Front Raise primarily targets the shoulders, with secondary activation in the trapezius, biceps. It's classified as a strength exercise for the shoulders.
+The Dumbbell Seated Alternate Front Raise primarily targets the shoulders, with secondary activation in the traps, biceps. It's classified as a strength exercise for the shoulders.
 
 ### Is the Dumbbell Seated Alternate Front Raise good for beginners?
 

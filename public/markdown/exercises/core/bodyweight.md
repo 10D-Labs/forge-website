@@ -62,9 +62,9 @@
 - **Lying Leg Raise Flat Bench** — Target: Abs | Secondary: Hip Flexors
 - **Pushup to Side Plank** — Target: Abs | Secondary: Shoulders, Chest, Triceps
 - **Crab Twist Toe Touch** — Target: Abs | Secondary: Obliques, Hip Flexors
-- **Lunge with Twist** — Target: Abs | Secondary: Quadriceps, Glutes, Hamstrings
+- **Lunge with Twist** — Target: Abs | Secondary: Quads, Glutes, Hamstrings
 - **Hanging Leg Hip Raise** — Target: Abs | Secondary: Hip Flexors, Lower Back
-- **Cross Body Bridge Mountain Climber** — Target: Abs | Secondary: Glutes, Quadriceps, Hamstrings, Shoulders, Triceps
+- **Cross Body Bridge Mountain Climber** — Target: Abs | Secondary: Glutes, Quads, Hamstrings, Shoulders, Triceps
 - **Twisted Leg Raise** — Target: Abs | Secondary: Obliques, Hip Flexors
 - **Captains Chair Straight Leg Raise** — Target: Abs | Secondary: Hip Flexors
 - **Shoulder Tap** — Target: Abs | Secondary: Shoulders, Triceps

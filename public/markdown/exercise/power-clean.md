@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-An Olympic lift that brings a barbell from the floor to your shoulders in one fast move. It works the hamstrings, glutes, quads and calves, and takes strength, timing and practice. Advanced legs exercise using barbell. Targets hamstrings, also works glutes, quadriceps, calves.
+An Olympic lift that brings a barbell from the floor to your shoulders in one fast move. It works the hamstrings, glutes, quads and calves, and takes strength, timing and practice. Advanced legs exercise using barbell. Targets hamstrings, also works glutes, quads, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Barbell
 - **Target Muscle:** Hamstrings
-- **Secondary Muscles:** Glutes, Quadriceps, Calves
+- **Secondary Muscles:** Glutes, Quads, Calves
 - **Difficulty:** Advanced
 - **Category:** Strength
 
@@ -50,7 +50,7 @@ Break it into phases: Deadlift to hang position, hang high pull, hang Power Clea
 
 ### What muscles does the Power Clean work?
 
-The Power Clean primarily targets the hamstrings, with secondary activation in the glutes, quadriceps, calves. It's classified as a strength exercise for the legs.
+The Power Clean primarily targets the hamstrings, with secondary activation in the glutes, quads, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Power Clean good for beginners?
 

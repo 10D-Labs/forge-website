@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A machine fly done seated, sweeping your arms from out wide to together in front of your chest. It works the chest, with help from the front of the shoulders. Beginner chest exercise using machine. Targets chest, also works shoulders, trapezius.
+A machine fly done seated, sweeping your arms from out wide to together in front of your chest. It works the chest, with help from the front of the shoulders. Beginner chest exercise using machine. Targets chest, also works shoulders, traps.
 
 - **Body Part:** Chest
 - **Equipment:** Machine
 - **Target Muscle:** Chest
-- **Secondary Muscles:** Shoulders, Trapezius
+- **Secondary Muscles:** Shoulders, Traps
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ The machine provides a fixed path which is more beginner-friendly and safer for 
 
 ### What muscles does the Seated Fly work?
 
-The Seated Fly primarily targets the chest, with secondary activation in the shoulders, trapezius. It's classified as a strength exercise for the chest.
+The Seated Fly primarily targets the chest, with secondary activation in the shoulders, traps. It's classified as a strength exercise for the chest.
 
 ### Is the Seated Fly good for beginners?
 

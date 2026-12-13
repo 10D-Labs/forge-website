@@ -1,13 +1,13 @@
-# Elliptical (Time)
+# Elliptical
 
 ## Quick answer
 
-Cardio on an elliptical machine that is easy on the joints, your legs moving in a walking or running motion while your arms push and pull the handles. It works your heart and lungs, plus your legs and glutes. Beginner cardio exercise using cardio machine. Targets cardiovascular, also works quadriceps, hamstrings, glutes, calves.
+Cardio on an elliptical machine that is easy on the joints, your legs moving in a walking or running motion while your arms push and pull the handles. It works your heart and lungs, plus your legs and glutes. Beginner cardio exercise using cardio machine. Targets cardiovascular, also works quads, hamstrings, glutes, calves.
 
 - **Body Part:** Cardio
 - **Equipment:** Cardio Machine
 - **Target Muscle:** Cardiovascular
-- **Secondary Muscles:** Quadriceps, Hamstrings, Glutes, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Glutes, Calves
 - **Difficulty:** Beginner
 - **Category:** Cardio
 
@@ -19,7 +19,7 @@ Cardio on an elliptical machine that is easy on the joints, your legs moving in 
 2. Step onto the pedals and hold the moving handles lightly.
 3. Push down with your feet and pull the handles toward you. Keep pushing and pulling in turn, in a walking or running motion.
 4. Keep a steady pace and your abs tight.
-5. Keep going for the set time.
+5. Keep going for the set time or distance.
 
 ## Pro tips
 
@@ -47,13 +47,13 @@ Neither is objectively better. The elliptical is lower impact on joints, while t
 
 It provides minimal muscle-building stimulus. It is primarily a cardio tool, though using higher resistance can improve muscular endurance in the legs.
 
-### What muscles does the Elliptical (Time) work?
+### What muscles does the Elliptical work?
 
-The Elliptical (Time) primarily targets the cardiovascular, with secondary activation in the quadriceps, hamstrings, glutes, calves. It's classified as a cardio exercise for the cardio.
+The Elliptical primarily targets the cardiovascular, with secondary activation in the quads, hamstrings, glutes, calves. It's classified as a cardio exercise for the cardio.
 
-### Is the Elliptical (Time) good for beginners?
+### Is the Elliptical good for beginners?
 
-Yes, the Elliptical (Time) is rated as a beginner-level exercise. It's a great starting point for building cardiovascular strength.
+Yes, the Elliptical is rated as a beginner-level exercise. It's a great starting point for building cardiovascular strength.
 
 ## Related exercises
 

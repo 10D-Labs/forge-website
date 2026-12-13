@@ -1,4 +1,4 @@
-# Ski Ergometer (Time)
+# Ski Ergometer
 
 ## Quick answer
 
@@ -19,7 +19,7 @@ Cardio on a ski machine, pulling two handles down from overhead as you bend at t
 2. Pull the handles down hard while bending forward at your hips.
 3. Let your arms swing back as you finish the pull.
 4. Stand back up and reach overhead again, keeping a steady rhythm.
-5. Keep going for the set time.
+5. Keep going for the set time or distance.
 
 ## Pro tips
 
@@ -47,13 +47,13 @@ Yes, it is excellent for fat loss because it engages a large amount of muscle ma
 
 Try 30 seconds of all-out effort followed by 60 seconds of easy recovery, repeated for 8-10 rounds. This is a highly effective conditioning protocol.
 
-### What muscles does the Ski Ergometer (Time) work?
+### What muscles does the Ski Ergometer work?
 
-The Ski Ergometer (Time) primarily targets the cardiovascular, with secondary activation in the shoulders, forearms, core. It's classified as a cardio exercise for the cardio.
+The Ski Ergometer primarily targets the cardiovascular, with secondary activation in the shoulders, forearms, core. It's classified as a cardio exercise for the cardio.
 
-### Is the Ski Ergometer (Time) good for beginners?
+### Is the Ski Ergometer good for beginners?
 
-Yes, the Ski Ergometer (Time) is rated as a beginner-level exercise. It's a great starting point for building cardiovascular strength.
+Yes, the Ski Ergometer is rated as a beginner-level exercise. It's a great starting point for building cardiovascular strength.
 
 ## Related exercises
 

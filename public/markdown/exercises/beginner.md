@@ -2,7 +2,7 @@
 
 ## Quick Answer
 
-418 beginner-level exercises. Perfect for those new to fitness or returning after a break. These exercises focus on fundamental movement patterns with lower complexity.
+410 beginner-level exercises. Perfect for those new to fitness or returning after a break. These exercises focus on fundamental movement patterns with lower complexity.
 
 ---
 
@@ -196,33 +196,25 @@
 - **Bodyweight Standing Single Arm Row** — Body Weight | Target: Upper Back
 - **Bodyweight Towel Standing Row** — Body Weight | Target: Upper Back
 
-### Cardio (25 exercises)
+### Cardio (17 exercises)
 
-- **Run (Time)** — Body Weight | Target: Cardiovascular
-- **Run (Distance)** — Body Weight | Target: Cardiovascular
+- **Run** — Body Weight | Target: Cardiovascular
 - **Mountain Climber** — Body Weight | Target: Cardiovascular
-- **Treadmill Run (Time)** — Treadmill | Target: Cardiovascular
+- **Treadmill Run** — Treadmill | Target: Cardiovascular
 - **Jump Rope** — Jump Rope | Target: Cardiovascular
 - **Walking High Knees Lunge** — Body Weight | Target: Cardiovascular
-- **Walking on Incline Treadmill (Time)** — Treadmill | Target: Cardiovascular
-- **Treadmill Run (Distance)** — Treadmill | Target: Cardiovascular
-- **Walking on Incline Treadmill (Distance)** — Treadmill | Target: Cardiovascular
+- **Walking on Incline Treadmill** — Treadmill | Target: Cardiovascular
 - **Mountain Climber (Time)** — Body Weight | Target: Cardiovascular
 - **Jump Rope (Time)** — Jump Rope | Target: Cardiovascular
-- **Stationary Bike Walk** — Cardio Machine | Target: Cardiovascular
+- **Stationary Bike** — Cardio Machine | Target: Cardiovascular
 - **Assault Bike** — Cardio Machine | Target: Cardiovascular
 - **High Knee Against Wall** — Body Weight | Target: Cardiovascular
-- **Short Stride Run (Time)** — Body Weight | Target: Cardiovascular
+- **Short Stride Run** — Body Weight | Target: Cardiovascular
 - **Ski Step** — Body Weight | Target: Cardiovascular
-- **Short Stride Run (Distance)** — Body Weight | Target: Cardiovascular
-- **Hands Bike (Time)** — Cardio Machine | Target: Cardiovascular
-- **Elliptical (Time)** — Cardio Machine | Target: Cardiovascular
-- **Ski Ergometer (Time)** — Cardio Machine | Target: Cardiovascular
-- **Stairmaster (Time)** — Cardio Machine | Target: Cardiovascular
-- **Stairmaster (Distance)** — Cardio Machine | Target: Cardiovascular
-- **Elliptical (Distance)** — Cardio Machine | Target: Cardiovascular
-- **Ski Ergometer (Distance)** — Cardio Machine | Target: Cardiovascular
-- **Hands Bike (Distance)** — Cardio Machine | Target: Cardiovascular
+- **Hands Bike** — Cardio Machine | Target: Cardiovascular
+- **Elliptical** — Cardio Machine | Target: Cardiovascular
+- **Ski Ergometer** — Cardio Machine | Target: Cardiovascular
+- **Stairmaster** — Cardio Machine | Target: Cardiovascular
 
 ### Chest (23 exercises)
 

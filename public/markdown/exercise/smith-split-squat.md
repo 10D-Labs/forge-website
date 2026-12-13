@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A split squat with a Smith machine bar across your upper back, feet staying in place as you lower and rise. It works the glutes and quads, with help from the hamstrings. Advanced legs exercise using smith machine. Targets glutes, also works quadriceps, hamstrings, calves.
+A split squat with a Smith machine bar across your upper back, feet staying in place as you lower and rise. It works the glutes and quads, with help from the hamstrings. Advanced legs exercise using smith machine. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Smith Machine
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Advanced
 - **Category:** Strength
 
@@ -49,7 +49,7 @@ Lower until your back knee nearly touches the floor and your front thigh is abou
 
 ### What muscles does the Smith Split Squat work?
 
-The Smith Split Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Smith Split Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Smith Split Squat good for beginners?
 

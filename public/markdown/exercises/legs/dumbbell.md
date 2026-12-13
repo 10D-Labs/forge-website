@@ -12,9 +12,9 @@
 
 ### Beginner (11 exercises)
 
-- **Dumbbell Bench Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Dumbbell Bench Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 - **Dumbbell Deadlift** — Target: Glutes | Secondary: Hamstrings, Lower Back
-- **Dumbbell Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Dumbbell Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 - **Dumbbell Standing Calf Raise** — Target: Calves | Secondary: Ankles
 - **Dumbbell Seated Calf Raise** — Target: Calves | Secondary: Hamstrings
 - **Dumbbell Goblet Squat** — Target: Quads | Secondary: Glutes, Hamstrings, Calves
@@ -26,14 +26,14 @@
 
 ### Intermediate (12 exercises)
 
-- **Dumbbell Lunge** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
-- **Dumbbell Rear Lunge** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
-- **Dumbbell Stepup** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Dumbbell Lunge** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
+- **Dumbbell Rear Lunge** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
+- **Dumbbell Stepup** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 - **Dumbbell Straight Leg Deadlift** — Target: Glutes | Secondary: Hamstrings, Lower Back
 - **Dumbbell Romanian Deadlift** — Target: Glutes | Secondary: Hamstrings, Lower Back
 - **Dumbbell Stepup Lunge** — Target: Quads | Secondary: Glutes, Hamstrings, Calves
-- **Dumbbell Contralateral Forward Lunge** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
-- **Dumbbell Clean** — Target: Glutes | Secondary: Hamstrings, Quadriceps, Calves
+- **Dumbbell Contralateral Forward Lunge** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
+- **Dumbbell Clean** — Target: Glutes | Secondary: Hamstrings, Quads, Calves
 - **Dumbbell Single Leg Calf Raise** — Target: Calves | Secondary: Ankles
 - **Dumbbell Bulgarian Split Squat** — Target: Quads | Secondary: Glutes, Hamstrings, Calves
 - **Dumbbell Single Leg Deadlift** — Target: Glutes | Secondary: Hamstrings, Lower Back
@@ -41,9 +41,9 @@
 
 ### Advanced (3 exercises)
 
-- **Dumbbell Sumo Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
-- **Dumbbell Single Leg Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
-- **Dumbbell Single Arm Snatch** — Target: Glutes | Secondary: Hamstrings, Quadriceps, Core
+- **Dumbbell Sumo Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
+- **Dumbbell Single Leg Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
+- **Dumbbell Single Arm Snatch** — Target: Glutes | Secondary: Hamstrings, Quads, Core
 
 ---
 

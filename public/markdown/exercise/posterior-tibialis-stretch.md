@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A seated stretch where you loop a band around your foot and pull your toes back. It stretches the calf, including a deep muscle behind the shin. Beginner legs exercise using resistance band. Targets calves, also works hamstrings, quadriceps.
+A seated stretch where you loop a band around your foot and pull your toes back. It stretches the calf, including a deep muscle behind the shin. Beginner legs exercise using resistance band. Targets calves, also works hamstrings, quads.
 
 - **Body Part:** Legs
 - **Equipment:** Resistance Band
 - **Target Muscle:** Calves
-- **Secondary Muscles:** Hamstrings, Quadriceps
+- **Secondary Muscles:** Hamstrings, Quads
 - **Difficulty:** Beginner
 - **Category:** Stretching
 
@@ -48,7 +48,7 @@ Yes. Sit with your leg crossed over the opposite knee and gently press the sole 
 
 ### What muscles does the Posterior Tibialis Stretch work?
 
-The Posterior Tibialis Stretch primarily targets the calves, with secondary activation in the hamstrings, quadriceps. It's classified as a stretching exercise for the legs.
+The Posterior Tibialis Stretch primarily targets the calves, with secondary activation in the hamstrings, quads. It's classified as a stretching exercise for the legs.
 
 ### Is the Posterior Tibialis Stretch good for beginners?
 

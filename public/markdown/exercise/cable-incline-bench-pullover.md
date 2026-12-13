@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A straight-arm pullover done sitting back on an incline bench, pulling a high cable bar from overhead to straight out in front of you. It works the lats, with help from the triceps, rear shoulders and chest. Intermediate back exercise using cable. Targets lats, also works triceps, rear deltoids, chest.
+A straight-arm pullover done sitting back on an incline bench, pulling a high cable bar from overhead to straight out in front of you. It works the lats, with help from the triceps, rear shoulders and chest. Intermediate back exercise using cable. Targets lats, also works triceps, rear delts, chest.
 
 - **Body Part:** Back
 - **Equipment:** Cable
 - **Target Muscle:** Lats
-- **Secondary Muscles:** Triceps, Rear Deltoids, Chest
+- **Secondary Muscles:** Triceps, Rear Delts, Chest
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -44,7 +44,7 @@ Use them either at the start of a back workout to warm up the lats, or at the en
 
 ### What muscles does the Cable Incline Bench Pullover work?
 
-The Cable Incline Bench Pullover primarily targets the lats, with secondary activation in the triceps, rear deltoids, chest. It's classified as a strength exercise for the back.
+The Cable Incline Bench Pullover primarily targets the lats, with secondary activation in the triceps, rear delts, chest. It's classified as a strength exercise for the back.
 
 ### Is the Cable Incline Bench Pullover good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A step-up onto a box while standing on a band held at your shoulders, so the band gets tighter as you rise. It works the glutes, with help from the quads, hamstrings and calves. Beginner legs exercise using resistance band. Targets glutes, also works quadriceps, hamstrings, calves.
+A step-up onto a box while standing on a band held at your shoulders, so the band gets tighter as you rise. It works the glutes, with help from the quads, hamstrings and calves. Beginner legs exercise using resistance band. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Resistance Band
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Stepups are excellent for single-leg strength, glute activation, and correcting 
 
 ### What muscles does the Band Stepup work?
 
-The Band Stepup primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Band Stepup primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Band Stepup good for beginners?
 

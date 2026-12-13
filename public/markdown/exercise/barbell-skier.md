@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A bent-over barbell move where straight arms swing back past your hips, like pushing off with ski poles. It works the shoulders and triceps. Intermediate back exercise using barbell. Targets lats, also works triceps, rear deltoids, core.
+A bent-over barbell move where straight arms swing back past your hips, like pushing off with ski poles. It works the shoulders and triceps. Intermediate back exercise using barbell. Targets lats, also works triceps, rear delts, core.
 
 - **Body Part:** Back
 - **Equipment:** Barbell
 - **Target Muscle:** Lats
-- **Secondary Muscles:** Triceps, Rear Deltoids, Core
+- **Secondary Muscles:** Triceps, Rear Delts, Core
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Early in your workout when you're fresh, typically as part of a power or athleti
 
 ### What muscles does the Barbell Skier work?
 
-The Barbell Skier primarily targets the lats, with secondary activation in the triceps, rear deltoids, core. It's classified as a strength exercise for the back.
+The Barbell Skier primarily targets the lats, with secondary activation in the triceps, rear delts, core. It's classified as a strength exercise for the back.
 
 ### Is the Barbell Skier good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A gentle neck stretch: tilt your ear toward your shoulder and hold. It stretches the sides of the neck. Beginner neck exercise using body weight. Targets neck, also works trapezius, sternocleidomastoid.
+A gentle neck stretch: tilt your ear toward your shoulder and hold. It stretches the sides of the neck. Beginner neck exercise using body weight. Targets neck, also works traps, sternocleidomastoid.
 
 - **Body Part:** Neck
 - **Equipment:** Body Weight
 - **Target Muscle:** Neck
-- **Secondary Muscles:** Trapezius, Sternocleidomastoid
+- **Secondary Muscles:** Traps, Sternocleidomastoid
 - **Difficulty:** Beginner
 - **Category:** Stretching
 
@@ -47,7 +47,7 @@ Two to three times daily, especially if you work at a computer. Each session onl
 
 ### What muscles does the Neck Side Stretch work?
 
-The Neck Side Stretch primarily targets the neck, with secondary activation in the trapezius, sternocleidomastoid. It's classified as a stretching exercise for the neck.
+The Neck Side Stretch primarily targets the neck, with secondary activation in the traps, sternocleidomastoid. It's classified as a stretching exercise for the neck.
 
 ### Is the Neck Side Stretch good for beginners?
 

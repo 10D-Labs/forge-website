@@ -2,7 +2,7 @@
 
 ## Quick Answer
 
-343 intermediate-level exercises. For regular gym-goers ready to progress. These exercises require good form and moderate strength or coordination.
+342 intermediate-level exercises. For regular gym-goers ready to progress. These exercises require good form and moderate strength or coordination.
 
 ---
 
@@ -110,15 +110,14 @@
 - **Kettlebell Alternating Row** — Kettlebell | Target: Upper Back
 - **Kettlebell Single Arm Row** — Kettlebell | Target: Upper Back
 
-### Cardio (7 exercises)
+### Cardio (6 exercises)
 
 - **Burpee** — Body Weight | Target: Cardiovascular
 - **Semi Squat Jump** — Body Weight | Target: Cardiovascular
 - **Burpee (Time)** — Body Weight | Target: Cardiovascular
 - **Scissor Jumps** — Body Weight | Target: Cardiovascular
-- **Bear Crawl (Time)** — Body Weight | Target: Cardiovascular
+- **Bear Crawl** — Body Weight | Target: Cardiovascular
 - **Skater Hops** — Body Weight | Target: Cardiovascular
-- **Bear Crawl (Distance)** — Body Weight | Target: Cardiovascular
 
 ### Chest (43 exercises)
 

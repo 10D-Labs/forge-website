@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A lying twist where one bent leg crosses over your body while your arms stay out wide. It stretches the glutes, lower back and the sides of your waist. Beginner legs exercise using body weight. Targets glutes, also works hamstrings, quadriceps.
+A lying twist where one bent leg crosses over your body while your arms stay out wide. It stretches the glutes, lower back and the sides of your waist. Beginner legs exercise using body weight. Targets glutes, also works hamstrings, quads.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Hamstrings, Quadriceps
+- **Secondary Muscles:** Hamstrings, Quads
 - **Difficulty:** Beginner
 - **Category:** Mobility
 
@@ -48,7 +48,7 @@ Straight legs increase the stretch intensity. If straight legs cause lower back 
 
 ### What muscles does the Iron Cross Stretch work?
 
-The Iron Cross Stretch primarily targets the glutes, with secondary activation in the hamstrings, quadriceps. It's classified as a mobility exercise for the legs.
+The Iron Cross Stretch primarily targets the glutes, with secondary activation in the hamstrings, quads. It's classified as a mobility exercise for the legs.
 
 ### Is the Iron Cross Stretch good for beginners?
 

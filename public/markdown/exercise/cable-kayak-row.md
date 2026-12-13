@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A standing straight-arm cable pull from a high pulley, sweeping the bar down to one hip and then the other like a paddle stroke. It works the lats, with help from the abs and obliques as you turn. Intermediate back exercise using cable. Targets lats, also works obliques, rhomboids, rear deltoids.
+A standing straight-arm cable pull from a high pulley, sweeping the bar down to one hip and then the other like a paddle stroke. It works the lats, with help from the abs and obliques as you turn. Intermediate back exercise using cable. Targets lats, also works obliques, rhomboids, rear delts.
 
 - **Body Part:** Back
 - **Equipment:** Cable
 - **Target Muscle:** Lats
-- **Secondary Muscles:** Obliques, Rhomboids, Rear Deltoids
+- **Secondary Muscles:** Obliques, Rhomboids, Rear Delts
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Yes, anchor a band at a low point and perform the same alternating rowing motion
 
 ### What muscles does the Cable Kayak Row work?
 
-The Cable Kayak Row primarily targets the lats, with secondary activation in the obliques, rhomboids, rear deltoids. It's classified as a strength exercise for the back.
+The Cable Kayak Row primarily targets the lats, with secondary activation in the obliques, rhomboids, rear delts. It's classified as a strength exercise for the back.
 
 ### Is the Cable Kayak Row good for beginners?
 

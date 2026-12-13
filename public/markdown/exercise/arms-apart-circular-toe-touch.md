@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A standing move that sweeps straight arms down to your toes and back up overhead in a wide arc. It works the glutes and stretches the hamstrings. Intermediate legs exercise using body weight. Targets glutes, also works hamstrings, quadriceps, calves.
+A standing move that sweeps straight arms down to your toes and back up overhead in a wide arc. It works the glutes and stretches the hamstrings. Intermediate legs exercise using body weight. Targets glutes, also works hamstrings, quads, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Hamstrings, Quadriceps, Calves
+- **Secondary Muscles:** Hamstrings, Quads, Calves
 - **Difficulty:** Intermediate
 - **Category:** Balance
 
@@ -48,7 +48,7 @@ Aim for 8-10 controlled reps per side. The quality of each reach and the stabili
 
 ### What muscles does the Arms Apart Circular Toe Touch work?
 
-The Arms Apart Circular Toe Touch primarily targets the glutes, with secondary activation in the hamstrings, quadriceps, calves. It's classified as a balance exercise for the legs.
+The Arms Apart Circular Toe Touch primarily targets the glutes, with secondary activation in the hamstrings, quads, calves. It's classified as a balance exercise for the legs.
 
 ### Is the Arms Apart Circular Toe Touch good for beginners?
 

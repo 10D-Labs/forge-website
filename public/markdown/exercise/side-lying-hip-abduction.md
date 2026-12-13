@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A side-lying leg raise where you lift your straight top leg up and lower it. It works the outer hips, with help from the glutes. Beginner legs exercise using body weight. Targets abductors, also works glutes, quadriceps.
+A side-lying leg raise where you lift your straight top leg up and lower it. It works the outer hips, with help from the glutes. Beginner legs exercise using body weight. Targets abductors, also works glutes, quads.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Abductors
-- **Secondary Muscles:** Glutes, Quadriceps
+- **Secondary Muscles:** Glutes, Quads
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ About 30-45 degrees. Going higher usually means rolling the hips or bending at t
 
 ### What muscles does the Side Lying Hip Abduction work?
 
-The Side Lying Hip Abduction primarily targets the abductors, with secondary activation in the glutes, quadriceps. It's classified as a strength exercise for the legs.
+The Side Lying Hip Abduction primarily targets the abductors, with secondary activation in the glutes, quads. It's classified as a strength exercise for the legs.
 
 ### Is the Side Lying Hip Abduction good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A one-leg squat holding a kettlebell at your chest, with the other leg held straight out in front. It works the glutes, quads, hamstrings and calves, and takes real strength, balance and flexibility. Advanced legs exercise using kettlebell. Targets glutes, also works quadriceps, hamstrings, calves.
+A one-leg squat holding a kettlebell at your chest, with the other leg held straight out in front. It works the glutes, quads, hamstrings and calves, and takes real strength, balance and flexibility. Advanced legs exercise using kettlebell. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Kettlebell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Advanced
 - **Category:** Strength
 
@@ -45,7 +45,7 @@ Surprisingly, it can be easier for some people because the kettlebell acts as a 
 
 ### What muscles does the Kettlebell Pistol Squat work?
 
-The Kettlebell Pistol Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Kettlebell Pistol Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Kettlebell Pistol Squat good for beginners?
 

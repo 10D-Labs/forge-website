@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A row done standing upright, pulling the dumbbells up and back along your sides with your elbows out. It works the rear shoulders and upper back. Intermediate shoulders exercise using dumbbell. Targets shoulders, also works trapezius, rhomboids.
+A row done standing upright, pulling the dumbbells up and back along your sides with your elbows out. It works the rear shoulders and upper back. Intermediate shoulders exercise using dumbbell. Targets shoulders, also works traps, rhomboids.
 
 - **Body Part:** Shoulders
 - **Equipment:** Dumbbell
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Rhomboids
+- **Secondary Muscles:** Traps, Rhomboids
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -47,7 +47,7 @@ Light to moderate. If you need to swing or shrug to move the weight, it is too h
 
 ### What muscles does the Dumbbell Standing Rear Delt Row work?
 
-The Dumbbell Standing Rear Delt Row primarily targets the shoulders, with secondary activation in the trapezius, rhomboids. It's classified as a strength exercise for the shoulders.
+The Dumbbell Standing Rear Delt Row primarily targets the shoulders, with secondary activation in the traps, rhomboids. It's classified as a strength exercise for the shoulders.
 
 ### Is the Dumbbell Standing Rear Delt Row good for beginners?
 

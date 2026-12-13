@@ -18,7 +18,7 @@
 - **Band Single Arm Standing Low Row** — Target: Upper Back | Secondary: Biceps, Shoulders
 - **Band Underhand Pulldown** — Target: Lats | Secondary: Biceps, Forearms
 - **Band Shrug** — Target: Traps | Secondary: Shoulders
-- **Band Fixed Back Underhand Pulldown** — Target: Lats | Secondary: Biceps, Rhomboids, Rear Deltoids
+- **Band Fixed Back Underhand Pulldown** — Target: Lats | Secondary: Biceps, Rhomboids, Rear Delts
 - **Band Fixed Back Close Grip Pulldown** — Target: Lats | Secondary: Biceps, Forearms
 - **Resistance Band Seated Straight Back Row** — Target: Upper Back | Secondary: Biceps, Shoulders
 

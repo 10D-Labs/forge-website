@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A forward lunge where you pass a kettlebell under your front thigh from one hand to the other, switching legs each rep. It works the glutes and quads and tests your balance. Intermediate legs exercise using kettlebell. Targets glutes, also works quadriceps, hamstrings, calves.
+A forward lunge where you pass a kettlebell under your front thigh from one hand to the other, switching legs each rep. It works the glutes and quads and tests your balance. Intermediate legs exercise using kettlebell. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Kettlebell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -45,7 +45,7 @@ Start light (8-12 kg) to master the coordination of lunging and passing simultan
 
 ### What muscles does the Kettlebell Lunge Pass Through work?
 
-The Kettlebell Lunge Pass Through primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Kettlebell Lunge Pass Through primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Kettlebell Lunge Pass Through good for beginners?
 

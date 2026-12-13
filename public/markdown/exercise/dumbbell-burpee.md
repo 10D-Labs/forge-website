@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A burpee done holding a dumbbell in each hand: squat, jump back to a plank on the dumbbells, jump in, then stand and jump. It works the whole body and raises your heart rate. Advanced cardio exercise using dumbbell. Targets cardiovascular, also works quadriceps, hamstrings, calves, shoulders, triceps, core.
+A burpee done holding a dumbbell in each hand: squat, jump back to a plank on the dumbbells, jump in, then stand and jump. It works the whole body and raises your heart rate. Advanced cardio exercise using dumbbell. Targets cardiovascular, also works quads, hamstrings, calves, shoulders, triceps, core.
 
 - **Body Part:** Cardio
 - **Equipment:** Dumbbell
 - **Target Muscle:** Cardiovascular
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves, Shoulders, Triceps, Core
+- **Secondary Muscles:** Quads, Hamstrings, Calves, Shoulders, Triceps, Core
 - **Difficulty:** Advanced
 - **Category:** Cardio
 
@@ -49,7 +49,7 @@ Start with 3 sets of 5-8 reps. They are significantly more demanding than regula
 
 ### What muscles does the Dumbbell Burpee work?
 
-The Dumbbell Burpee primarily targets the cardiovascular, with secondary activation in the quadriceps, hamstrings, calves, shoulders, triceps, core. It's classified as a cardio exercise for the cardio.
+The Dumbbell Burpee primarily targets the cardiovascular, with secondary activation in the quads, hamstrings, calves, shoulders, triceps, core. It's classified as a cardio exercise for the cardio.
 
 ### Is the Dumbbell Burpee good for beginners?
 

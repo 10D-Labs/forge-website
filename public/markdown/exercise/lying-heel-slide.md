@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A lying move where you slide one heel toward your glutes and back out, bending and straightening the knee. It works the hamstrings on the back of the thigh. Intermediate legs exercise using body weight. Targets hamstrings, also works glutes, quadriceps.
+A lying move where you slide one heel toward your glutes and back out, bending and straightening the knee. It works the hamstrings on the back of the thigh. Intermediate legs exercise using body weight. Targets hamstrings, also works glutes, quads.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Hamstrings
-- **Secondary Muscles:** Glutes, Quadriceps
+- **Secondary Muscles:** Glutes, Quads
 - **Difficulty:** Intermediate
 - **Category:** Mobility
 
@@ -48,7 +48,7 @@ A towel or sock under your heel on a smooth floor reduces friction.
 
 ### What muscles does the Lying Heel Slide work?
 
-The Lying Heel Slide primarily targets the hamstrings, with secondary activation in the glutes, quadriceps. It's classified as a mobility exercise for the legs.
+The Lying Heel Slide primarily targets the hamstrings, with secondary activation in the glutes, quads. It's classified as a mobility exercise for the legs.
 
 ### Is the Lying Heel Slide good for beginners?
 

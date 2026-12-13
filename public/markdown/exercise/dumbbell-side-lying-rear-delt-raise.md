@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A one-arm raise done lying on your side, lifting the dumbbell from the floor until your arm points at the ceiling. It works the rear shoulders and upper back. Beginner shoulders exercise using dumbbell. Targets shoulders, also works trapezius, rhomboids.
+A one-arm raise done lying on your side, lifting the dumbbell from the floor until your arm points at the ceiling. It works the rear shoulders and upper back. Beginner shoulders exercise using dumbbell. Targets shoulders, also works traps, rhomboids.
 
 - **Body Part:** Shoulders
 - **Equipment:** Dumbbell
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Rhomboids
+- **Secondary Muscles:** Traps, Rhomboids
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Yes. Lying on your side on an incline bench gives a slightly longer range of mot
 
 ### What muscles does the Dumbbell Side Lying Rear Delt Raise work?
 
-The Dumbbell Side Lying Rear Delt Raise primarily targets the shoulders, with secondary activation in the trapezius, rhomboids. It's classified as a strength exercise for the shoulders.
+The Dumbbell Side Lying Rear Delt Raise primarily targets the shoulders, with secondary activation in the traps, rhomboids. It's classified as a strength exercise for the shoulders.
 
 ### Is the Dumbbell Side Lying Rear Delt Raise good for beginners?
 

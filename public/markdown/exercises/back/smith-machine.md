@@ -14,7 +14,7 @@
 
 - **Smith Back Shrug** — Target: Traps | Secondary: Shoulders
 - **Smith Shrug** — Target: Traps | Secondary: Shoulders
-- **Smith Narrow Row** — Target: Upper Back | Secondary: Biceps, Rear Deltoids
+- **Smith Narrow Row** — Target: Upper Back | Secondary: Biceps, Rear Delts
 
 ### Intermediate (2 exercises)
 

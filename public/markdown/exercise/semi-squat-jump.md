@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A jump from a shallow squat, landing back in the squat and going again right away. It raises your heart rate and works the quads, hamstrings and calves. Intermediate cardio exercise using body weight. Targets cardiovascular, also works quadriceps, hamstrings, calves.
+A jump from a shallow squat, landing back in the squat and going again right away. It raises your heart rate and works the quads, hamstrings and calves. Intermediate cardio exercise using body weight. Targets cardiovascular, also works quads, hamstrings, calves.
 
 - **Body Part:** Cardio
 - **Equipment:** Body Weight
 - **Target Muscle:** Cardiovascular
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Cardio
 
@@ -48,7 +48,7 @@ For conditioning, do 10-15 reps per set for 3-5 sets with 30-60 seconds rest. Fo
 
 ### What muscles does the Semi Squat Jump work?
 
-The Semi Squat Jump primarily targets the cardiovascular, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a cardio exercise for the cardio.
+The Semi Squat Jump primarily targets the cardiovascular, with secondary activation in the quads, hamstrings, calves. It's classified as a cardio exercise for the cardio.
 
 ### Is the Semi Squat Jump good for beginners?
 

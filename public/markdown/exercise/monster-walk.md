@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A side-stepping walk with your knees slightly bent and hands on your hips. It works the glutes, especially at the sides of your hips. Beginner legs exercise using body weight. Targets glutes, also works hamstrings, quadriceps.
+A side-stepping walk with your knees slightly bent and hands on your hips. It works the glutes, especially at the sides of your hips. Beginner legs exercise using body weight. Targets glutes, also works hamstrings, quads.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Hamstrings, Quadriceps
+- **Secondary Muscles:** Hamstrings, Quads
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ They make an excellent glute activation drill before squats or Deadlifts. Doing 
 
 ### What muscles does the Monster Walk work?
 
-The Monster Walk primarily targets the glutes, with secondary activation in the hamstrings, quadriceps. It's classified as a strength exercise for the legs.
+The Monster Walk primarily targets the glutes, with secondary activation in the hamstrings, quads. It's classified as a strength exercise for the legs.
 
 ### Is the Monster Walk good for beginners?
 

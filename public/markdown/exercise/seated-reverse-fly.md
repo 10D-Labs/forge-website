@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A reverse fly done sitting in a machine with your chest against a pad, opening your arms wide and back. It works the backs of the shoulders, with help from the upper back. Beginner shoulders exercise using machine. Targets shoulders, also works trapezius, rhomboids.
+A reverse fly done sitting in a machine with your chest against a pad, opening your arms wide and back. It works the backs of the shoulders, with help from the upper back. Beginner shoulders exercise using machine. Targets shoulders, also works traps, rhomboids.
 
 - **Body Part:** Shoulders
 - **Equipment:** Machine
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Rhomboids
+- **Secondary Muscles:** Traps, Rhomboids
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Doing them before pressing can pre-activate your rear delts and improve shoulder
 
 ### What muscles does the Seated Reverse Fly work?
 
-The Seated Reverse Fly primarily targets the shoulders, with secondary activation in the trapezius, rhomboids. It's classified as a strength exercise for the shoulders.
+The Seated Reverse Fly primarily targets the shoulders, with secondary activation in the traps, rhomboids. It's classified as a strength exercise for the shoulders.
 
 ### Is the Seated Reverse Fly good for beginners?
 

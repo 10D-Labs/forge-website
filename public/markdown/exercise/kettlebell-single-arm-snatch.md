@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-An explosive one-arm move that swings a kettlebell from between your legs to straight overhead in one motion. It works the shoulders, plus the upper back, forearms and abs. Advanced shoulders exercise using kettlebell. Targets shoulders, also works trapezius, forearms, core.
+An explosive one-arm move that swings a kettlebell from between your legs to straight overhead in one motion. It works the shoulders, plus the upper back, forearms and abs. Advanced shoulders exercise using kettlebell. Targets shoulders, also works traps, forearms, core.
 
 - **Body Part:** Shoulders
 - **Equipment:** Kettlebell
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Forearms, Core
+- **Secondary Muscles:** Traps, Forearms, Core
 - **Difficulty:** Advanced
 - **Category:** Strength
 
@@ -45,7 +45,7 @@ The Simple & Sinister standard is 100 snatches in 5 minutes with a 24 kg (men) o
 
 ### What muscles does the Kettlebell Single Arm Snatch work?
 
-The Kettlebell Single Arm Snatch primarily targets the shoulders, with secondary activation in the trapezius, forearms, core. It's classified as a strength exercise for the shoulders.
+The Kettlebell Single Arm Snatch primarily targets the shoulders, with secondary activation in the traps, forearms, core. It's classified as a strength exercise for the shoulders.
 
 ### Is the Kettlebell Single Arm Snatch good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A front raise that keeps going past shoulder height until the dumbbells are above your head. It works the front of the shoulders. Intermediate shoulders exercise using dumbbell. Targets shoulders, also works trapezius, biceps.
+A front raise that keeps going past shoulder height until the dumbbells are above your head. It works the front of the shoulders. Intermediate shoulders exercise using dumbbell. Targets shoulders, also works traps, biceps.
 
 - **Body Part:** Shoulders
 - **Equipment:** Dumbbell
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Biceps
+- **Secondary Muscles:** Traps, Biceps
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -47,7 +47,7 @@ Lighter than standard front raises, about 30-40% less. The extended range of mot
 
 ### What muscles does the Dumbbell Standing Front Raise Above Head work?
 
-The Dumbbell Standing Front Raise Above Head primarily targets the shoulders, with secondary activation in the trapezius, biceps. It's classified as a strength exercise for the shoulders.
+The Dumbbell Standing Front Raise Above Head primarily targets the shoulders, with secondary activation in the traps, biceps. It's classified as a strength exercise for the shoulders.
 
 ### Is the Dumbbell Standing Front Raise Above Head good for beginners?
 

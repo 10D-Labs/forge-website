@@ -13,55 +13,55 @@
 ### Beginner (23 exercises)
 
 - **Dumbbell Lateral Raise** — Target: Shoulders | Secondary: Traps
-- **Dumbbell Front Raise** — Target: Shoulders | Secondary: Biceps, Trapezius
-- **Dumbbell Seated Front Raise** — Target: Shoulders | Secondary: Trapezius, Biceps
+- **Dumbbell Front Raise** — Target: Shoulders | Secondary: Biceps, Traps
+- **Dumbbell Seated Front Raise** — Target: Shoulders | Secondary: Traps, Biceps
 - **Dumbbell Seated Lateral Raise** — Target: Shoulders | Secondary: Traps, Upper Back
 - **Dumbbell Seated Shoulder Press** — Target: Shoulders | Secondary: Triceps, Upper Back
 - **Dumbbell Upright Row** — Target: Shoulders | Secondary: Traps, Biceps
 - **Dumbbell Bench Seated Press** — Target: Shoulders | Secondary: Triceps, Chest
 - **Dumbbell Full Can Lateral Raise** — Target: Shoulders | Secondary: Traps, Rotator Cuff
-- **Dumbbell Single Arm Lateral Raise** — Target: Shoulders | Secondary: Trapezius, Triceps
-- **Supported Dumbbell Single Arm Reverse Fly** — Target: Shoulders | Secondary: Trapezius, Rhomboids
+- **Dumbbell Single Arm Lateral Raise** — Target: Shoulders | Secondary: Traps, Triceps
+- **Supported Dumbbell Single Arm Reverse Fly** — Target: Shoulders | Secondary: Traps, Rhomboids
 - **Dumbbell Single Arm Upright Row** — Target: Shoulders | Secondary: Traps, Biceps
-- **Dumbbell Seated Alternate Front Raise** — Target: Shoulders | Secondary: Trapezius, Biceps
+- **Dumbbell Seated Alternate Front Raise** — Target: Shoulders | Secondary: Traps, Biceps
 - **Dumbbell Standing Alternate Overhead Press** — Target: Shoulders | Secondary: Triceps, Core
 - **Dumbbell Standing Palms in Press** — Target: Shoulders | Secondary: Triceps, Chest
 - **Dumbbell W Press** — Target: Shoulders | Secondary: Triceps, Chest
-- **Dumbbell Side Lying Rear Delt Raise** — Target: Shoulders | Secondary: Trapezius, Rhomboids
-- **Dumbbell Single Arm Lateral Raise with Support** — Target: Shoulders | Secondary: Trapezius, Rotator Cuff
+- **Dumbbell Side Lying Rear Delt Raise** — Target: Shoulders | Secondary: Traps, Rhomboids
+- **Dumbbell Single Arm Lateral Raise with Support** — Target: Shoulders | Secondary: Traps, Rotator Cuff
 - **Dumbbell Seated Alternate Press** — Target: Shoulders | Secondary: Triceps, Chest
 - **Dumbbell Neutral Grip Seated Shoulder Press** — Target: Shoulders | Secondary: Triceps, Upper Back
-- **Dumbbell Side Lying One Hand Raise** — Target: Shoulders | Secondary: Trapezius, Rhomboids
+- **Dumbbell Side Lying One Hand Raise** — Target: Shoulders | Secondary: Traps, Rhomboids
 - **Dumbbell Standing Alternate Front Raise** — Target: Shoulders | Secondary: Traps, Forearms
 - **Dumbbell Lying External Shoulder Rotation** — Target: Shoulders | Secondary: Rotator Cuff, Triceps
 - **Dumbbell Seated Alternate Shoulder Press** — Target: Shoulders | Secondary: Triceps, Upper Back
 
 ### Intermediate (26 exercises)
 
-- **Dumbbell Incline Front Raise** — Target: Shoulders | Secondary: Trapezius, Triceps
+- **Dumbbell Incline Front Raise** — Target: Shoulders | Secondary: Traps, Triceps
 - **Dumbbell Incline Rear Lateral Raise** — Target: Shoulders | Secondary: Traps, Rhomboids
-- **Dumbbell Lateral to Front Raise** — Target: Shoulders | Secondary: Trapezius, Biceps
+- **Dumbbell Lateral to Front Raise** — Target: Shoulders | Secondary: Traps, Biceps
 - **Dumbbell Lying Rear Lateral Raise** — Target: Shoulders | Secondary: Traps, Rhomboids
-- **Dumbbell Single Arm Rear Delt Row** — Target: Shoulders | Secondary: Trapezius, Rhomboids
-- **Dumbbell Seated Bent Over Rear Fly** — Target: Shoulders | Secondary: Trapezius, Rhomboids
+- **Dumbbell Single Arm Rear Delt Row** — Target: Shoulders | Secondary: Traps, Rhomboids
+- **Dumbbell Seated Bent Over Rear Fly** — Target: Shoulders | Secondary: Traps, Rhomboids
 - **Dumbbell Rear Lateral Raise** — Target: Shoulders | Secondary: Traps, Rhomboids
-- **Dumbbell Incline Reverse Fly** — Target: Shoulders | Secondary: Trapezius, Rhomboids
-- **Dumbbell Incline Rotation Reverse Fly** — Target: Shoulders | Secondary: Trapezius, Rhomboids
-- **Dumbbell Standing Front Raise Above Head** — Target: Shoulders | Secondary: Trapezius, Biceps
+- **Dumbbell Incline Reverse Fly** — Target: Shoulders | Secondary: Traps, Rhomboids
+- **Dumbbell Incline Rotation Reverse Fly** — Target: Shoulders | Secondary: Traps, Rhomboids
+- **Dumbbell Standing Front Raise Above Head** — Target: Shoulders | Secondary: Traps, Biceps
 - **Dumbbell Standing Overhead Press** — Target: Shoulders | Secondary: Triceps, Upper Back
 - **Dumbbell Arnold Press** — Target: Shoulders | Secondary: Triceps, Upper Chest
-- **Dumbbell Standing Rear Delt Row** — Target: Shoulders | Secondary: Trapezius, Rhomboids
+- **Dumbbell Standing Rear Delt Row** — Target: Shoulders | Secondary: Traps, Rhomboids
 - **Dumbbell Incline T-raise** — Target: Shoulders | Secondary: Traps, Rhomboids
-- **Dumbbell Iron Cross** — Target: Shoulders | Secondary: Quadriceps, Glutes
+- **Dumbbell Iron Cross** — Target: Shoulders | Secondary: Quads, Glutes
 - **Dumbbell Single Arm Shoulder Press** — Target: Shoulders | Secondary: Triceps, Upper Back
 - **Head Supported Dumbbell Rear Lateral Raise** — Target: Shoulders | Secondary: Traps, Rhomboids
 - **Dumbbell Push Press** — Target: Shoulders | Secondary: Triceps, Core
 - **Dumbbell Standing Around World** — Target: Shoulders | Secondary: Triceps, Forearms
 - **Dumbbell Scott Press** — Target: Shoulders | Secondary: Triceps, Chest
 - **Dumbbell Standing Alternate Shoulder Press** — Target: Shoulders | Secondary: Triceps, Core
-- **Dumbbell Incline Single Arm Lateral Raise** — Target: Shoulders | Secondary: Trapezius, Triceps
+- **Dumbbell Incline Single Arm Lateral Raise** — Target: Shoulders | Secondary: Traps, Triceps
 - **Dumbbell Lying Single Arm Rear Lateral Raise** — Target: Shoulders | Secondary: Traps, Rhomboids
-- **Dumbbell Standing External Shoulder Rotation** — Target: Shoulders | Secondary: Rotator Cuff, Trapezius
+- **Dumbbell Standing External Shoulder Rotation** — Target: Shoulders | Secondary: Rotator Cuff, Traps
 - **Dumbbell Single Arm Overhead Carry** — Target: Shoulders | Secondary: Traps, Core
 - **Dumbbell Standing Single Arm Palm in Press** — Target: Shoulders | Secondary: Triceps, Core
 

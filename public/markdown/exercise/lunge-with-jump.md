@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A reverse lunge that ends in a jump, driving your back knee up to hip height as you leave the floor. It works the glutes and quads, with help from the hamstrings and calves. Advanced legs exercise using body weight. Targets glutes, also works quadriceps, hamstrings, calves.
+A reverse lunge that ends in a jump, driving your back knee up to hip height as you leave the floor. It works the glutes and quads, with help from the hamstrings and calves. Advanced legs exercise using body weight. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Advanced
 - **Category:** Plyometrics
 
@@ -49,7 +49,7 @@ The plyometric impact is demanding on joints and muscles. Limit jump lunges to 2
 
 ### What muscles does the Lunge with Jump work?
 
-The Lunge with Jump primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a plyometrics exercise for the legs.
+The Lunge with Jump primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a plyometrics exercise for the legs.
 
 ### Is the Lunge with Jump good for beginners?
 

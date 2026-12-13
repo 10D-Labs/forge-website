@@ -15,22 +15,22 @@
 - **Assisted Pullup** — Target: Lats | Secondary: Biceps, Forearms
 - **Assisted Chinup** — Target: Lats | Secondary: Biceps, Forearms
 - **Shrug** — Target: Traps | Secondary: Shoulders
-- **Front Pulldown** — Target: Lats | Secondary: Biceps, Rhomboids, Rear Deltoids
+- **Front Pulldown** — Target: Lats | Secondary: Biceps, Rhomboids, Rear Delts
 - **Narrow Grip Seated Row** — Target: Upper Back | Secondary: Biceps, Forearms
 - **T-Bar Row** — Target: Upper Back | Secondary: Biceps, Forearms
 - **Reverse T-Bar Row** — Target: Upper Back | Secondary: Biceps, Forearms
 - **Seated Row** — Target: Upper Back | Secondary: Biceps, Forearms
 - **Assisted Close Neutral Grip Pullup** — Target: Lats | Secondary: Biceps, Forearms
 - **Back Extension** — Target: Lower Back | Secondary: Glutes, Hamstrings
-- **High Row** — Target: Upper Back | Secondary: Biceps, Rear Deltoids
-- **Reverse Grip Lat Pulldown** — Target: Lats | Secondary: Biceps, Rhomboids, Rear Deltoids
+- **High Row** — Target: Upper Back | Secondary: Biceps, Rear Delts
+- **Reverse Grip Lat Pulldown** — Target: Lats | Secondary: Biceps, Rhomboids, Rear Delts
 - **Unilateral Row** — Target: Upper Back | Secondary: Biceps, Forearms
 - **Pullover** — Target: Lats | Secondary: Triceps, Shoulders
 
 ### Intermediate (4 exercises)
 
 - **Alternating Narrow Grip Seated Row** — Target: Upper Back | Secondary: Biceps, Forearms
-- **Single Arm Lateral Wide Pulldown** — Target: Lats | Secondary: Biceps, Rhomboids, Rear Deltoids
+- **Single Arm Lateral Wide Pulldown** — Target: Lats | Secondary: Biceps, Rhomboids, Rear Delts
 - **T-Bar Reverse Grip Row** — Target: Upper Back | Secondary: Biceps, Forearms
 - **Single Arm Lateral High Row** — Target: Upper Back | Secondary: Biceps, Shoulders
 

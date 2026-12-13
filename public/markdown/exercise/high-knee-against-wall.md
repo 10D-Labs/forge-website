@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-Running in place with high knees while leaning on a wall for support. It raises your heart rate and works the quads, hamstrings, glutes and calves. Beginner cardio exercise using body weight. Targets cardiovascular, also works quadriceps, hamstrings, glutes, calves.
+Running in place with high knees while leaning on a wall for support. It raises your heart rate and works the quads, hamstrings, glutes and calves. Beginner cardio exercise using body weight. Targets cardiovascular, also works quads, hamstrings, glutes, calves.
 
 - **Body Part:** Cardio
 - **Equipment:** Body Weight
 - **Target Muscle:** Cardiovascular
-- **Secondary Muscles:** Quadriceps, Hamstrings, Glutes, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Glutes, Calves
 - **Difficulty:** Beginner
 - **Category:** Cardio
 
@@ -48,7 +48,7 @@ Yes, they elevate your heart rate, activate the hip flexors and glutes, and rehe
 
 ### What muscles does the High Knee Against Wall work?
 
-The High Knee Against Wall primarily targets the cardiovascular, with secondary activation in the quadriceps, hamstrings, glutes, calves. It's classified as a cardio exercise for the cardio.
+The High Knee Against Wall primarily targets the cardiovascular, with secondary activation in the quads, hamstrings, glutes, calves. It's classified as a cardio exercise for the cardio.
 
 ### Is the High Knee Against Wall good for beginners?
 

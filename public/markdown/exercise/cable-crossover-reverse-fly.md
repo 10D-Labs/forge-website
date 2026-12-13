@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A rear fly done bent forward between two low cables, each hand holding the cable from the opposite side. It works the backs of the shoulders and the upper back. Intermediate shoulders exercise using cable. Targets shoulders, also works rhomboids, trapezius.
+A rear fly done bent forward between two low cables, each hand holding the cable from the opposite side. It works the backs of the shoulders and the upper back. Intermediate shoulders exercise using cable. Targets shoulders, also works rhomboids, traps.
 
 - **Body Part:** Shoulders
 - **Equipment:** Cable
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Rhomboids, Trapezius
+- **Secondary Muscles:** Rhomboids, Traps
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -45,7 +45,7 @@ Rear delts respond well to higher reps. Aim for 3-4 sets of 12-20 reps with a co
 
 ### What muscles does the Cable Crossover Reverse Fly work?
 
-The Cable Crossover Reverse Fly primarily targets the shoulders, with secondary activation in the rhomboids, trapezius. It's classified as a strength exercise for the shoulders.
+The Cable Crossover Reverse Fly primarily targets the shoulders, with secondary activation in the rhomboids, traps. It's classified as a strength exercise for the shoulders.
 
 ### Is the Cable Crossover Reverse Fly good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A bent-over barbell row with a wide grip, pulling the bar to your chest. It works the backs of the shoulders, plus the upper back and biceps. Intermediate shoulders exercise using barbell. Targets shoulders, also works trapezius, rhomboids, biceps.
+A bent-over barbell row with a wide grip, pulling the bar to your chest. It works the backs of the shoulders, plus the upper back and biceps. Intermediate shoulders exercise using barbell. Targets shoulders, also works traps, rhomboids, biceps.
 
 - **Body Part:** Shoulders
 - **Equipment:** Barbell
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Rhomboids, Biceps
+- **Secondary Muscles:** Traps, Rhomboids, Biceps
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Yes. Strengthening the rear delts, rhomboids, and mid traps through exercises li
 
 ### What muscles does the Barbell Rear Delt Row work?
 
-The Barbell Rear Delt Row primarily targets the shoulders, with secondary activation in the trapezius, rhomboids, biceps. It's classified as a strength exercise for the shoulders.
+The Barbell Rear Delt Row primarily targets the shoulders, with secondary activation in the traps, rhomboids, biceps. It's classified as a strength exercise for the shoulders.
 
 ### Is the Barbell Rear Delt Row good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A lunge where your feet stay planted in a long split stance and you sink low holding a plate. It works the glutes and quads and stretches the front of the back hip. Intermediate legs exercise using weight plate. Targets glutes, also works quadriceps, hamstrings, calves.
+A lunge where your feet stay planted in a long split stance and you sink low holding a plate. It works the glutes and quads and stretches the front of the back hip. Intermediate legs exercise using weight plate. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Weight Plate
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Very. The Weighted Stretch Lunge is one of the best loaded hip flexor stretches 
 
 ### What muscles does the Weighted Stretch Lunge work?
 
-The Weighted Stretch Lunge primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Weighted Stretch Lunge primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Weighted Stretch Lunge good for beginners?
 

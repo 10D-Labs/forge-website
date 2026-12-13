@@ -20,7 +20,7 @@
 - **Barbell Incline Row** — Target: Upper Back | Secondary: Biceps, Forearms
 - **Landmine T-Bar Row** — Target: Upper Back | Secondary: Biceps, Forearms
 - **Barbell Pullover** — Target: Lats | Secondary: Chest, Triceps
-- **Barbell Skier** — Target: Lats | Secondary: Triceps, Rear Deltoids, Core
+- **Barbell Skier** — Target: Lats | Secondary: Triceps, Rear Delts, Core
 - **Single Arm Landmine Row** — Target: Upper Back | Secondary: Biceps, Forearms
 - **Barbell Pendlay Row** — Target: Upper Back | Secondary: Biceps, Forearms
 - **Barbell Single Arm Bent Over Row** — Target: Upper Back | Secondary: Biceps, Forearms

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-An incline press where your arms stay straight and only your shoulders move, pushing the bar a few inches higher. It works the serratus, the muscles on your ribs under your armpits, and the shoulders. Intermediate core exercise using smith machine. Targets serratus, also works shoulders, trapezius.
+An incline press where your arms stay straight and only your shoulders move, pushing the bar a few inches higher. It works the serratus, the muscles on your ribs under your armpits, and the shoulders. Intermediate core exercise using smith machine. Targets serratus, also works shoulders, traps.
 
 - **Body Part:** Core
 - **Equipment:** Smith Machine
 - **Target Muscle:** Serratus
-- **Secondary Muscles:** Shoulders, Trapezius
+- **Secondary Muscles:** Shoulders, Traps
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -49,7 +49,7 @@ The serratus responds well to moderate to high reps (12-20) with lighter weight.
 
 ### What muscles does the Smith Incline Shoulder Raises work?
 
-The Smith Incline Shoulder Raises primarily targets the serratus, with secondary activation in the shoulders, trapezius. It's classified as a strength exercise for the core.
+The Smith Incline Shoulder Raises primarily targets the serratus, with secondary activation in the shoulders, traps. It's classified as a strength exercise for the core.
 
 ### Is the Smith Incline Shoulder Raises good for beginners?
 

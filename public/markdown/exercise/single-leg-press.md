@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A leg press done one leg at a time on a 45-degree machine. It works the glutes, quads and hamstrings and can help even out strength differences between your legs. Intermediate legs exercise using machine. Targets glutes, also works quadriceps, hamstrings, calves.
+A leg press done one leg at a time on a 45-degree machine. It works the glutes, quads and hamstrings and can help even out strength differences between your legs. Intermediate legs exercise using machine. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Machine
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -50,7 +50,7 @@ No. Keep a slight bend at the top to maintain tension on the muscles and protect
 
 ### What muscles does the Single Leg Press work?
 
-The Single Leg Press primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Single Leg Press primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Single Leg Press good for beginners?
 

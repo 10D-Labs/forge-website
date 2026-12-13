@@ -15,7 +15,7 @@
 - **Band Alternating Bicep Curl** — Target: Biceps | Secondary: Forearms
 - **Band Concentration Curl** — Target: Biceps | Secondary: Forearms
 - **Band Single Arm Overhead Bicep Curl** — Target: Biceps | Secondary: Forearms, Shoulders
-- **Band Reverse Wrist Curl** — Target: Forearms | Secondary: Forearms
+- **Band Reverse Wrist Curl** — Target: Forearms
 - **Band Side Tricep Extension** — Target: Triceps | Secondary: Shoulders
 - **Band Wrist Curl** — Target: Forearms | Secondary: Biceps, Triceps
 - **Resistance Band Seated Bicep Curl** — Target: Biceps | Secondary: Forearms

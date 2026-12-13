@@ -2,7 +2,7 @@
 
 ## Quick Answer
 
-244 body weight exercises. Train anywhere, anytime. No gym required — build strength, endurance, and flexibility using just your body.
+241 body weight exercises. Train anywhere, anytime. No gym required — build strength, endurance, and flexibility using just your body.
 
 ---
 
@@ -71,10 +71,9 @@
 - **Bodyweight Standing Single Arm Row** — Beginner | Target: Upper Back
 - **Bodyweight Towel Standing Row** — Beginner | Target: Upper Back
 
-### Cardio (16 exercises)
+### Cardio (13 exercises)
 
-- **Run (Time)** — Beginner | Target: Cardiovascular
-- **Run (Distance)** — Beginner | Target: Cardiovascular
+- **Run** — Beginner | Target: Cardiovascular
 - **Mountain Climber** — Beginner | Target: Cardiovascular
 - **Burpee** — Intermediate | Target: Cardiovascular
 - **Semi Squat Jump** — Intermediate | Target: Cardiovascular
@@ -82,13 +81,11 @@
 - **Mountain Climber (Time)** — Beginner | Target: Cardiovascular
 - **Burpee (Time)** — Intermediate | Target: Cardiovascular
 - **Scissor Jumps** — Intermediate | Target: Cardiovascular
-- **Bear Crawl (Time)** — Intermediate | Target: Cardiovascular
+- **Bear Crawl** — Intermediate | Target: Cardiovascular
 - **Skater Hops** — Intermediate | Target: Cardiovascular
 - **High Knee Against Wall** — Beginner | Target: Cardiovascular
-- **Short Stride Run (Time)** — Beginner | Target: Cardiovascular
+- **Short Stride Run** — Beginner | Target: Cardiovascular
 - **Ski Step** — Beginner | Target: Cardiovascular
-- **Short Stride Run (Distance)** — Beginner | Target: Cardiovascular
-- **Bear Crawl (Distance)** — Intermediate | Target: Cardiovascular
 
 ### Chest (25 exercises)
 

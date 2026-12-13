@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A lunge done by stepping backward while holding a dumbbell in each hand. It works the glutes, with help from the quads, hamstrings and calves. Intermediate legs exercise using dumbbell. Targets glutes, also works quadriceps, hamstrings, calves.
+A lunge done by stepping backward while holding a dumbbell in each hand. It works the glutes, with help from the quads, hamstrings and calves. Intermediate legs exercise using dumbbell. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Dumbbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Both work. Alternating is more balanced for coordination. Doing all reps on one 
 
 ### What muscles does the Dumbbell Rear Lunge work?
 
-The Dumbbell Rear Lunge primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Dumbbell Rear Lunge primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Dumbbell Rear Lunge good for beginners?
 

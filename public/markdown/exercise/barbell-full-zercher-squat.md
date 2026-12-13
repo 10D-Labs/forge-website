@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A deep squat with the barbell held in the bends of your elbows instead of on your back. It works the glutes and quads, and your abs work hard to keep you upright. Advanced legs exercise using barbell. Targets glutes, also works quadriceps, hamstrings, calves, core.
+A deep squat with the barbell held in the bends of your elbows instead of on your back. It works the glutes and quads, and your abs work hard to keep you upright. Advanced legs exercise using barbell. Targets glutes, also works quads, hamstrings, calves, core.
 
 - **Body Part:** Legs
 - **Equipment:** Barbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves, Core
+- **Secondary Muscles:** Quads, Hamstrings, Calves, Core
 - **Difficulty:** Advanced
 - **Category:** Strength
 
@@ -49,7 +49,7 @@ Most people Zercher squat around 50-65% of their back squat. The limiting factor
 
 ### What muscles does the Barbell Full Zercher Squat work?
 
-The Barbell Full Zercher Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves, core. It's classified as a strength exercise for the legs.
+The Barbell Full Zercher Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves, core. It's classified as a strength exercise for the legs.
 
 ### Is the Barbell Full Zercher Squat good for beginners?
 

@@ -2,18 +2,16 @@
 
 ## Quick Answer
 
-4 treadmill exercises. undefined
+2 treadmill exercises. undefined
 
 ---
 
 ## All Treadmill Exercises by Body Part
 
-### Cardio (4 exercises)
+### Cardio (2 exercises)
 
-- **Treadmill Run (Time)** — Beginner | Target: Cardiovascular
-- **Walking on Incline Treadmill (Time)** — Beginner | Target: Cardiovascular
-- **Treadmill Run (Distance)** — Beginner | Target: Cardiovascular
-- **Walking on Incline Treadmill (Distance)** — Beginner | Target: Cardiovascular
+- **Treadmill Run** — Beginner | Target: Cardiovascular
+- **Walking on Incline Treadmill** — Beginner | Target: Cardiovascular
 
 ---
 

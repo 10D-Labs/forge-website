@@ -15,7 +15,7 @@ Barbell Lunge targets the glutes using barbell (Intermediate), while Walking Lun
 | Equipment | Barbell | Body Weight |
 | Difficulty | Intermediate | Intermediate |
 | Category | Strength | Strength |
-| Secondary | Quadriceps, Hamstrings, Calves | Quadriceps, Hamstrings, Calves |
+| Secondary | Quads, Hamstrings, Calves | Quads, Hamstrings, Calves |
 
 ## FAQ
 

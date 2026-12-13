@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A forward lunge holding one dumbbell in the hand opposite your front leg. It works the glutes and quads, and your trunk works to keep you from leaning. Intermediate legs exercise using dumbbell. Targets glutes, also works quadriceps, hamstrings, calves.
+A forward lunge holding one dumbbell in the hand opposite your front leg. It works the glutes and quads, and your trunk works to keep you from leaning. Intermediate legs exercise using dumbbell. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Dumbbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ The contralateral loading forces your core to resist rotation and lateral flexio
 
 ### What muscles does the Dumbbell Contralateral Forward Lunge work?
 
-The Dumbbell Contralateral Forward Lunge primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Dumbbell Contralateral Forward Lunge primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Dumbbell Contralateral Forward Lunge good for beginners?
 

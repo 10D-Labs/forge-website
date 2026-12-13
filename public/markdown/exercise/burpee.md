@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A full-body move that links a squat, a plank and a jump. It raises your heart rate and builds strength and endurance. Intermediate cardio exercise using body weight. Targets cardiovascular, also works quadriceps, hamstrings, calves, shoulders, chest.
+A full-body move that links a squat, a plank and a jump. It raises your heart rate and builds strength and endurance. Intermediate cardio exercise using body weight. Targets cardiovascular, also works quads, hamstrings, calves, shoulders, chest.
 
 - **Body Part:** Cardio
 - **Equipment:** Body Weight
 - **Target Muscle:** Cardiovascular
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves, Shoulders, Chest
+- **Secondary Muscles:** Quads, Hamstrings, Calves, Shoulders, Chest
 - **Difficulty:** Intermediate
 - **Category:** Cardio
 
@@ -49,7 +49,7 @@ Beginners aim for 6-8 per minute. Intermediate trainees target 10-12. Advanced a
 
 ### What muscles does the Burpee work?
 
-The Burpee primarily targets the cardiovascular, with secondary activation in the quadriceps, hamstrings, calves, shoulders, chest. It's classified as a cardio exercise for the cardio.
+The Burpee primarily targets the cardiovascular, with secondary activation in the quads, hamstrings, calves, shoulders, chest. It's classified as a cardio exercise for the cardio.
 
 ### Is the Burpee good for beginners?
 

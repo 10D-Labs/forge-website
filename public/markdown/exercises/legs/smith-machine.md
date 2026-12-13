@@ -13,16 +13,16 @@
 ### Beginner (5 exercises)
 
 - **Smith Chair Squat** — Target: Quads | Secondary: Glutes, Hamstrings, Calves
-- **Smith Deadlift** — Target: Glutes | Secondary: Hamstrings, Quadriceps, Lower Back
-- **Smith Leg Press** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Smith Deadlift** — Target: Glutes | Secondary: Hamstrings, Quads, Lower Back
+- **Smith Leg Press** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 - **Smith Standing Leg Calf Raise** — Target: Calves | Secondary: Hamstrings, Glutes
-- **Smith Sumo Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Smith Sumo Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 
 ### Intermediate (7 exercises)
 
 - **Smith Hack Squat** — Target: Quads | Secondary: Glutes, Hamstrings, Calves
-- **Smith Machine Clean Grip Front Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves, Core
-- **Smith Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Smith Machine Clean Grip Front Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves, Core
+- **Smith Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 - **Smith Bent Knee Good Morning** — Target: Glutes | Secondary: Hamstrings, Lower Back
 - **Smith Single Leg Split Squat** — Target: Quads | Secondary: Glutes, Hamstrings
 - **Smith Single Leg Floor Calf Raise** — Target: Calves | Secondary: Hamstrings, Glutes
@@ -30,7 +30,7 @@
 
 ### Advanced (1 exercises)
 
-- **Smith Split Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Smith Split Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 
 ---
 

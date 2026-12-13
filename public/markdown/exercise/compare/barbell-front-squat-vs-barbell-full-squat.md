@@ -15,7 +15,7 @@ Barbell Front Squat targets the glutes using barbell (Intermediate), while Barbe
 | Equipment | Barbell | Barbell |
 | Difficulty | Intermediate | Intermediate |
 | Category | Strength | Strength |
-| Secondary | Quadriceps, Hamstrings, Calves, Core | Quadriceps, Hamstrings, Calves, Core |
+| Secondary | Quads, Hamstrings, Calves, Core | Quads, Hamstrings, Calves, Core |
 
 ## FAQ
 

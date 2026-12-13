@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A small pull from a straight-arm hang where only your shoulder blades move, not your elbows. It works the traps across your upper back and builds shoulder control. Beginner back exercise using body weight. Targets traps, also works biceps, rhomboids, rear deltoids.
+A small pull from a straight-arm hang where only your shoulder blades move, not your elbows. It works the traps across your upper back and builds shoulder control. Beginner back exercise using body weight. Targets traps, also works biceps, rhomboids, rear delts.
 
 - **Body Part:** Back
 - **Equipment:** Body Weight
 - **Target Muscle:** Traps
-- **Secondary Muscles:** Biceps, Rhomboids, Rear Deltoids
+- **Secondary Muscles:** Biceps, Rhomboids, Rear Delts
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -47,7 +47,7 @@ They strengthen the muscles that control scapular position, which is often the r
 
 ### What muscles does the Scapular Pullup work?
 
-The Scapular Pullup primarily targets the traps, with secondary activation in the biceps, rhomboids, rear deltoids. It's classified as a strength exercise for the back.
+The Scapular Pullup primarily targets the traps, with secondary activation in the biceps, rhomboids, rear delts. It's classified as a strength exercise for the back.
 
 ### Is the Scapular Pullup good for beginners?
 

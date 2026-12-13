@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A lunge stepping forward from standing, then pushing back to where you started. It works the glutes, with help from the quads and hamstrings. Beginner legs exercise using body weight. Targets glutes, also works quadriceps, hamstrings, calves.
+A lunge stepping forward from standing, then pushing back to where you started. It works the glutes, with help from the quads and hamstrings. Beginner legs exercise using body weight. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ In a Forward Lunge, you step forward; in a reverse lunge, you step backward. Rev
 
 ### What muscles does the Forward Lunge work?
 
-The Forward Lunge primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Forward Lunge primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Forward Lunge good for beginners?
 

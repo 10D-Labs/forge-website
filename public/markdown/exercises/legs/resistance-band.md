@@ -14,16 +14,16 @@
 
 - **Band Bent Over Kickback** — Target: Glutes | Secondary: Hamstrings, Lower Back
 - **Band Pull Through** — Target: Glutes | Secondary: Hamstrings, Lower Back
-- **Seated Internal Hip Rotation** — Target: Glutes | Secondary: Hamstrings, Quadriceps
-- **Band Squat Row** — Target: Glutes | Secondary: Hamstrings, Quadriceps, Back
-- **Band Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
-- **Band Stepup** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Seated Internal Hip Rotation** — Target: Glutes | Secondary: Hamstrings, Quads
+- **Band Squat Row** — Target: Glutes | Secondary: Hamstrings, Quads, Back
+- **Band Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
+- **Band Stepup** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 - **Band Straight Leg Deadlift** — Target: Hamstrings | Secondary: Glutes, Lower Back
 - **Band Straight Back Stiff Leg Deadlift** — Target: Glutes | Secondary: Hamstrings, Lower Back
 - **Lying Calf Stretch with Band** — Target: Calves | Secondary: Hamstrings
 - **Peroneals Stretch** — Target: Calves | Secondary: Ankles, Feet
-- **Posterior Tibialis Stretch** — Target: Calves | Secondary: Hamstrings, Quadriceps
-- **Band Hip Lift** — Target: Glutes | Secondary: Hamstrings, Quadriceps
+- **Posterior Tibialis Stretch** — Target: Calves | Secondary: Hamstrings, Quads
+- **Band Hip Lift** — Target: Glutes | Secondary: Hamstrings, Quads
 - **Reclining Big Toe Pose with Band** — Target: Hamstrings | Secondary: Calves, Glutes
 - **Standing Hamstring and Calf Stretch with Band** — Target: Hamstrings | Secondary: Calves
 - **Resistance Band Seated Hip Abduction** — Target: Abductors | Secondary: Glutes, Hamstrings

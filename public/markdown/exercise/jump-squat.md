@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A squat that ends in a jump, using just your body weight. It builds leg power and works the glutes, with help from the quads, hamstrings and calves. Intermediate legs exercise using body weight. Targets glutes, also works quadriceps, hamstrings, calves.
+A squat that ends in a jump, using just your body weight. It builds leg power and works the glutes, with help from the quads, hamstrings and calves. Intermediate legs exercise using body weight. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Plyometrics
 
@@ -48,7 +48,7 @@ Bodyweight is sufficient for most people. If you do add weight, use no more than
 
 ### What muscles does the Jump Squat work?
 
-The Jump Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a plyometrics exercise for the legs.
+The Jump Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a plyometrics exercise for the legs.
 
 ### Is the Jump Squat good for beginners?
 

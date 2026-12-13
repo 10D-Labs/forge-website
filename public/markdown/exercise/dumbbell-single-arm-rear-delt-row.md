@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A one-arm row braced on a bench, pulling with your elbow out wide instead of close to your side. It works the rear shoulders and the upper back. Intermediate shoulders exercise using dumbbell. Targets shoulders, also works trapezius, rhomboids.
+A one-arm row braced on a bench, pulling with your elbow out wide instead of close to your side. It works the rear shoulders and the upper back. Intermediate shoulders exercise using dumbbell. Targets shoulders, also works traps, rhomboids.
 
 - **Body Part:** Shoulders
 - **Equipment:** Dumbbell
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Rhomboids
+- **Secondary Muscles:** Traps, Rhomboids
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Yes. Lying chest down on an incline bench takes strain off the lower back and ke
 
 ### What muscles does the Dumbbell Single Arm Rear Delt Row work?
 
-The Dumbbell Single Arm Rear Delt Row primarily targets the shoulders, with secondary activation in the trapezius, rhomboids. It's classified as a strength exercise for the shoulders.
+The Dumbbell Single Arm Rear Delt Row primarily targets the shoulders, with secondary activation in the traps, rhomboids. It's classified as a strength exercise for the shoulders.
 
 ### Is the Dumbbell Single Arm Rear Delt Row good for beginners?
 

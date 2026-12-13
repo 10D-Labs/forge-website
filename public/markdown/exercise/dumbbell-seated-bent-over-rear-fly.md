@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A rear fly done sitting on the end of a bench, leaning forward over your knees. It works the rear shoulders and the upper back. Intermediate shoulders exercise using dumbbell. Targets shoulders, also works trapezius, rhomboids.
+A rear fly done sitting on the end of a bench, leaning forward over your knees. It works the rear shoulders and the upper back. Intermediate shoulders exercise using dumbbell. Targets shoulders, also works traps, rhomboids.
 
 - **Body Part:** Shoulders
 - **Equipment:** Dumbbell
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Rhomboids
+- **Secondary Muscles:** Traps, Rhomboids
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Seated limits momentum and keeps the movement strict. Standing allows slightly m
 
 ### What muscles does the Dumbbell Seated Bent Over Rear Fly work?
 
-The Dumbbell Seated Bent Over Rear Fly primarily targets the shoulders, with secondary activation in the trapezius, rhomboids. It's classified as a strength exercise for the shoulders.
+The Dumbbell Seated Bent Over Rear Fly primarily targets the shoulders, with secondary activation in the traps, rhomboids. It's classified as a strength exercise for the shoulders.
 
 ### Is the Dumbbell Seated Bent Over Rear Fly good for beginners?
 

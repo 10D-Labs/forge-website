@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A squat done standing on a long band, holding its handles at your shoulders so the band gets tighter as you stand up. It works the glutes and quads, with help from the hamstrings and calves. Beginner legs exercise using resistance band. Targets glutes, also works quadriceps, hamstrings, calves.
+A squat done standing on a long band, holding its handles at your shoulders so the band gets tighter as you stand up. It works the glutes and quads, with help from the hamstrings and calves. Beginner legs exercise using resistance band. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Resistance Band
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ A light mini band is sufficient. The goal is glute activation and knee tracking,
 
 ### What muscles does the Band Squat work?
 
-The Band Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Band Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Band Squat good for beginners?
 

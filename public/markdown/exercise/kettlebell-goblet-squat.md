@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A squat holding one kettlebell close to your chest with both hands. It works the glutes, with help from the quads, hamstrings and calves. Beginner legs exercise using kettlebell. Targets glutes, also works quadriceps, hamstrings, calves.
+A squat holding one kettlebell close to your chest with both hands. It works the glutes, with help from the quads, hamstrings and calves. Beginner legs exercise using kettlebell. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Kettlebell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -44,7 +44,7 @@ Start with a weight you can squat for 12-15 reps with good form. Once a single k
 
 ### What muscles does the Kettlebell Goblet Squat work?
 
-The Kettlebell Goblet Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Kettlebell Goblet Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Kettlebell Goblet Squat good for beginners?
 

@@ -1,4 +1,4 @@
-# Hands Bike (Time)
+# Hands Bike
 
 ## Quick answer
 
@@ -18,7 +18,7 @@ Cardio on an arm bike: you sit and turn the handles in circles with your hands i
 1. Set the seat height and handles so you can reach the handles comfortably.
 2. Sit tall with your feet on the footplate. Hold a handle in each hand with your elbows bent at about a right angle.
 3. Turn the handles in circles with your hands, pushing and pulling at a smooth, steady pace.
-4. Keep going for the set time.
+4. Keep going for the set time or distance.
 
 ## Pro tips
 
@@ -46,13 +46,13 @@ Roughly 150-300 calories per 30 minutes depending on intensity, though this is t
 
 Yes, at low resistance it promotes blood flow to the shoulder joint and gently strengthens the rotator cuff and surrounding muscles without heavy loading.
 
-### What muscles does the Hands Bike (Time) work?
+### What muscles does the Hands Bike work?
 
-The Hands Bike (Time) primarily targets the cardiovascular, with secondary activation in the triceps, shoulders. It's classified as a cardio exercise for the cardio.
+The Hands Bike primarily targets the cardiovascular, with secondary activation in the triceps, shoulders. It's classified as a cardio exercise for the cardio.
 
-### Is the Hands Bike (Time) good for beginners?
+### Is the Hands Bike good for beginners?
 
-Yes, the Hands Bike (Time) is rated as a beginner-level exercise. It's a great starting point for building cardiovascular strength.
+Yes, the Hands Bike is rated as a beginner-level exercise. It's a great starting point for building cardiovascular strength.
 
 ## Related exercises
 

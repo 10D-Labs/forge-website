@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A squat on one leg with the other leg held out in front, holding a dumbbell for extra weight. It works the glutes and quads and takes good balance. Advanced legs exercise using dumbbell. Targets glutes, also works quadriceps, hamstrings, calves.
+A squat on one leg with the other leg held out in front, holding a dumbbell for extra weight. It works the glutes and quads and takes good balance. Advanced legs exercise using dumbbell. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Dumbbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Advanced
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ They require your single leg to support your entire bodyweight plus dumbbells, p
 
 ### What muscles does the Dumbbell Single Leg Squat work?
 
-The Dumbbell Single Leg Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Dumbbell Single Leg Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Dumbbell Single Leg Squat good for beginners?
 

@@ -1,13 +1,13 @@
-# Treadmill Run (Time)
+# Treadmill Run
 
 ## Quick answer
 
-Running on a motorized treadmill, where you control the speed and incline. It trains your heart and lungs. Beginner cardio exercise using treadmill. Targets cardiovascular, also works quadriceps, hamstrings, calves, glutes.
+Running on a motorized treadmill, where you control the speed and incline. It trains your heart and lungs. Beginner cardio exercise using treadmill. Targets cardiovascular, also works quads, hamstrings, calves, glutes.
 
 - **Body Part:** Cardio
 - **Equipment:** Treadmill
 - **Target Muscle:** Cardiovascular
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves, Glutes
+- **Secondary Muscles:** Quads, Hamstrings, Calves, Glutes
 - **Difficulty:** Beginner
 - **Category:** Cardio
 
@@ -19,7 +19,7 @@ Running on a motorized treadmill, where you control the speed and incline. It tr
 2. Start the belt at a slow walking pace, step on, and walk to warm up.
 3. Raise the speed bit by bit to your running pace.
 4. Run tall with your arms swinging naturally at your sides, landing on the middle of your foot and pushing off with your toes.
-5. Keep going for the set time.
+5. Keep going for the set time or distance.
 
 ## Pro tips
 
@@ -47,13 +47,13 @@ A 1-2% incline more accurately simulates the effort of running outdoors, where y
 
 The belt assists leg turnover, making flat treadmill running slightly easier. Setting a 1-2% incline compensates for this difference.
 
-### What muscles does the Treadmill Run (Time) work?
+### What muscles does the Treadmill Run work?
 
-The Treadmill Run (Time) primarily targets the cardiovascular, with secondary activation in the quadriceps, hamstrings, calves, glutes. It's classified as a cardio exercise for the cardio.
+The Treadmill Run primarily targets the cardiovascular, with secondary activation in the quads, hamstrings, calves, glutes. It's classified as a cardio exercise for the cardio.
 
-### Is the Treadmill Run (Time) good for beginners?
+### Is the Treadmill Run good for beginners?
 
-Yes, the Treadmill Run (Time) is rated as a beginner-level exercise. It's a great starting point for building cardiovascular strength.
+Yes, the Treadmill Run is rated as a beginner-level exercise. It's a great starting point for building cardiovascular strength.
 
 ## Related exercises
 

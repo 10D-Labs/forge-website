@@ -12,20 +12,20 @@
 
 ### Beginner (1 exercises)
 
-- **Kettlebell Goblet Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Kettlebell Goblet Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 
 ### Intermediate (5 exercises)
 
-- **Kettlebell Front Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
-- **Kettlebell Lunge Pass Through** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
-- **Kettlebell Hang Clean** — Target: Hamstrings | Secondary: Glutes, Quadriceps, Calves
+- **Kettlebell Front Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
+- **Kettlebell Lunge Pass Through** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
+- **Kettlebell Hang Clean** — Target: Hamstrings | Secondary: Glutes, Quads, Calves
 - **Kettlebell Swing** — Target: Glutes | Secondary: Hamstrings, Core
 - **Kettlebell Single Arm Overhead Squat** — Target: Quads | Secondary: Glutes, Hamstrings, Core, Front Delts
 
 ### Advanced (2 exercises)
 
-- **Kettlebell Pistol Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
-- **Kettlebell Turkish Get Up** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Core
+- **Kettlebell Pistol Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
+- **Kettlebell Turkish Get Up** — Target: Glutes | Secondary: Quads, Hamstrings, Core
 
 ---
 

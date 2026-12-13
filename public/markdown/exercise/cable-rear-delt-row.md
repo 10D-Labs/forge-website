@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A seated cable row pulled up to your face with your elbows high and wide. It works the backs of the shoulders and the upper back. Intermediate shoulders exercise using cable. Targets shoulders, also works trapezius, rhomboids, biceps.
+A seated cable row pulled up to your face with your elbows high and wide. It works the backs of the shoulders and the upper back. Intermediate shoulders exercise using cable. Targets shoulders, also works traps, rhomboids, biceps.
 
 - **Body Part:** Shoulders
 - **Equipment:** Cable
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Rhomboids, Biceps
+- **Secondary Muscles:** Traps, Rhomboids, Biceps
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -44,7 +44,7 @@ The rear delts recover quickly and can be trained 2-3 times per week. They are o
 
 ### What muscles does the Cable Rear Delt Row work?
 
-The Cable Rear Delt Row primarily targets the shoulders, with secondary activation in the trapezius, rhomboids, biceps. It's classified as a strength exercise for the shoulders.
+The Cable Rear Delt Row primarily targets the shoulders, with secondary activation in the traps, rhomboids, biceps. It's classified as a strength exercise for the shoulders.
 
 ### Is the Cable Rear Delt Row good for beginners?
 

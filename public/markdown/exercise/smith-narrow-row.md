@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A bent-over row on a Smith machine with your hands close together. It works the upper back, with help from the biceps and the back of the shoulders. Beginner back exercise using smith machine. Targets upper back, also works biceps, rear deltoids.
+A bent-over row on a Smith machine with your hands close together. It works the upper back, with help from the biceps and the back of the shoulders. Beginner back exercise using smith machine. Targets upper back, also works biceps, rear delts.
 
 - **Body Part:** Back
 - **Equipment:** Smith Machine
 - **Target Muscle:** Upper Back
-- **Secondary Muscles:** Biceps, Rear Deltoids
+- **Secondary Muscles:** Biceps, Rear Delts
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ A slight forward lean (about 15-20 degrees from vertical) is fine and can increa
 
 ### What muscles does the Smith Narrow Row work?
 
-The Smith Narrow Row primarily targets the upper back, with secondary activation in the biceps, rear deltoids. It's classified as a strength exercise for the back.
+The Smith Narrow Row primarily targets the upper back, with secondary activation in the biceps, rear delts. It's classified as a strength exercise for the back.
 
 ### Is the Smith Narrow Row good for beginners?
 

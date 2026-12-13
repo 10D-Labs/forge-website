@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A front squat with the barbell resting on your upper chest, fingers under the bar and elbows high. It works the glutes, plus the quads and hamstrings. Intermediate legs exercise using barbell. Targets glutes, also works quadriceps, hamstrings, calves, core.
+A front squat with the barbell resting on your upper chest, fingers under the bar and elbows high. It works the glutes, plus the quads and hamstrings. Intermediate legs exercise using barbell. Targets glutes, also works quads, hamstrings, calves, core.
 
 - **Body Part:** Legs
 - **Equipment:** Barbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves, Core
+- **Secondary Muscles:** Quads, Hamstrings, Calves, Core
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Most people front squat 70-85% of their back squat. If it's less than 70%, your 
 
 ### What muscles does the Barbell Clean Grip Front Squat work?
 
-The Barbell Clean Grip Front Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves, core. It's classified as a strength exercise for the legs.
+The Barbell Clean Grip Front Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves, core. It's classified as a strength exercise for the legs.
 
 ### Is the Barbell Clean Grip Front Squat good for beginners?
 

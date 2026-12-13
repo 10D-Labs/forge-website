@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A seated wrist exercise with a low cable, lifting the backs of your hands up with your palms facing down. It works the forearms. Beginner arms exercise using cable. Targets forearms, also works forearms, wrists.
+A seated wrist exercise with a low cable, lifting the backs of your hands up with your palms facing down. It works the forearms. Beginner arms exercise using cable. Targets forearms, also works wrists.
 
 - **Body Part:** Arms
 - **Equipment:** Cable
 - **Target Muscle:** Forearms
-- **Secondary Muscles:** Forearms, Wrists
+- **Secondary Muscles:** Wrists
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -44,7 +44,7 @@ Regular wrist curls (palms up) work the wrist flexors on the inner forearm. Reve
 
 ### What muscles does the Cable Reverse Wrist Curl work?
 
-The Cable Reverse Wrist Curl primarily targets the forearms, with secondary activation in the forearms, wrists. It's classified as a strength exercise for the arms.
+The Cable Reverse Wrist Curl primarily targets the forearms, with secondary activation in the wrists. It's classified as a strength exercise for the arms.
 
 ### Is the Cable Reverse Wrist Curl good for beginners?
 

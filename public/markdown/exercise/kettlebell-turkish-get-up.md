@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A Turkish get-up: rise from lying on your back to kneeling, then to standing, with a kettlebell held straight overhead the whole way. It works the glutes, legs, abs and shoulders. Advanced legs exercise using kettlebell. Targets glutes, also works quadriceps, hamstrings, core.
+A Turkish get-up: rise from lying on your back to kneeling, then to standing, with a kettlebell held straight overhead the whole way. It works the glutes, legs, abs and shoulders. Advanced legs exercise using kettlebell. Targets glutes, also works quads, hamstrings, core.
 
 - **Body Part:** Legs
 - **Equipment:** Kettlebell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Core
+- **Secondary Muscles:** Quads, Hamstrings, Core
 - **Difficulty:** Advanced
 - **Category:** Strength
 
@@ -45,7 +45,7 @@ Start with no weight to learn the steps, then use a shoe balanced on your fist, 
 
 ### What muscles does the Kettlebell Turkish Get Up work?
 
-The Kettlebell Turkish Get Up primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, core. It's classified as a strength exercise for the legs.
+The Kettlebell Turkish Get Up primarily targets the glutes, with secondary activation in the quads, hamstrings, core. It's classified as a strength exercise for the legs.
 
 ### Is the Kettlebell Turkish Get Up good for beginners?
 

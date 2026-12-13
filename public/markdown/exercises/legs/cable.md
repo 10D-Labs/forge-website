@@ -12,13 +12,13 @@
 
 ### Beginner (2 exercises)
 
-- **Cable Hip Adduction** — Target: Adductors | Secondary: Glutes, Quadriceps
+- **Cable Hip Adduction** — Target: Adductors | Secondary: Glutes, Quads
 - **Cable Standing Calf Raise** — Target: Calves | Secondary: Hamstrings, Glutes
 
 ### Intermediate (4 exercises)
 
-- **Cable Deadlift** — Target: Glutes | Secondary: Hamstrings, Quadriceps, Lower Back
-- **Cable Standing Kickback** — Target: Glutes | Secondary: Hamstrings, Quadriceps
+- **Cable Deadlift** — Target: Glutes | Secondary: Hamstrings, Quads, Lower Back
+- **Cable Standing Kickback** — Target: Glutes | Secondary: Hamstrings, Quads
 - **Cable Pull Through** — Target: Glutes | Secondary: Hamstrings, Lower Back
 - **Seated Good Morning** — Target: Glutes | Secondary: Hamstrings, Lower Back
 

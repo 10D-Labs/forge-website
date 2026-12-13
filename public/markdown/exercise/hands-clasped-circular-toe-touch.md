@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A standing toe touch with your hands clasped: fold down to your toes, rise back up, then circle your upper body around with your arms overhead. It works the glutes and the backs of the legs. Beginner legs exercise using body weight. Targets glutes, also works hamstrings, quadriceps, calves.
+A standing toe touch with your hands clasped: fold down to your toes, rise back up, then circle your upper body around with your arms overhead. It works the glutes and the backs of the legs. Beginner legs exercise using body weight. Targets glutes, also works hamstrings, quads, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Hamstrings, Quadriceps, Calves
+- **Secondary Muscles:** Hamstrings, Quads, Calves
 - **Difficulty:** Beginner
 - **Category:** Mobility
 
@@ -48,7 +48,7 @@ Bend your knees slightly and reach as far as comfortable. Flexibility will impro
 
 ### What muscles does the Hands Clasped Circular Toe Touch work?
 
-The Hands Clasped Circular Toe Touch primarily targets the glutes, with secondary activation in the hamstrings, quadriceps, calves. It's classified as a mobility exercise for the legs.
+The Hands Clasped Circular Toe Touch primarily targets the glutes, with secondary activation in the hamstrings, quads, calves. It's classified as a mobility exercise for the legs.
 
 ### Is the Hands Clasped Circular Toe Touch good for beginners?
 

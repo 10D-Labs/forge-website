@@ -628,5 +628,100 @@
     "source": "/exercise/compare/hanging-leg-raise-vs-cable-kneeling-crunch",
     "destination": "/exercise/compare/hanging-straight-leg-raise-vs-cable-kneeling-crunch",
     "kind": "compare"
+  },
+  {
+    "source": "/exercise/treadmill-run-time",
+    "destination": "/exercise/treadmill-run",
+    "kind": "renamed"
+  },
+  {
+    "source": "/exercise/run-time",
+    "destination": "/exercise/run",
+    "kind": "renamed"
+  },
+  {
+    "source": "/exercise/stationary-bike-walk",
+    "destination": "/exercise/stationary-bike",
+    "kind": "renamed"
+  },
+  {
+    "source": "/exercise/hands-bike-time",
+    "destination": "/exercise/hands-bike",
+    "kind": "renamed"
+  },
+  {
+    "source": "/exercise/elliptical-time",
+    "destination": "/exercise/elliptical",
+    "kind": "renamed"
+  },
+  {
+    "source": "/exercise/ski-ergometer-time",
+    "destination": "/exercise/ski-ergometer",
+    "kind": "renamed"
+  },
+  {
+    "source": "/exercise/stairmaster-time",
+    "destination": "/exercise/stairmaster",
+    "kind": "renamed"
+  },
+  {
+    "source": "/exercise/bear-crawl-time",
+    "destination": "/exercise/bear-crawl",
+    "kind": "renamed"
+  },
+  {
+    "source": "/exercise/short-stride-run-time",
+    "destination": "/exercise/short-stride-run",
+    "kind": "renamed"
+  },
+  {
+    "source": "/exercise/walking-on-incline-treadmill-time",
+    "destination": "/exercise/walking-on-incline-treadmill",
+    "kind": "renamed"
+  },
+  {
+    "source": "/exercise/run-distance",
+    "destination": "/exercise/run",
+    "kind": "retired-duplicate"
+  },
+  {
+    "source": "/exercise/treadmill-run-distance",
+    "destination": "/exercise/treadmill-run",
+    "kind": "retired-duplicate"
+  },
+  {
+    "source": "/exercise/short-stride-run-distance",
+    "destination": "/exercise/short-stride-run",
+    "kind": "retired-duplicate"
+  },
+  {
+    "source": "/exercise/walking-on-incline-treadmill-distance",
+    "destination": "/exercise/walking-on-incline-treadmill",
+    "kind": "retired-duplicate"
+  },
+  {
+    "source": "/exercise/bear-crawl-distance",
+    "destination": "/exercise/bear-crawl",
+    "kind": "retired-duplicate"
+  },
+  {
+    "source": "/exercise/stairmaster-distance",
+    "destination": "/exercise/stairmaster",
+    "kind": "retired-duplicate"
+  },
+  {
+    "source": "/exercise/elliptical-distance",
+    "destination": "/exercise/elliptical",
+    "kind": "retired-duplicate"
+  },
+  {
+    "source": "/exercise/ski-ergometer-distance",
+    "destination": "/exercise/ski-ergometer",
+    "kind": "retired-duplicate"
+  },
+  {
+    "source": "/exercise/hands-bike-distance",
+    "destination": "/exercise/hands-bike",
+    "kind": "retired-duplicate"
   }
 ]

@@ -16,9 +16,9 @@
 
 ### Intermediate (3 exercises)
 
-- **Barbell Incline Shoulder Raise** — Target: Serratus | Secondary: Shoulders, Trapezius
+- **Barbell Incline Shoulder Raise** — Target: Serratus | Secondary: Shoulders, Traps
 - **Barbell Seated Twist** — Target: Abs | Secondary: Obliques, Lower Back
-- **Landmine 180** — Target: Abs | Secondary: Obliques, Quadriceps
+- **Landmine 180** — Target: Abs | Secondary: Obliques, Quads
 
 ### Advanced (4 exercises)
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A split squat with your back foot up on a box behind you, using just your body weight. It works the glutes and quads, with help from the hamstrings. Advanced legs exercise using body weight. Targets glutes, also works quadriceps, hamstrings, calves.
+A split squat with your back foot up on a box behind you, using just your body weight. It works the glutes and quads, with help from the hamstrings. Advanced legs exercise using body weight. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Advanced
 - **Category:** Strength
 
@@ -47,7 +47,7 @@ About knee height. A higher box increases the stretch on the back leg's hip but 
 
 ### What muscles does the Bodyweight Bulgarian Split Squat work?
 
-The Bodyweight Bulgarian Split Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Bodyweight Bulgarian Split Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Bodyweight Bulgarian Split Squat good for beginners?
 

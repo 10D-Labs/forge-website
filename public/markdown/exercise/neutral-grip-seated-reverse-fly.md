@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A machine fly done facing the chest pad, moving your arms backward with your palms facing each other. It works the back of the shoulders and the upper back. Beginner shoulders exercise using machine. Targets shoulders, also works trapezius, rhomboids.
+A machine fly done facing the chest pad, moving your arms backward with your palms facing each other. It works the back of the shoulders and the upper back. Beginner shoulders exercise using machine. Targets shoulders, also works traps, rhomboids.
 
 - **Body Part:** Shoulders
 - **Equipment:** Machine
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Rhomboids
+- **Secondary Muscles:** Traps, Rhomboids
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Yes, strengthening the rear delts and rhomboids with reverse flys helps countera
 
 ### What muscles does the Neutral Grip Seated Reverse Fly work?
 
-The Neutral Grip Seated Reverse Fly primarily targets the shoulders, with secondary activation in the trapezius, rhomboids. It's classified as a strength exercise for the shoulders.
+The Neutral Grip Seated Reverse Fly primarily targets the shoulders, with secondary activation in the traps, rhomboids. It's classified as a strength exercise for the shoulders.
 
 ### Is the Neutral Grip Seated Reverse Fly good for beginners?
 

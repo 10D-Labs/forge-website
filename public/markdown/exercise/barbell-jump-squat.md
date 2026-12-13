@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A squat that ends in a jump off the floor, with a barbell across your upper back. It works the glutes, plus the quads, hamstrings and calves, and builds leg power. Advanced legs exercise using barbell. Targets glutes, also works quadriceps, hamstrings, calves.
+A squat that ends in a jump off the floor, with a barbell across your upper back. It works the glutes, plus the quads, hamstrings and calves, and builds leg power. Advanced legs exercise using barbell. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Barbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Advanced
 - **Category:** Plyometrics
 
@@ -48,7 +48,7 @@ Early in your workout after warming up, before heavy strength work. You need to 
 
 ### What muscles does the Barbell Jump Squat work?
 
-The Barbell Jump Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a plyometrics exercise for the legs.
+The Barbell Jump Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a plyometrics exercise for the legs.
 
 ### Is the Barbell Jump Squat good for beginners?
 

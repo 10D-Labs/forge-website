@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A standing stretch that pulls one arm across your chest. It stretches the back of the shoulder and the upper back. Beginner shoulders exercise using body weight. Targets shoulders, also works trapezius, rhomboids.
+A standing stretch that pulls one arm across your chest. It stretches the back of the shoulder and the upper back. Beginner shoulders exercise using body weight. Targets shoulders, also works traps, rhomboids.
 
 - **Body Part:** Shoulders
 - **Equipment:** Body Weight
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Rhomboids
+- **Secondary Muscles:** Traps, Rhomboids
 - **Difficulty:** Beginner
 - **Category:** Stretching
 
@@ -48,7 +48,7 @@ A slight stretch in the upper back/trap area is normal, but you should not feel 
 
 ### What muscles does the Rear Deltoid Stretch work?
 
-The Rear Deltoid Stretch primarily targets the shoulders, with secondary activation in the trapezius, rhomboids. It's classified as a stretching exercise for the shoulders.
+The Rear Deltoid Stretch primarily targets the shoulders, with secondary activation in the traps, rhomboids. It's classified as a stretching exercise for the shoulders.
 
 ### Is the Rear Deltoid Stretch good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A small standing move where you tilt your pelvis to flatten your lower back. It helps the lower back move better and trains your abs to brace. Beginner back exercise using body weight. Targets lower back, also works abdominals.
+A small standing move where you tilt your pelvis to flatten your lower back. It helps the lower back move better and trains your abs to brace. Beginner back exercise using body weight. Targets lower back, also works abs.
 
 - **Body Part:** Back
 - **Equipment:** Body Weight
 - **Target Muscle:** Lower Back
-- **Secondary Muscles:** Abdominals
+- **Secondary Muscles:** Abs
 - **Difficulty:** Beginner
 - **Category:** Mobility
 
@@ -47,7 +47,7 @@ Perform 10-15 reps 2-3 times per day, especially if you sit for long periods. It
 
 ### What muscles does the Standing Pelvic Tilt work?
 
-The Standing Pelvic Tilt primarily targets the lower back, with secondary activation in the abdominals. It's classified as a mobility exercise for the back.
+The Standing Pelvic Tilt primarily targets the lower back, with secondary activation in the abs. It's classified as a mobility exercise for the back.
 
 ### Is the Standing Pelvic Tilt good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A leg press done one leg at a time on a seated, horizontal machine. It works the glutes, with help from the quads, hamstrings and calves. Intermediate legs exercise using machine. Targets glutes, also works quadriceps, hamstrings, calves.
+A leg press done one leg at a time on a seated, horizontal machine. It works the glutes, with help from the quads, hamstrings and calves. Intermediate legs exercise using machine. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Machine
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -49,7 +49,7 @@ Yes, the seated position supports the spine and removes the axial loading, makin
 
 ### What muscles does the Horizontal Single Leg Press work?
 
-The Horizontal Single Leg Press primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Horizontal Single Leg Press primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Horizontal Single Leg Press good for beginners?
 

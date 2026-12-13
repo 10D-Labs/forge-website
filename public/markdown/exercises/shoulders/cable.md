@@ -14,19 +14,19 @@
 
 - **Cable Front Raise** — Target: Shoulders | Secondary: Triceps, Forearms
 - **Internal Shoulder Rotation** — Target: Shoulders | Secondary: Rotator Cuff, Triceps
-- **Cable External Shoulder Rotation** — Target: Shoulders | Secondary: Rotator Cuff, Trapezius
+- **Cable External Shoulder Rotation** — Target: Shoulders | Secondary: Rotator Cuff, Traps
 
 ### Intermediate (9 exercises)
 
-- **Cable Crossover Reverse Fly** — Target: Shoulders | Secondary: Rhomboids, Trapezius
+- **Cable Crossover Reverse Fly** — Target: Shoulders | Secondary: Rhomboids, Traps
 - **Cable Lateral Raise** — Target: Shoulders | Secondary: Traps, Triceps
-- **Cable Rear Delt Row** — Target: Shoulders | Secondary: Trapezius, Rhomboids, Biceps
+- **Cable Rear Delt Row** — Target: Shoulders | Secondary: Traps, Rhomboids, Biceps
 - **Cable Seated Rear Lateral Raise** — Target: Shoulders | Secondary: Traps, Rhomboids
 - **Cable Shoulder Press** — Target: Shoulders | Secondary: Triceps, Upper Back
 - **Cable Upright Row** — Target: Shoulders | Secondary: Traps, Biceps
 - **Cable Alternate Shoulder Press** — Target: Shoulders | Secondary: Triceps, Upper Back
 - **Cable Single Arm Lateral Raise** — Target: Shoulders | Secondary: Traps, Triceps
-- **Face Pull** — Target: Shoulders | Secondary: Trapezius, Rhomboids, Biceps
+- **Face Pull** — Target: Shoulders | Secondary: Traps, Rhomboids, Biceps
 
 ---
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A front raise done sitting back on an incline bench, so your arms start from behind your body. It works the front of the shoulders. Intermediate shoulders exercise using dumbbell. Targets shoulders, also works trapezius, triceps.
+A front raise done sitting back on an incline bench, so your arms start from behind your body. It works the front of the shoulders. Intermediate shoulders exercise using dumbbell. Targets shoulders, also works traps, triceps.
 
 - **Body Part:** Shoulders
 - **Equipment:** Dumbbell
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Triceps
+- **Secondary Muscles:** Traps, Triceps
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -47,7 +47,7 @@ The back support can help, but check with a physical therapist first. Raising yo
 
 ### What muscles does the Dumbbell Incline Front Raise work?
 
-The Dumbbell Incline Front Raise primarily targets the shoulders, with secondary activation in the trapezius, triceps. It's classified as a strength exercise for the shoulders.
+The Dumbbell Incline Front Raise primarily targets the shoulders, with secondary activation in the traps, triceps. It's classified as a strength exercise for the shoulders.
 
 ### Is the Dumbbell Incline Front Raise good for beginners?
 

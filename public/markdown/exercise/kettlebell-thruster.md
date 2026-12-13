@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A squat that flows straight into an overhead press, with a kettlebell at each shoulder. It works the shoulders, with the quads, glutes and abs helping drive the weight up. Intermediate shoulders exercise using kettlebell. Targets shoulders, also works quadriceps, glutes, core.
+A squat that flows straight into an overhead press, with a kettlebell at each shoulder. It works the shoulders, with the quads, glutes and abs helping drive the weight up. Intermediate shoulders exercise using kettlebell. Targets shoulders, also works quads, glutes, core.
 
 - **Body Part:** Shoulders
 - **Equipment:** Kettlebell
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Quadriceps, Glutes, Core
+- **Secondary Muscles:** Quads, Glutes, Core
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -44,7 +44,7 @@ Single Kettlebell Thrusters add an anti-rotation core challenge. Double Kettlebe
 
 ### What muscles does the Kettlebell Thruster work?
 
-The Kettlebell Thruster primarily targets the shoulders, with secondary activation in the quadriceps, glutes, core. It's classified as a strength exercise for the shoulders.
+The Kettlebell Thruster primarily targets the shoulders, with secondary activation in the quads, glutes, core. It's classified as a strength exercise for the shoulders.
 
 ### Is the Kettlebell Thruster good for beginners?
 

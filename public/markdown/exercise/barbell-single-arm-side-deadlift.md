@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A deadlift with the barbell held in one hand at your side. It works the glutes, hamstrings, quads and lower back, and your core has to keep you from leaning. Advanced legs exercise using barbell. Targets glutes, also works hamstrings, quadriceps, lower back.
+A deadlift with the barbell held in one hand at your side. It works the glutes, hamstrings, quads and lower back, and your core has to keep you from leaning. Advanced legs exercise using barbell. Targets glutes, also works hamstrings, quads, lower back.
 
 - **Body Part:** Legs
 - **Equipment:** Barbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Hamstrings, Quadriceps, Lower Back
+- **Secondary Muscles:** Hamstrings, Quads, Lower Back
 - **Difficulty:** Advanced
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Start with 30-40% of your standard Deadlift weight. The asymmetric loading and c
 
 ### What muscles does the Barbell Single Arm Side Deadlift work?
 
-The Barbell Single Arm Side Deadlift primarily targets the glutes, with secondary activation in the hamstrings, quadriceps, lower back. It's classified as a strength exercise for the legs.
+The Barbell Single Arm Side Deadlift primarily targets the glutes, with secondary activation in the hamstrings, quads, lower back. It's classified as a strength exercise for the legs.
 
 ### Is the Barbell Single Arm Side Deadlift good for beginners?
 

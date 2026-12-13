@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A squat done lying on your back, pushing your body away from a fixed footplate on a machine. It works the glutes, with help from the quads, hamstrings and calves. Beginner legs exercise using machine. Targets glutes, also works quadriceps, hamstrings, calves.
+A squat done lying on your back, pushing your body away from a fixed footplate on a machine. It works the glutes, with help from the quads, hamstrings and calves. Beginner legs exercise using machine. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Machine
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Start with just the sled and add weight gradually. Most people can handle more w
 
 ### What muscles does the Lying Squat work?
 
-The Lying Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Lying Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Lying Squat good for beginners?
 

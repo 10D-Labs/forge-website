@@ -14,7 +14,7 @@
 
 - **Cable Preacher Curl** — Target: Biceps | Secondary: Forearms
 - **Cable Tricep Pushdown** — Target: Triceps | Secondary: Forearms
-- **Cable Reverse Wrist Curl** — Target: Forearms | Secondary: Forearms, Wrists
+- **Cable Reverse Wrist Curl** — Target: Forearms | Secondary: Wrists
 - **Cable Standing Back Wrist Curl** — Target: Forearms
 - **Cable Wrist Curl** — Target: Forearms | Secondary: Biceps, Brachialis
 - **Cable Bent Over Tricep Kickback** — Target: Triceps | Secondary: Shoulders

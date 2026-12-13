@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A leg press done lying on the floor, pushing a Smith machine bar up with the soles of your feet. It works the glutes, quads and hamstrings. Beginner legs exercise using smith machine. Targets glutes, also works quadriceps, hamstrings, calves.
+A leg press done lying on the floor, pushing a Smith machine bar up with the soles of your feet. It works the glutes, quads and hamstrings. Beginner legs exercise using smith machine. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Smith Machine
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -49,7 +49,7 @@ Start with just the sled to learn the movement pattern. Add weight in small incr
 
 ### What muscles does the Smith Leg Press work?
 
-The Smith Leg Press primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Smith Leg Press primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Smith Leg Press good for beginners?
 

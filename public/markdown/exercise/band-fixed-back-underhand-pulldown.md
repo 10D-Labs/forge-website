@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A seated pulldown with a band anchored overhead, pulling with your palms facing you. It works the lats, with help from the biceps, upper back and rear shoulders. Beginner back exercise using resistance band. Targets lats, also works biceps, rhomboids, rear deltoids.
+A seated pulldown with a band anchored overhead, pulling with your palms facing you. It works the lats, with help from the biceps, upper back and rear shoulders. Beginner back exercise using resistance band. Targets lats, also works biceps, rhomboids, rear delts.
 
 - **Body Part:** Back
 - **Equipment:** Resistance Band
 - **Target Muscle:** Lats
-- **Secondary Muscles:** Biceps, Rhomboids, Rear Deltoids
+- **Secondary Muscles:** Biceps, Rhomboids, Rear Delts
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Use a medium to heavy loop band. You should be able to complete 10-15 reps with 
 
 ### What muscles does the Band Fixed Back Underhand Pulldown work?
 
-The Band Fixed Back Underhand Pulldown primarily targets the lats, with secondary activation in the biceps, rhomboids, rear deltoids. It's classified as a strength exercise for the back.
+The Band Fixed Back Underhand Pulldown primarily targets the lats, with secondary activation in the biceps, rhomboids, rear delts. It's classified as a strength exercise for the back.
 
 ### Is the Band Fixed Back Underhand Pulldown good for beginners?
 

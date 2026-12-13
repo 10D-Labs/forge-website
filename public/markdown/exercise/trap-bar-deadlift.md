@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A deadlift with a six-sided bar you stand inside, holding handles at your sides. It keeps you more upright than a barbell deadlift and works the glutes, hamstrings, quads and lower back. Intermediate legs exercise using trap bar. Targets glutes, also works hamstrings, quadriceps, lower back.
+A deadlift with a six-sided bar you stand inside, holding handles at your sides. It keeps you more upright than a barbell deadlift and works the glutes, hamstrings, quads and lower back. Intermediate legs exercise using trap bar. Targets glutes, also works hamstrings, quads, lower back.
 
 - **Body Part:** Legs
 - **Equipment:** Trap Bar
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Hamstrings, Quadriceps, Lower Back
+- **Secondary Muscles:** Hamstrings, Quads, Lower Back
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Low handles increase range of motion and difficulty. High handles reduce ROM and
 
 ### What muscles does the Trap Bar Deadlift work?
 
-The Trap Bar Deadlift primarily targets the glutes, with secondary activation in the hamstrings, quadriceps, lower back. It's classified as a strength exercise for the legs.
+The Trap Bar Deadlift primarily targets the glutes, with secondary activation in the hamstrings, quads, lower back. It's classified as a strength exercise for the legs.
 
 ### Is the Trap Bar Deadlift good for beginners?
 

@@ -2,35 +2,32 @@
 
 ## Quick Answer
 
-16 effective cardio exercises you can do with no equipment. Complete instructions and form tips included.
+13 effective cardio exercises you can do with no equipment. Complete instructions and form tips included.
 
-**Difficulty breakdown:** 9 Beginner | 7 Intermediate | 0 Advanced
+**Difficulty breakdown:** 7 Beginner | 6 Intermediate | 0 Advanced
 
 ---
 
 ## All Cardio Body Weight Exercises
 
-### Beginner (9 exercises)
+### Beginner (7 exercises)
 
-- **Run (Time)** — Target: Cardiovascular | Secondary: Quadriceps, Hamstrings, Calves, Glutes
-- **Run (Distance)** — Target: Cardiovascular | Secondary: Quadriceps, Hamstrings, Calves, Glutes
+- **Run** — Target: Cardiovascular | Secondary: Quads, Hamstrings, Calves, Glutes
 - **Mountain Climber** — Target: Cardiovascular | Secondary: Core, Shoulders, Triceps
-- **Walking High Knees Lunge** — Target: Cardiovascular | Secondary: Quadriceps, Hamstrings, Glutes, Calves
+- **Walking High Knees Lunge** — Target: Cardiovascular | Secondary: Quads, Hamstrings, Glutes, Calves
 - **Mountain Climber (Time)** — Target: Cardiovascular | Secondary: Core, Shoulders, Triceps
-- **High Knee Against Wall** — Target: Cardiovascular | Secondary: Quadriceps, Hamstrings, Glutes, Calves
-- **Short Stride Run (Time)** — Target: Cardiovascular | Secondary: Quadriceps, Hamstrings, Calves
-- **Ski Step** — Target: Cardiovascular | Secondary: Quadriceps, Hamstrings, Glutes, Calves
-- **Short Stride Run (Distance)** — Target: Cardiovascular | Secondary: Quadriceps, Hamstrings, Calves
+- **High Knee Against Wall** — Target: Cardiovascular | Secondary: Quads, Hamstrings, Glutes, Calves
+- **Short Stride Run** — Target: Cardiovascular | Secondary: Quads, Hamstrings, Calves
+- **Ski Step** — Target: Cardiovascular | Secondary: Quads, Hamstrings, Glutes, Calves
 
-### Intermediate (7 exercises)
+### Intermediate (6 exercises)
 
-- **Burpee** — Target: Cardiovascular | Secondary: Quadriceps, Hamstrings, Calves, Shoulders, Chest
-- **Semi Squat Jump** — Target: Cardiovascular | Secondary: Quadriceps, Hamstrings, Calves
-- **Burpee (Time)** — Target: Cardiovascular | Secondary: Quadriceps, Hamstrings, Calves, Shoulders, Chest
-- **Scissor Jumps** — Target: Cardiovascular | Secondary: Quadriceps, Hamstrings, Calves
-- **Bear Crawl (Time)** — Target: Cardiovascular | Secondary: Core, Shoulders, Triceps
-- **Skater Hops** — Target: Cardiovascular | Secondary: Quadriceps, Hamstrings, Glutes, Calves
-- **Bear Crawl (Distance)** — Target: Cardiovascular | Secondary: Core, Shoulders, Triceps
+- **Burpee** — Target: Cardiovascular | Secondary: Quads, Hamstrings, Calves, Shoulders, Chest
+- **Semi Squat Jump** — Target: Cardiovascular | Secondary: Quads, Hamstrings, Calves
+- **Burpee (Time)** — Target: Cardiovascular | Secondary: Quads, Hamstrings, Calves, Shoulders, Chest
+- **Scissor Jumps** — Target: Cardiovascular | Secondary: Quads, Hamstrings, Calves
+- **Bear Crawl** — Target: Cardiovascular | Secondary: Core, Shoulders, Triceps
+- **Skater Hops** — Target: Cardiovascular | Secondary: Quads, Hamstrings, Glutes, Calves
 
 ---
 

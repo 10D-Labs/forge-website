@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A back squat with the barbell sitting lower on your back, across the backs of your shoulders. It works the glutes, with help from the quads and hamstrings. Intermediate legs exercise using barbell. Targets glutes, also works quadriceps, hamstrings, calves.
+A back squat with the barbell sitting lower on your back, across the backs of your shoulders. It works the glutes, with help from the quads and hamstrings. Intermediate legs exercise using barbell. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Barbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Squat to at least parallel (hip crease at or below the top of the knee). Going d
 
 ### What muscles does the Barbell Low Bar Squat work?
 
-The Barbell Low Bar Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Barbell Low Bar Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Barbell Low Bar Squat good for beginners?
 

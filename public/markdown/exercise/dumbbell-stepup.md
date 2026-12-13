@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A step-up onto a bench or step while holding a dumbbell in each hand. It works the glutes, with help from the quads, hamstrings and calves. Intermediate legs exercise using dumbbell. Targets glutes, also works quadriceps, hamstrings, calves.
+A step-up onto a bench or step while holding a dumbbell in each hand. It works the glutes, with help from the quads, hamstrings and calves. Intermediate legs exercise using dumbbell. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Dumbbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -49,7 +49,7 @@ Increase dumbbell weight, increase step height, or add a pause at the top. All t
 
 ### What muscles does the Dumbbell Stepup work?
 
-The Dumbbell Stepup primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Dumbbell Stepup primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Dumbbell Stepup good for beginners?
 

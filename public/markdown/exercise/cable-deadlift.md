@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A deadlift done with two low cable handles instead of a barbell, starting from a squat. It works the glutes, with help from the hamstrings, quads and lower back. Intermediate legs exercise using cable. Targets glutes, also works hamstrings, quadriceps, lower back.
+A deadlift done with two low cable handles instead of a barbell, starting from a squat. It works the glutes, with help from the hamstrings, quads and lower back. Intermediate legs exercise using cable. Targets glutes, also works hamstrings, quads, lower back.
 
 - **Body Part:** Legs
 - **Equipment:** Cable
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Hamstrings, Quadriceps, Lower Back
+- **Secondary Muscles:** Hamstrings, Quads, Lower Back
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -44,7 +44,7 @@ Primarily the glutes and hamstrings, with secondary engagement from the quadrice
 
 ### What muscles does the Cable Deadlift work?
 
-The Cable Deadlift primarily targets the glutes, with secondary activation in the hamstrings, quadriceps, lower back. It's classified as a strength exercise for the legs.
+The Cable Deadlift primarily targets the glutes, with secondary activation in the hamstrings, quads, lower back. It's classified as a strength exercise for the legs.
 
 ### Is the Cable Deadlift good for beginners?
 

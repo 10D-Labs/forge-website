@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-Jumping over a rope you swing around your body, bouncing on both feet. It raises your heart rate, builds stamina and works the calves, with help from the quads, hamstrings and glutes. Beginner cardio exercise using jump rope. Targets cardiovascular, also works calves, quadriceps, hamstrings, glutes.
+Jumping over a rope you swing around your body, bouncing on both feet. It raises your heart rate, builds stamina and works the calves, with help from the quads, hamstrings and glutes. Beginner cardio exercise using jump rope. Targets cardiovascular, also works calves, quads, hamstrings, glutes.
 
 - **Body Part:** Cardio
 - **Equipment:** Jump Rope
 - **Target Muscle:** Cardiovascular
-- **Secondary Muscles:** Calves, Quadriceps, Hamstrings, Glutes
+- **Secondary Muscles:** Calves, Quads, Hamstrings, Glutes
 - **Difficulty:** Beginner
 - **Category:** Cardio
 
@@ -48,7 +48,7 @@ A speed rope with ball bearings is best for fitness training. It should be long 
 
 ### What muscles does the Jump Rope (Time) work?
 
-The Jump Rope (Time) primarily targets the cardiovascular, with secondary activation in the calves, quadriceps, hamstrings, glutes. It's classified as a cardio exercise for the cardio.
+The Jump Rope (Time) primarily targets the cardiovascular, with secondary activation in the calves, quads, hamstrings, glutes. It's classified as a cardio exercise for the cardio.
 
 ### Is the Jump Rope (Time) good for beginners?
 

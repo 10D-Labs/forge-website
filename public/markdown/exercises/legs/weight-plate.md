@@ -12,14 +12,14 @@
 
 ### Intermediate (3 exercises)
 
-- **Weighted Squat Between Benches** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
-- **Weighted Stretch Lunge** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
-- **Weighted Lunge with Swing** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Weighted Squat Between Benches** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
+- **Weighted Stretch Lunge** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
+- **Weighted Lunge with Swing** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 
 ### Advanced (2 exercises)
 
 - **Weighted Sissy Squat** — Target: Quads | Secondary: Glutes, Hamstrings, Calves
-- **Weighted Cossack Squats** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Weighted Cossack Squats** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 
 ---
 

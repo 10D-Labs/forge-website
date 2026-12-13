@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A one-arm side raise done lying on your side on an incline bench, lifting the dumbbell from your hip until your arm points straight up. It works the side of the shoulder. Intermediate shoulders exercise using dumbbell. Targets shoulders, also works trapezius, triceps.
+A one-arm side raise done lying on your side on an incline bench, lifting the dumbbell from your hip until your arm points straight up. It works the side of the shoulder. Intermediate shoulders exercise using dumbbell. Targets shoulders, also works traps, triceps.
 
 - **Body Part:** Shoulders
 - **Equipment:** Dumbbell
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Triceps
+- **Secondary Muscles:** Traps, Triceps
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Yes. The unilateral movement lets you train each side independently and correct 
 
 ### What muscles does the Dumbbell Incline Single Arm Lateral Raise work?
 
-The Dumbbell Incline Single Arm Lateral Raise primarily targets the shoulders, with secondary activation in the trapezius, triceps. It's classified as a strength exercise for the shoulders.
+The Dumbbell Incline Single Arm Lateral Raise primarily targets the shoulders, with secondary activation in the traps, triceps. It's classified as a strength exercise for the shoulders.
 
 ### Is the Dumbbell Incline Single Arm Lateral Raise good for beginners?
 

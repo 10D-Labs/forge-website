@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A wide-stance squat with your toes turned out, holding one dumbbell between your legs. It works the glutes, quads and inner thighs. Advanced legs exercise using dumbbell. Targets glutes, also works quadriceps, hamstrings, calves.
+A wide-stance squat with your toes turned out, holding one dumbbell between your legs. It works the glutes, quads and inner thighs. Advanced legs exercise using dumbbell. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Dumbbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Advanced
 - **Category:** Plyometrics
 
@@ -48,7 +48,7 @@ As deep as you can while keeping your back flat and your heels down. For most pe
 
 ### What muscles does the Dumbbell Sumo Squat work?
 
-The Dumbbell Sumo Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a plyometrics exercise for the legs.
+The Dumbbell Sumo Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a plyometrics exercise for the legs.
 
 ### Is the Dumbbell Sumo Squat good for beginners?
 

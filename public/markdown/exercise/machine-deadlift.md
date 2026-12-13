@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A deadlift done on a lever machine, holding handles at your sides instead of a bar in front. It works the glutes, hamstrings and quads. Beginner legs exercise using machine. Targets glutes, also works hamstrings, quadriceps.
+A deadlift done on a lever machine, holding handles at your sides instead of a bar in front. It works the glutes, hamstrings and quads. Beginner legs exercise using machine. Targets glutes, also works hamstrings, quads.
 
 - **Body Part:** Legs
 - **Equipment:** Machine
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Hamstrings, Quadriceps
+- **Secondary Muscles:** Hamstrings, Quads
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -44,7 +44,7 @@ Your back should stay flat or slightly arched throughout, your weight should be 
 
 ### What muscles does the Machine Deadlift work?
 
-The Machine Deadlift primarily targets the glutes, with secondary activation in the hamstrings, quadriceps. It's classified as a strength exercise for the legs.
+The Machine Deadlift primarily targets the glutes, with secondary activation in the hamstrings, quads. It's classified as a strength exercise for the legs.
 
 ### Is the Machine Deadlift good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A mountain climber where each knee crosses your body toward the opposite elbow. It works the abs, with the shoulders, arms and legs helping. Intermediate core exercise using body weight. Targets abs, also works glutes, quadriceps, hamstrings, shoulders, triceps.
+A mountain climber where each knee crosses your body toward the opposite elbow. It works the abs, with the shoulders, arms and legs helping. Intermediate core exercise using body weight. Targets abs, also works glutes, quads, hamstrings, shoulders, triceps.
 
 - **Body Part:** Core
 - **Equipment:** Body Weight
 - **Target Muscle:** Abs
-- **Secondary Muscles:** Glutes, Quadriceps, Hamstrings, Shoulders, Triceps
+- **Secondary Muscles:** Glutes, Quads, Hamstrings, Shoulders, Triceps
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ For strength, do 10-15 controlled reps per side. For conditioning, perform 20-30
 
 ### What muscles does the Cross Body Bridge Mountain Climber work?
 
-The Cross Body Bridge Mountain Climber primarily targets the abs, with secondary activation in the glutes, quadriceps, hamstrings, shoulders, triceps. It's classified as a strength exercise for the core.
+The Cross Body Bridge Mountain Climber primarily targets the abs, with secondary activation in the glutes, quads, hamstrings, shoulders, triceps. It's classified as a strength exercise for the core.
 
 ### Is the Cross Body Bridge Mountain Climber good for beginners?
 

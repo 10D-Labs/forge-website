@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A bent-over row on a Smith machine with a wide grip and your elbows pointing out to the sides. It works the backs of the shoulders and the upper back. Beginner shoulders exercise using smith machine. Targets shoulders, also works trapezius, rhomboids, biceps.
+A bent-over row on a Smith machine with a wide grip and your elbows pointing out to the sides. It works the backs of the shoulders and the upper back. Beginner shoulders exercise using smith machine. Targets shoulders, also works traps, rhomboids, biceps.
 
 - **Body Part:** Shoulders
 - **Equipment:** Smith Machine
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Rhomboids, Biceps
+- **Secondary Muscles:** Traps, Rhomboids, Biceps
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Rear delts benefit from 10-15 sets per week spread across 2-3 sessions. They rec
 
 ### What muscles does the Smith Rear Delt Row work?
 
-The Smith Rear Delt Row primarily targets the shoulders, with secondary activation in the trapezius, rhomboids, biceps. It's classified as a strength exercise for the shoulders.
+The Smith Rear Delt Row primarily targets the shoulders, with secondary activation in the traps, rhomboids, biceps. It's classified as a strength exercise for the shoulders.
 
 ### Is the Smith Rear Delt Row good for beginners?
 

@@ -13,7 +13,7 @@
 ### Beginner (7 exercises)
 
 - **Chest Press** — Target: Chest | Secondary: Triceps, Shoulders
-- **Seated Fly** — Target: Chest | Secondary: Shoulders, Trapezius
+- **Seated Fly** — Target: Chest | Secondary: Shoulders, Traps
 - **Incline Chest Press** — Target: Chest | Secondary: Shoulders, Triceps
 - **Decline Chest Press** — Target: Chest | Secondary: Triceps, Shoulders
 - **Machine Inner Chest Press** — Target: Chest | Secondary: Triceps, Shoulders

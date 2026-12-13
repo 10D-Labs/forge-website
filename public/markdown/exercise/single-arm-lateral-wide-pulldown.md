@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A one-arm pulldown on a plate-loaded machine, pulling a high handle straight down beside your head. It works the lats, with help from the biceps and upper back. Intermediate back exercise using machine. Targets lats, also works biceps, rhomboids, rear deltoids.
+A one-arm pulldown on a plate-loaded machine, pulling a high handle straight down beside your head. It works the lats, with help from the biceps and upper back. Intermediate back exercise using machine. Targets lats, also works biceps, rhomboids, rear delts.
 
 - **Body Part:** Back
 - **Equipment:** Machine
 - **Target Muscle:** Lats
-- **Secondary Muscles:** Biceps, Rhomboids, Rear Deltoids
+- **Secondary Muscles:** Biceps, Rhomboids, Rear Delts
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -47,7 +47,7 @@ A single D-handle or stirrup handle works best. It allows free wrist rotation an
 
 ### What muscles does the Single Arm Lateral Wide Pulldown work?
 
-The Single Arm Lateral Wide Pulldown primarily targets the lats, with secondary activation in the biceps, rhomboids, rear deltoids. It's classified as a strength exercise for the back.
+The Single Arm Lateral Wide Pulldown primarily targets the lats, with secondary activation in the biceps, rhomboids, rear delts. It's classified as a strength exercise for the back.
 
 ### Is the Single Arm Lateral Wide Pulldown good for beginners?
 

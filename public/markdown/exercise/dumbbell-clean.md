@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A fast, full-body lift that pulls two dumbbells from near the floor to your shoulders and catches them in a squat. It works the glutes, plus the hamstrings, quads and calves. Intermediate legs exercise using dumbbell. Targets glutes, also works hamstrings, quadriceps, calves.
+A fast, full-body lift that pulls two dumbbells from near the floor to your shoulders and catches them in a squat. It works the glutes, plus the hamstrings, quads and calves. Intermediate legs exercise using dumbbell. Targets glutes, also works hamstrings, quads, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Dumbbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Hamstrings, Quadriceps, Calves
+- **Secondary Muscles:** Hamstrings, Quads, Calves
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -45,7 +45,7 @@ Dumbbell Cleans develop similar explosive hip extension and coordination but wit
 
 ### What muscles does the Dumbbell Clean work?
 
-The Dumbbell Clean primarily targets the glutes, with secondary activation in the hamstrings, quadriceps, calves. It's classified as a strength exercise for the legs.
+The Dumbbell Clean primarily targets the glutes, with secondary activation in the hamstrings, quads, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Dumbbell Clean good for beginners?
 

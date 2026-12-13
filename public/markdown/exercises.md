@@ -2,7 +2,7 @@
 
 ## Quick Answer
 
-Forge's exercise library contains 873+ exercises with detailed instructions and form tips. Browse by body part, equipment type, difficulty level, or target muscle.
+Forge's exercise library contains 864+ exercises with detailed instructions and form tips. Browse by body part, equipment type, difficulty level, or target muscle.
 
 ---
 
@@ -10,7 +10,7 @@ Forge's exercise library contains 873+ exercises with detailed instructions and 
 
 - **[Arms Exercises](https://forgetrainer.ai/exercises/arms)** (177 exercises)
 - **[Back Exercises](https://forgetrainer.ai/exercises/back)** (126 exercises)
-- **[Cardio Exercises](https://forgetrainer.ai/exercises/cardio)** (34 exercises)
+- **[Cardio Exercises](https://forgetrainer.ai/exercises/cardio)** (25 exercises)
 - **[Chest Exercises](https://forgetrainer.ai/exercises/chest)** (85 exercises)
 - **[Core Exercises](https://forgetrainer.ai/exercises/core)** (123 exercises)
 - **[Legs Exercises](https://forgetrainer.ai/exercises/legs)** (218 exercises)
@@ -23,9 +23,9 @@ Forge's exercise library contains 873+ exercises with detailed instructions and 
 
 - **[Ab Wheel Exercises](https://forgetrainer.ai/exercises/equipment/ab-wheel)** (2 exercises)
 - **[Barbell Exercises](https://forgetrainer.ai/exercises/equipment/barbell)** (103 exercises)
-- **[Body Weight Exercises](https://forgetrainer.ai/exercises/equipment/bodyweight)** (244 exercises)
+- **[Body Weight Exercises](https://forgetrainer.ai/exercises/equipment/bodyweight)** (241 exercises)
 - **[Cable Exercises](https://forgetrainer.ai/exercises/equipment/cable)** (74 exercises)
-- **[Cardio Machine Exercises](https://forgetrainer.ai/exercises/equipment/cardio-machine)** (10 exercises)
+- **[Cardio Machine Exercises](https://forgetrainer.ai/exercises/equipment/cardio-machine)** (6 exercises)
 - **[Dumbbell Exercises](https://forgetrainer.ai/exercises/equipment/dumbbell)** (192 exercises)
 - **[EZ Bar Exercises](https://forgetrainer.ai/exercises/equipment/ez-bar)** (11 exercises)
 - **[Jump Rope Exercises](https://forgetrainer.ai/exercises/equipment/jump-rope)** (2 exercises)
@@ -36,15 +36,15 @@ Forge's exercise library contains 873+ exercises with detailed instructions and 
 - **[Rings Exercises](https://forgetrainer.ai/exercises/equipment/rings)** (7 exercises)
 - **[Smith Machine Exercises](https://forgetrainer.ai/exercises/equipment/smith-machine)** (36 exercises)
 - **[Trap Bar Exercises](https://forgetrainer.ai/exercises/equipment/trap-bar)** (1 exercise)
-- **[Treadmill Exercises](https://forgetrainer.ai/exercises/equipment/treadmill)** (4 exercises)
+- **[Treadmill Exercises](https://forgetrainer.ai/exercises/equipment/treadmill)** (2 exercises)
 - **[Weight Plate Exercises](https://forgetrainer.ai/exercises/equipment/weight-plate)** (22 exercises)
 
 ---
 
 ## Browse by Difficulty
 
-- **[Beginner Exercises](https://forgetrainer.ai/exercises/beginner)** (418 exercises)
-- **[Intermediate Exercises](https://forgetrainer.ai/exercises/intermediate)** (343 exercises)
+- **[Beginner Exercises](https://forgetrainer.ai/exercises/beginner)** (410 exercises)
+- **[Intermediate Exercises](https://forgetrainer.ai/exercises/intermediate)** (342 exercises)
 - **[Advanced Exercises](https://forgetrainer.ai/exercises/advanced)** (112 exercises)
 
 ---

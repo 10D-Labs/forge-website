@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A seated machine row that pulls handles down and back from above your head, with your chest against a pad. It works the upper back, plus the biceps and the backs of the shoulders. Beginner back exercise using machine. Targets upper back, also works biceps, rear deltoids.
+A seated machine row that pulls handles down and back from above your head, with your chest against a pad. It works the upper back, plus the biceps and the backs of the shoulders. Beginner back exercise using machine. Targets upper back, also works biceps, rear delts.
 
 - **Body Part:** Back
 - **Equipment:** Machine
 - **Target Muscle:** Upper Back
-- **Secondary Muscles:** Biceps, Rear Deltoids
+- **Secondary Muscles:** Biceps, Rear Delts
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -44,7 +44,7 @@ Both target the upper back and rear deltoids. The High Row machine allows heavie
 
 ### What muscles does the High Row work?
 
-The High Row primarily targets the upper back, with secondary activation in the biceps, rear deltoids. It's classified as a strength exercise for the back.
+The High Row primarily targets the upper back, with secondary activation in the biceps, rear delts. It's classified as a strength exercise for the back.
 
 ### Is the High Row good for beginners?
 

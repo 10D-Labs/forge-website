@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A calf raise done sitting on a bench, with a barbell across your thighs for weight. It works the calves. Beginner legs exercise using barbell. Targets calves, also works hamstrings, quadriceps.
+A calf raise done sitting on a bench, with a barbell across your thighs for weight. It works the calves. Beginner legs exercise using barbell. Targets calves, also works hamstrings, quads.
 
 - **Body Part:** Legs
 - **Equipment:** Barbell
 - **Target Muscle:** Calves
-- **Secondary Muscles:** Hamstrings, Quadriceps
+- **Secondary Muscles:** Hamstrings, Quads
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Calves are stubborn because they're used all day for walking. They need higher v
 
 ### What muscles does the Barbell Seated Calf Raise work?
 
-The Barbell Seated Calf Raise primarily targets the calves, with secondary activation in the hamstrings, quadriceps. It's classified as a strength exercise for the legs.
+The Barbell Seated Calf Raise primarily targets the calves, with secondary activation in the hamstrings, quads. It's classified as a strength exercise for the legs.
 
 ### Is the Barbell Seated Calf Raise good for beginners?
 

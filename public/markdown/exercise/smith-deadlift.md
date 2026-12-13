@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A deadlift done on a Smith machine, where the bar runs on fixed rails, which helps while you learn the move. It works the glutes, with help from the hamstrings, quads and lower back. Beginner legs exercise using smith machine. Targets glutes, also works hamstrings, quadriceps, lower back.
+A deadlift done on a Smith machine, where the bar runs on fixed rails, which helps while you learn the move. It works the glutes, with help from the hamstrings, quads and lower back. Beginner legs exercise using smith machine. Targets glutes, also works hamstrings, quads, lower back.
 
 - **Body Part:** Legs
 - **Equipment:** Smith Machine
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Hamstrings, Quadriceps, Lower Back
+- **Secondary Muscles:** Hamstrings, Quads, Lower Back
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Use the Smith machine to learn the movement pattern and build baseline strength.
 
 ### What muscles does the Smith Deadlift work?
 
-The Smith Deadlift primarily targets the glutes, with secondary activation in the hamstrings, quadriceps, lower back. It's classified as a strength exercise for the legs.
+The Smith Deadlift primarily targets the glutes, with secondary activation in the hamstrings, quads, lower back. It's classified as a strength exercise for the legs.
 
 ### Is the Smith Deadlift good for beginners?
 

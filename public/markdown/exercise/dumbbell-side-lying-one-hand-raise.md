@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A one-arm raise done lying on your side on a bench, lifting the dumbbell until your arm points straight up. It works the sides of the shoulders. Beginner shoulders exercise using dumbbell. Targets shoulders, also works trapezius, rhomboids.
+A one-arm raise done lying on your side on a bench, lifting the dumbbell until your arm points straight up. It works the sides of the shoulders. Beginner shoulders exercise using dumbbell. Targets shoulders, also works traps, rhomboids.
 
 - **Body Part:** Shoulders
 - **Equipment:** Dumbbell
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Rhomboids
+- **Secondary Muscles:** Traps, Rhomboids
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Very light, 3-10 lbs for most people. The bottom-loaded resistance profile makes
 
 ### What muscles does the Dumbbell Side Lying One Hand Raise work?
 
-The Dumbbell Side Lying One Hand Raise primarily targets the shoulders, with secondary activation in the trapezius, rhomboids. It's classified as a strength exercise for the shoulders.
+The Dumbbell Side Lying One Hand Raise primarily targets the shoulders, with secondary activation in the traps, rhomboids. It's classified as a strength exercise for the shoulders.
 
 ### Is the Dumbbell Side Lying One Hand Raise good for beginners?
 

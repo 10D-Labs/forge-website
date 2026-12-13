@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A squat with the barbell resting across the front of your shoulders instead of your back. It works the glutes, quads and hamstrings. Intermediate legs exercise using barbell. Targets glutes, also works quadriceps, hamstrings, calves, core.
+A squat with the barbell resting across the front of your shoulders instead of your back. It works the glutes, quads and hamstrings. Intermediate legs exercise using barbell. Targets glutes, also works quads, hamstrings, calves, core.
 
 - **Body Part:** Legs
 - **Equipment:** Barbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves, Core
+- **Secondary Muscles:** Quads, Hamstrings, Calves, Core
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -49,7 +49,7 @@ They can, especially if you have lower back issues. Front squats keep the torso 
 
 ### What muscles does the Barbell Front Squat work?
 
-The Barbell Front Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves, core. It's classified as a strength exercise for the legs.
+The Barbell Front Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves, core. It's classified as a strength exercise for the legs.
 
 ### Is the Barbell Front Squat good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A plate-loaded lever pulldown done with your palms facing you. It works the lats, with help from the biceps and upper back. Beginner back exercise using machine. Targets lats, also works biceps, rhomboids, rear deltoids.
+A plate-loaded lever pulldown done with your palms facing you. It works the lats, with help from the biceps and upper back. Beginner back exercise using machine. Targets lats, also works biceps, rhomboids, rear delts.
 
 - **Body Part:** Back
 - **Equipment:** Machine
 - **Target Muscle:** Lats
-- **Secondary Muscles:** Biceps, Rhomboids, Rear Deltoids
+- **Secondary Muscles:** Biceps, Rhomboids, Rear Delts
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Shoulder width or slightly narrower. This allows the wrists to stay in a comfort
 
 ### What muscles does the Reverse Grip Lat Pulldown work?
 
-The Reverse Grip Lat Pulldown primarily targets the lats, with secondary activation in the biceps, rhomboids, rear deltoids. It's classified as a strength exercise for the back.
+The Reverse Grip Lat Pulldown primarily targets the lats, with secondary activation in the biceps, rhomboids, rear delts. It's classified as a strength exercise for the back.
 
 ### Is the Reverse Grip Lat Pulldown good for beginners?
 

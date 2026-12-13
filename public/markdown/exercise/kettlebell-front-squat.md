@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A squat with a kettlebell held at each shoulder. It works the glutes and quads, and holding the weight in front keeps your upper body upright. Intermediate legs exercise using kettlebell. Targets glutes, also works quadriceps, hamstrings, calves.
+A squat with a kettlebell held at each shoulder. It works the glutes and quads, and holding the weight in front keeps your upper body upright. Intermediate legs exercise using kettlebell. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Kettlebell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -44,7 +44,7 @@ Primarily the quads, glutes, and core, with significant upper back engagement fr
 
 ### What muscles does the Kettlebell Front Squat work?
 
-The Kettlebell Front Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Kettlebell Front Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Kettlebell Front Squat good for beginners?
 

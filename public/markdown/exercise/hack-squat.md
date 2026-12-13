@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A squat done on an angled machine with your back against a sliding pad that guides the movement. It works the glutes, with help from the quads, hamstrings and calves. Intermediate legs exercise using machine. Targets glutes, also works quadriceps, hamstrings, calves.
+A squat done on an angled machine with your back against a sliding pad that guides the movement. It works the glutes, with help from the quads, hamstrings and calves. Intermediate legs exercise using machine. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Machine
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Some forward knee travel is normal and safe, especially if you have good ankle m
 
 ### What muscles does the Hack Squat work?
 
-The Hack Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Hack Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Hack Squat good for beginners?
 

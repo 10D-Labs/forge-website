@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A rope pull on a cable machine, drawing the rope toward your face with your elbows high. It works the rear shoulders and upper back. Intermediate shoulders exercise using cable. Targets shoulders, also works trapezius, rhomboids, biceps.
+A rope pull on a cable machine, drawing the rope toward your face with your elbows high. It works the rear shoulders and upper back. Intermediate shoulders exercise using cable. Targets shoulders, also works traps, rhomboids, biceps.
 
 - **Body Part:** Shoulders
 - **Equipment:** Cable
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Rhomboids, Biceps
+- **Secondary Muscles:** Traps, Rhomboids, Biceps
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -44,7 +44,7 @@ Face Pulls can be done every upper body workout or even daily with light weight.
 
 ### What muscles does the Face Pull work?
 
-The Face Pull primarily targets the shoulders, with secondary activation in the trapezius, rhomboids, biceps. It's classified as a strength exercise for the shoulders.
+The Face Pull primarily targets the shoulders, with secondary activation in the traps, rhomboids, biceps. It's classified as a strength exercise for the shoulders.
 
 ### Is the Face Pull good for beginners?
 

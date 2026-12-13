@@ -15,7 +15,7 @@ Face Pull targets the shoulders using cable (Intermediate), while Barbell Rear D
 | Equipment | Cable | Barbell |
 | Difficulty | Intermediate | Intermediate |
 | Category | Strength | Strength |
-| Secondary | Trapezius, Rhomboids, Biceps | Trapezius, Rhomboids, Biceps |
+| Secondary | Traps, Rhomboids, Biceps | Traps, Rhomboids, Biceps |
 
 ## FAQ
 

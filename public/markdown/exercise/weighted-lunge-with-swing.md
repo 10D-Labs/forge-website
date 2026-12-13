@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A forward lunge where you swing a weight plate overhead with straight arms as you step. It works the glutes, with help from the quads, hamstrings and calves, and tests your balance and coordination. Intermediate legs exercise using weight plate. Targets glutes, also works quadriceps, hamstrings, calves.
+A forward lunge where you swing a weight plate overhead with straight arms as you step. It works the glutes, with help from the quads, hamstrings and calves, and tests your balance and coordination. Intermediate legs exercise using weight plate. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Weight Plate
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -49,7 +49,7 @@ It bridges both. The lunge builds leg strength while the swing adds a dynamic, c
 
 ### What muscles does the Weighted Lunge with Swing work?
 
-The Weighted Lunge with Swing primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Weighted Lunge with Swing primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Weighted Lunge with Swing good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A standing stretch where you fold over a straight front leg with the toes pulled up. It stretches the hamstrings and calves of the front leg. Beginner legs exercise using body weight. Targets hamstrings, also works calves, quadriceps.
+A standing stretch where you fold over a straight front leg with the toes pulled up. It stretches the hamstrings and calves of the front leg. Beginner legs exercise using body weight. Targets hamstrings, also works calves, quads.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Hamstrings
-- **Secondary Muscles:** Calves, Quadriceps
+- **Secondary Muscles:** Calves, Quads
 - **Difficulty:** Beginner
 - **Category:** Stretching
 
@@ -48,7 +48,7 @@ The staggered stance of the runner's stretch allows you to stretch each hamstrin
 
 ### What muscles does the Runners Stretch work?
 
-The Runners Stretch primarily targets the hamstrings, with secondary activation in the calves, quadriceps. It's classified as a stretching exercise for the legs.
+The Runners Stretch primarily targets the hamstrings, with secondary activation in the calves, quads. It's classified as a stretching exercise for the legs.
 
 ### Is the Runners Stretch good for beginners?
 

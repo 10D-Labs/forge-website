@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A neck stretch: tilt your ear toward your shoulder and use the hand on that side to gently pull your head further. It stretches the sides of the neck and the tops of the shoulders. Beginner neck exercise using body weight. Targets neck, also works trapezius, sternocleidomastoid.
+A neck stretch: tilt your ear toward your shoulder and use the hand on that side to gently pull your head further. It stretches the sides of the neck and the tops of the shoulders. Beginner neck exercise using body weight. Targets neck, also works traps, sternocleidomastoid.
 
 - **Body Part:** Neck
 - **Equipment:** Body Weight
 - **Target Muscle:** Neck
-- **Secondary Muscles:** Trapezius, Sternocleidomastoid
+- **Secondary Muscles:** Traps, Sternocleidomastoid
 - **Difficulty:** Beginner
 - **Category:** Stretching
 
@@ -48,7 +48,7 @@ After work, especially if you spend long hours at a desk. Also effective first t
 
 ### What muscles does the Side Push Neck Stretch work?
 
-The Side Push Neck Stretch primarily targets the neck, with secondary activation in the trapezius, sternocleidomastoid. It's classified as a stretching exercise for the neck.
+The Side Push Neck Stretch primarily targets the neck, with secondary activation in the traps, sternocleidomastoid. It's classified as a stretching exercise for the neck.
 
 ### Is the Side Push Neck Stretch good for beginners?
 

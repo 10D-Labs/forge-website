@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A seated wide-legged stretch where you fold forward over one leg, reaching for that foot. It stretches the hamstrings. Beginner legs exercise using body weight. Targets hamstrings, also works quadriceps, calves.
+A seated wide-legged stretch where you fold forward over one leg, reaching for that foot. It stretches the hamstrings. Beginner legs exercise using body weight. Targets hamstrings, also works quads, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Hamstrings
-- **Secondary Muscles:** Quadriceps, Calves
+- **Secondary Muscles:** Quads, Calves
 - **Difficulty:** Beginner
 - **Category:** Stretching
 
@@ -48,7 +48,7 @@ Yes, it opens the adductors and hamstrings, which directly contributes to better
 
 ### What muscles does the Seated Wide Angle Pose Sequence work?
 
-The Seated Wide Angle Pose Sequence primarily targets the hamstrings, with secondary activation in the quadriceps, calves. It's classified as a stretching exercise for the legs.
+The Seated Wide Angle Pose Sequence primarily targets the hamstrings, with secondary activation in the quads, calves. It's classified as a stretching exercise for the legs.
 
 ### Is the Seated Wide Angle Pose Sequence good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A pushup that adds a twist at the top: one hand comes off the floor while the opposite leg kicks out in front. It works the chest, shoulders and arms, plus the glutes and core as you kick and turn. Advanced legs exercise using body weight. Targets glutes, also works quadriceps, hamstrings, calves.
+A pushup that adds a twist at the top: one hand comes off the floor while the opposite leg kicks out in front. It works the chest, shoulders and arms, plus the glutes and core as you kick and turn. Advanced legs exercise using body weight. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Advanced
 - **Category:** Strength
 
@@ -49,7 +49,7 @@ Widen your hand placement slightly and actively brace your core. The wider base 
 
 ### What muscles does the Outside Leg Kick Pushup work?
 
-The Outside Leg Kick Pushup primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Outside Leg Kick Pushup primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Outside Leg Kick Pushup good for beginners?
 

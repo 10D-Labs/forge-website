@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A glute bridge on one leg, with the other leg held straight in line with your thigh. It works the glutes, with help from the hamstrings and quads. Intermediate legs exercise using body weight. Targets glutes, also works hamstrings, quadriceps.
+A glute bridge on one leg, with the other leg held straight in line with your thigh. It works the glutes, with help from the hamstrings and quads. Intermediate legs exercise using body weight. Targets glutes, also works hamstrings, quads.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Hamstrings, Quadriceps
+- **Secondary Muscles:** Hamstrings, Quads
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Yes, single-leg variations are the best way to identify and correct strength dif
 
 ### What muscles does the Single Leg Bridge with Outstretched Leg work?
 
-The Single Leg Bridge with Outstretched Leg primarily targets the glutes, with secondary activation in the hamstrings, quadriceps. It's classified as a strength exercise for the legs.
+The Single Leg Bridge with Outstretched Leg primarily targets the glutes, with secondary activation in the hamstrings, quads. It's classified as a strength exercise for the legs.
 
 ### Is the Single Leg Bridge with Outstretched Leg good for beginners?
 

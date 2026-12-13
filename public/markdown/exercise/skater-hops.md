@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-Side-to-side hops from one foot to the other, like a speed skater. They raise your heart rate, work the legs and train agility and coordination. Intermediate cardio exercise using body weight. Targets cardiovascular, also works quadriceps, hamstrings, glutes, calves.
+Side-to-side hops from one foot to the other, like a speed skater. They raise your heart rate, work the legs and train agility and coordination. Intermediate cardio exercise using body weight. Targets cardiovascular, also works quads, hamstrings, glutes, calves.
 
 - **Body Part:** Cardio
 - **Equipment:** Body Weight
 - **Target Muscle:** Cardiovascular
-- **Secondary Muscles:** Quadriceps, Hamstrings, Glutes, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Glutes, Calves
 - **Difficulty:** Intermediate
 - **Category:** Cardio
 
@@ -48,7 +48,7 @@ Start with 10-12 hops per side (20-24 total). For conditioning work, do timed se
 
 ### What muscles does the Skater Hops work?
 
-The Skater Hops primarily targets the cardiovascular, with secondary activation in the quadriceps, hamstrings, glutes, calves. It's classified as a cardio exercise for the cardio.
+The Skater Hops primarily targets the cardiovascular, with secondary activation in the quads, hamstrings, glutes, calves. It's classified as a cardio exercise for the cardio.
 
 ### Is the Skater Hops good for beginners?
 

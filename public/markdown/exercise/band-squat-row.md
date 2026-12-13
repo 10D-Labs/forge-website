@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A deep squat with a band row: you pull the band to your waist as you stand up. It works the glutes, hamstrings and quads, along with the back. Beginner legs exercise using resistance band. Targets glutes, also works hamstrings, quadriceps, back.
+A deep squat with a band row: you pull the band to your waist as you stand up. It works the glutes, hamstrings and quads, along with the back. Beginner legs exercise using resistance band. Targets glutes, also works hamstrings, quads, back.
 
 - **Body Part:** Legs
 - **Equipment:** Resistance Band
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Hamstrings, Quadriceps, Back
+- **Secondary Muscles:** Hamstrings, Quads, Back
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -49,7 +49,7 @@ Quads, glutes, and hamstrings from the squat. Lats, rhomboids, and biceps from t
 
 ### What muscles does the Band Squat Row work?
 
-The Band Squat Row primarily targets the glutes, with secondary activation in the hamstrings, quadriceps, back. It's classified as a strength exercise for the legs.
+The Band Squat Row primarily targets the glutes, with secondary activation in the hamstrings, quads, back. It's classified as a strength exercise for the legs.
 
 ### Is the Band Squat Row good for beginners?
 

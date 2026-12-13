@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A wide-stance squat in a Smith machine, with your toes pointing out and the bar across your upper back. It works the glutes, with help from the quads and hamstrings. Beginner legs exercise using smith machine. Targets glutes, also works quadriceps, hamstrings, calves.
+A wide-stance squat in a Smith machine, with your toes pointing out and the bar across your upper back. It works the glutes, with help from the quads and hamstrings. Beginner legs exercise using smith machine. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Smith Machine
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -49,7 +49,7 @@ About 1.5 to 2 times shoulder width. Your toes should point outward at 30-45 deg
 
 ### What muscles does the Smith Sumo Squat work?
 
-The Smith Sumo Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Smith Sumo Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Smith Sumo Squat good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A short straight-arm push on an incline bench where only your shoulders move the bar. It works the muscles along the sides of your ribs (serratus), plus the shoulders and upper back. Intermediate core exercise using barbell. Targets serratus, also works shoulders, trapezius.
+A short straight-arm push on an incline bench where only your shoulders move the bar. It works the muscles along the sides of your ribs (serratus), plus the shoulders and upper back. Intermediate core exercise using barbell. Targets serratus, also works shoulders, traps.
 
 - **Body Part:** Core
 - **Equipment:** Barbell
 - **Target Muscle:** Serratus
-- **Secondary Muscles:** Shoulders, Trapezius
+- **Secondary Muscles:** Shoulders, Traps
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Very light, often just 20-40% of your overhead press weight. The serratus is a s
 
 ### What muscles does the Barbell Incline Shoulder Raise work?
 
-The Barbell Incline Shoulder Raise primarily targets the serratus, with secondary activation in the shoulders, trapezius. It's classified as a strength exercise for the core.
+The Barbell Incline Shoulder Raise primarily targets the serratus, with secondary activation in the shoulders, traps. It's classified as a strength exercise for the core.
 
 ### Is the Barbell Incline Shoulder Raise good for beginners?
 

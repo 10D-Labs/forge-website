@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A squat holding the barbell in the bend of your elbows, in front of your body. It works the glutes, plus the quads, hamstrings, calves and abs. Advanced legs exercise using barbell. Targets glutes, also works quadriceps, hamstrings, calves, core.
+A squat holding the barbell in the bend of your elbows, in front of your body. It works the glutes, plus the quads, hamstrings, calves and abs. Advanced legs exercise using barbell. Targets glutes, also works quads, hamstrings, calves, core.
 
 - **Body Part:** Legs
 - **Equipment:** Barbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves, Core
+- **Secondary Muscles:** Quads, Hamstrings, Calves, Core
 - **Difficulty:** Advanced
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Most people Zercher squat 50-70% of their back squat weight. The limiting factor
 
 ### What muscles does the Barbell Zercher Squat work?
 
-The Barbell Zercher Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves, core. It's classified as a strength exercise for the legs.
+The Barbell Zercher Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves, core. It's classified as a strength exercise for the legs.
 
 ### Is the Barbell Zercher Squat good for beginners?
 

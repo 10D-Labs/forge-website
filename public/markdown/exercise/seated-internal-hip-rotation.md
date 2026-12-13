@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A seated hip move where you swing one foot outward against a band while your knee stays still, turning the thigh inward. It works the glutes and outer hips. Beginner legs exercise using resistance band. Targets glutes, also works hamstrings, quadriceps.
+A seated hip move where you swing one foot outward against a band while your knee stays still, turning the thigh inward. It works the glutes and outer hips. Beginner legs exercise using resistance band. Targets glutes, also works hamstrings, quads.
 
 - **Body Part:** Legs
 - **Equipment:** Resistance Band
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Hamstrings, Quadriceps
+- **Secondary Muscles:** Hamstrings, Quads
 - **Difficulty:** Beginner
 - **Category:** Mobility
 
@@ -48,7 +48,7 @@ It works well as both. As a warmup before squats or lower body work, it activate
 
 ### What muscles does the Seated Internal Hip Rotation work?
 
-The Seated Internal Hip Rotation primarily targets the glutes, with secondary activation in the hamstrings, quadriceps. It's classified as a mobility exercise for the legs.
+The Seated Internal Hip Rotation primarily targets the glutes, with secondary activation in the hamstrings, quads. It's classified as a mobility exercise for the legs.
 
 ### Is the Seated Internal Hip Rotation good for beginners?
 

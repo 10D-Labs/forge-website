@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A hip lift with your upper back on a bench and a barbell across your hips. It works the glutes, with help from the hamstrings and quads. Beginner legs exercise using barbell. Targets glutes, also works hamstrings, quadriceps.
+A hip lift with your upper back on a bench and a barbell across your hips. It works the glutes, with help from the hamstrings and quads. Beginner legs exercise using barbell. Targets glutes, also works hamstrings, quads.
 
 - **Body Part:** Legs
 - **Equipment:** Barbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Hamstrings, Quadriceps
+- **Secondary Muscles:** Hamstrings, Quads
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Most people can hip thrust 1.5-2 times their body weight with training. Start wi
 
 ### What muscles does the Barbell Hip Thrust work?
 
-The Barbell Hip Thrust primarily targets the glutes, with secondary activation in the hamstrings, quadriceps. It's classified as a strength exercise for the legs.
+The Barbell Hip Thrust primarily targets the glutes, with secondary activation in the hamstrings, quads. It's classified as a strength exercise for the legs.
 
 ### Is the Barbell Hip Thrust good for beginners?
 

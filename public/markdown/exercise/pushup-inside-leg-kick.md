@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A pushup where you lift one leg off the floor, knee bent, at the bottom of each rep. It works the glutes and core, along with the chest and arms. Intermediate legs exercise using body weight. Targets glutes, also works quadriceps, hamstrings, calves, core.
+A pushup where you lift one leg off the floor, knee bent, at the bottom of each rep. It works the glutes and core, along with the chest and arms. Intermediate legs exercise using body weight. Targets glutes, also works quads, hamstrings, calves, core.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves, Core
+- **Secondary Muscles:** Quads, Hamstrings, Calves, Core
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -49,7 +49,7 @@ The inside kick crosses the leg under your body (hitting obliques and hip intern
 
 ### What muscles does the Pushup Inside Leg Kick work?
 
-The Pushup Inside Leg Kick primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves, core. It's classified as a strength exercise for the legs.
+The Pushup Inside Leg Kick primarily targets the glutes, with secondary activation in the quads, hamstrings, calves, core. It's classified as a strength exercise for the legs.
 
 ### Is the Pushup Inside Leg Kick good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-Lunges that travel forward, each step taking you into the next lunge on the other leg. It works the glutes, with help from the quads and hamstrings. Intermediate legs exercise using body weight. Targets glutes, also works quadriceps, hamstrings, calves.
+Lunges that travel forward, each step taking you into the next lunge on the other leg. It works the glutes, with help from the quads and hamstrings. Intermediate legs exercise using body weight. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -49,7 +49,7 @@ Not when done correctly. Keep your front knee tracking over your toes, take long
 
 ### What muscles does the Walking Lunge work?
 
-The Walking Lunge primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Walking Lunge primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Walking Lunge good for beginners?
 

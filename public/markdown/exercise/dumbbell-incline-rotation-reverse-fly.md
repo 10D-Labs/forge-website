@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A reverse fly on an incline bench that turns your hands from palms back to palms down as you lift. It works the rear shoulders and the upper back. Intermediate shoulders exercise using dumbbell. Targets shoulders, also works trapezius, rhomboids.
+A reverse fly on an incline bench that turns your hands from palms back to palms down as you lift. It works the rear shoulders and the upper back. Intermediate shoulders exercise using dumbbell. Targets shoulders, also works traps, rhomboids.
 
 - **Body Part:** Shoulders
 - **Equipment:** Dumbbell
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Rhomboids
+- **Secondary Muscles:** Traps, Rhomboids
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Lighter than standard reverse flyes, about 30-40% less. The rotation needs a lig
 
 ### What muscles does the Dumbbell Incline Rotation Reverse Fly work?
 
-The Dumbbell Incline Rotation Reverse Fly primarily targets the shoulders, with secondary activation in the trapezius, rhomboids. It's classified as a strength exercise for the shoulders.
+The Dumbbell Incline Rotation Reverse Fly primarily targets the shoulders, with secondary activation in the traps, rhomboids. It's classified as a strength exercise for the shoulders.
 
 ### Is the Dumbbell Incline Rotation Reverse Fly good for beginners?
 

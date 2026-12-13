@@ -16,11 +16,11 @@
 - **Lying Leg Curl** — Target: Hamstrings | Secondary: Calves
 - **Seated Leg Curl** — Target: Hamstrings | Secondary: Calves
 - **Standing Calf Raise** — Target: Calves | Secondary: Soleus, Ankle Stabilizers
-- **Leg Press** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
-- **Machine Deadlift** — Target: Glutes | Secondary: Hamstrings, Quadriceps
+- **Leg Press** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
+- **Machine Deadlift** — Target: Glutes | Secondary: Hamstrings, Quads
 - **Seated Calf Raise** — Target: Calves | Secondary: Soleus, Ankle Stabilizers
 - **Forward Angled Calf Raise** — Target: Calves | Secondary: Hamstrings, Glutes
-- **Lying Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Lying Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 - **Machine Donkey Calf Raise** — Target: Calves | Secondary: Hamstrings, Glutes
 - **Hack Calf Raise** — Target: Calves | Secondary: Hamstrings, Glutes
 - **Seated Leg Press** — Target: Quads | Secondary: Hamstrings, Glutes
@@ -35,10 +35,10 @@
 
 - **Reverse Hyperextension** — Target: Glutes | Secondary: Hamstrings, Lower Back
 - **Close Stance Hack Squat** — Target: Quads | Secondary: Glutes, Hamstrings, Calves
-- **Hack Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Hack Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 - **Hack Single Leg Calf Raise** — Target: Calves | Secondary: Hamstrings, Glutes
-- **Single Leg Press** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
-- **Horizontal Single Leg Press** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Single Leg Press** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
+- **Horizontal Single Leg Press** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 - **Single Leg Calf Press on Leg Press** — Target: Calves | Secondary: Hamstrings, Glutes
 
 ---

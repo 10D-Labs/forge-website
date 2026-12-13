@@ -12,37 +12,37 @@
 
 ### Beginner (3 exercises)
 
-- **Barbell Seated Calf Raise** — Target: Calves | Secondary: Hamstrings, Quadriceps
+- **Barbell Seated Calf Raise** — Target: Calves | Secondary: Hamstrings, Quads
 - **Barbell Floor Calf Raise** — Target: Calves | Secondary: Hamstrings
-- **Barbell Hip Thrust** — Target: Glutes | Secondary: Hamstrings, Quadriceps
+- **Barbell Hip Thrust** — Target: Glutes | Secondary: Hamstrings, Quads
 
 ### Intermediate (30 exercises)
 
 - **Barbell Deadlift** — Target: Glutes | Secondary: Hamstrings, Lower Back
-- **Barbell Front Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves, Core
-- **Barbell Full Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves, Core
-- **Barbell Lunge** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Barbell Front Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves, Core
+- **Barbell Full Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves, Core
+- **Barbell Lunge** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 - **Barbell Romanian Deadlift** — Target: Glutes | Secondary: Hamstrings, Lower Back
-- **Barbell Sumo Deadlift** — Target: Glutes | Secondary: Hamstrings, Quadriceps, Lower Back
+- **Barbell Sumo Deadlift** — Target: Glutes | Secondary: Hamstrings, Quads, Lower Back
 - **Barbell Bench Front Squat** — Target: Quads | Secondary: Hamstrings, Glutes, Calves
 - **Barbell Bench Squat** — Target: Quads | Secondary: Glutes, Hamstrings, Calves
-- **Barbell Clean Grip Front Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves, Core
-- **Barbell Front Chest Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves, Core
-- **Barbell Hack Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
-- **Barbell Narrow Stance Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
-- **Barbell Rear Lunge** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Barbell Clean Grip Front Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves, Core
+- **Barbell Front Chest Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves, Core
+- **Barbell Hack Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
+- **Barbell Narrow Stance Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
+- **Barbell Rear Lunge** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 - **Barbell Side Split Squat** — Target: Quads | Secondary: Glutes, Hamstrings, Calves
 - **Barbell Standing Leg Calf Raise** — Target: Calves | Secondary: Hamstrings, Glutes
-- **Barbell Standing Rocking Leg Calf Raise** — Target: Calves | Secondary: Hamstrings, Quadriceps
-- **Barbell Stepup** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Barbell Standing Rocking Leg Calf Raise** — Target: Calves | Secondary: Hamstrings, Quads
+- **Barbell Stepup** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 - **Barbell Straight Leg Deadlift** — Target: Hamstrings | Secondary: Glutes, Lower Back
 - **Barbell Wide Squat** — Target: Quads | Secondary: Glutes, Hamstrings, Calves
 - **Barbell Standing Calf Raise** — Target: Calves | Secondary: Hamstrings, Glutes
 - **Barbell Glute Bridge** — Target: Glutes | Secondary: Hamstrings, Lower Back
-- **Barbell Lateral Lunge** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
-- **Barbell Low Bar Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
-- **Barbell High Bar Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves, Core
-- **Frankenstein Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Barbell Lateral Lunge** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
+- **Barbell Low Bar Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
+- **Barbell High Bar Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves, Core
+- **Frankenstein Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 - **Barbell Glute Bridge Two Legs on Bench** — Target: Glutes | Secondary: Hamstrings, Core
 - **Barbell Good Morning** — Target: Hamstrings | Secondary: Lower Back
 - **Barbell Rack Pull** — Target: Glutes | Secondary: Hamstrings, Lower Back
@@ -51,15 +51,15 @@
 
 ### Advanced (11 exercises)
 
-- **Barbell Jump Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Barbell Jump Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 - **Barbell Overhead Squat** — Target: Quads | Secondary: Glutes, Hamstrings, Calves, Core
-- **Barbell Zercher Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves, Core
+- **Barbell Zercher Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves, Core
 - **Squat Jerk** — Target: Quads | Secondary: Glutes, Hamstrings, Calves, Core
-- **Barbell Full Zercher Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves, Core
+- **Barbell Full Zercher Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves, Core
 - **Barbell Clean and Press** — Target: Quads | Secondary: Hamstrings, Glutes, Shoulders, Triceps
-- **Barbell Single Arm Side Deadlift** — Target: Glutes | Secondary: Hamstrings, Quadriceps, Lower Back
+- **Barbell Single Arm Side Deadlift** — Target: Glutes | Secondary: Hamstrings, Quads, Lower Back
 - **Barbell Stiff Leg Good Morning** — Target: Glutes | Secondary: Hamstrings, Lower Back
-- **Power Clean** — Target: Hamstrings | Secondary: Glutes, Quadriceps, Calves
+- **Power Clean** — Target: Hamstrings | Secondary: Glutes, Quads, Calves
 - **Snatch Pull** — Target: Quads | Secondary: Hamstrings, Glutes, Calves
 - **Barbell Single Leg Deadlift** — Target: Glutes | Secondary: Hamstrings, Lower Back
 

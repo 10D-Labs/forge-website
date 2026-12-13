@@ -19,38 +19,38 @@
 - **Staircase Calf Raise** — Target: Calves | Secondary: Ankles, Feet
 - **Squat to Overhead Reach** — Target: Quads | Secondary: Glutes, Hamstrings, Core
 - **Split Squats** — Target: Quads | Secondary: Glutes, Hamstrings, Calves
-- **Bodyweight Squat** — Target: Glutes | Secondary: Quadriceps
-- **Potty Squat with Support** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
-- **Forward Lunge** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Bodyweight Squat** — Target: Glutes | Secondary: Quads
+- **Potty Squat with Support** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
+- **Forward Lunge** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 - **Glute Bridge Two Legs on Bench** — Target: Glutes | Secondary: Hamstrings, Core
-- **Curtsey Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Curtsey Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 - **Bench Kickback** — Target: Glutes | Secondary: Hamstrings
-- **Circles Knee Stretch** — Target: Calves | Secondary: Hamstrings, Quadriceps
+- **Circles Knee Stretch** — Target: Calves | Secondary: Hamstrings, Quads
 - **Prone Bench Flutter Kicks** — Target: Glutes | Secondary: Hamstrings, Lower Back
 - **Kick Out Sit** — Target: Quads | Secondary: Glutes
 - **Side Lying Quads Stretch** — Target: Quads | Secondary: Hamstrings
-- **Monster Walk** — Target: Glutes | Secondary: Hamstrings, Quadriceps
-- **Side Lying Hip Abduction** — Target: Abductors | Secondary: Glutes, Quadriceps
+- **Monster Walk** — Target: Glutes | Secondary: Hamstrings, Quads
+- **Side Lying Hip Abduction** — Target: Abductors | Secondary: Glutes, Quads
 - **Standing Single Leg Curl** — Target: Hamstrings | Secondary: Glutes
 - **Ankle Circles** — Target: Calves | Secondary: Ankle Stabilizers
 - **Single Leg Floor Calf Raise** — Target: Calves | Secondary: Ankles, Feet
 - **Seated Calf Stretch** — Target: Calves | Secondary: Hamstrings
 - **Standing Calf Stretch** — Target: Calves | Secondary: Hamstrings, Glutes
-- **Hug Knees to Chest** — Target: Glutes | Secondary: Hamstrings, Quadriceps
-- **Iron Cross Stretch** — Target: Glutes | Secondary: Hamstrings, Quadriceps
+- **Hug Knees to Chest** — Target: Glutes | Secondary: Hamstrings, Quads
+- **Iron Cross Stretch** — Target: Glutes | Secondary: Hamstrings, Quads
 - **Pelvic Tilt Into Bridge** — Target: Glutes | Secondary: Hamstrings, Core
 - **Seated Glute Stretch** — Target: Glutes | Secondary: Hamstrings
 - **Standing Cross Leg Outer Hip Stretch** — Target: Abductors | Secondary: Glutes, Hamstrings
 - **Butterfly Yoga Pose** — Target: Adductors | Secondary: Hamstrings, Groin
 - **Quadriceps Stretch** — Target: Quads | Secondary: Hamstrings, Glutes
 - **Leg Up Hamstring Stretch** — Target: Hamstrings | Secondary: Glutes
-- **Runners Stretch** — Target: Hamstrings | Secondary: Calves, Quadriceps
-- **Seated Wide Angle Pose Sequence** — Target: Hamstrings | Secondary: Quadriceps, Calves
+- **Runners Stretch** — Target: Hamstrings | Secondary: Calves, Quads
+- **Seated Wide Angle Pose Sequence** — Target: Hamstrings | Secondary: Quads, Calves
 - **Seated Piriformis Stretch** — Target: Glutes | Secondary: Hamstrings
-- **Rocking Frog Stretch** — Target: Adductors | Secondary: Hamstrings, Quadriceps
+- **Rocking Frog Stretch** — Target: Adductors | Secondary: Hamstrings, Quads
 - **Basic Toe Touch** — Target: Glutes | Secondary: Hamstrings, Calves
-- **Hands Reversed Clasped Circular Toe Touch** — Target: Glutes | Secondary: Hamstrings, Quadriceps, Calves
-- **Hands Clasped Circular Toe Touch** — Target: Glutes | Secondary: Hamstrings, Quadriceps, Calves
+- **Hands Reversed Clasped Circular Toe Touch** — Target: Glutes | Secondary: Hamstrings, Quads, Calves
+- **Hands Clasped Circular Toe Touch** — Target: Glutes | Secondary: Hamstrings, Quads, Calves
 - **Side Lying Hip Adduction** — Target: Adductors | Secondary: Glutes, Hamstrings
 - **Calf Stretch with Hands Against Wall** — Target: Calves | Secondary: Hamstrings
 - **Calf Push Stretch with Hands Against Wall** — Target: Calves | Secondary: Hamstrings
@@ -58,35 +58,35 @@
 
 ### Intermediate (17 exercises)
 
-- **Jump Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
-- **Pushup Inside Leg Kick** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves, Core
-- **Walking Lunge** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
-- **Glute Bridge March** — Target: Glutes | Secondary: Hamstrings, Quadriceps
+- **Jump Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
+- **Pushup Inside Leg Kick** — Target: Glutes | Secondary: Quads, Hamstrings, Calves, Core
+- **Walking Lunge** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
+- **Glute Bridge March** — Target: Glutes | Secondary: Hamstrings, Quads
 - **Balance Board** — Target: Quads | Secondary: Calves, Hamstrings, Glutes
-- **Wall March Sit** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Wall March Sit** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 - **Single Leg Donkey Calf Raise** — Target: Calves | Secondary: Hamstrings, Glutes
 - **Twist Hip Lift** — Target: Glutes | Secondary: Obliques, Hamstrings
 - **Forward Jump** — Target: Quads | Secondary: Calves, Hamstrings, Glutes
 - **Backward Jump** — Target: Quads | Secondary: Hamstrings, Glutes, Calves
-- **World's Greatest Stretch** — Target: Hamstrings | Secondary: Glutes, Quadriceps, Calves
+- **World's Greatest Stretch** — Target: Hamstrings | Secondary: Glutes, Quads, Calves
 - **Side Bridge Hip Abduction** — Target: Abductors | Secondary: Glutes, Obliques
-- **Arms Apart Circular Toe Touch** — Target: Glutes | Secondary: Hamstrings, Quadriceps, Calves
-- **Bodyweight Drop Jump Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
-- **Lying Heel Slide** — Target: Hamstrings | Secondary: Glutes, Quadriceps
+- **Arms Apart Circular Toe Touch** — Target: Glutes | Secondary: Hamstrings, Quads, Calves
+- **Bodyweight Drop Jump Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
+- **Lying Heel Slide** — Target: Hamstrings | Secondary: Glutes, Quads
 - **Single Leg Tibialis Raise** — Target: Calves
-- **Single Leg Bridge with Outstretched Leg** — Target: Glutes | Secondary: Hamstrings, Quadriceps
+- **Single Leg Bridge with Outstretched Leg** — Target: Glutes | Secondary: Hamstrings, Quads
 
 ### Advanced (9 exercises)
 
-- **Outside Leg Kick Pushup** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Outside Leg Kick Pushup** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 - **Sissy Squat** — Target: Quads | Secondary: Calves, Glutes
 - **Nordic Hamstring Curl** — Target: Hamstrings | Secondary: Glutes, Core
 - **Plank Knee to Elbow** — Target: Glutes | Secondary: Core, Chest, Shoulders
-- **Bodyweight Bulgarian Split Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Bodyweight Bulgarian Split Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 - **Side Plank Hip Adduction** — Target: Adductors | Secondary: Obliques, Glutes
 - **Glute Ham Raise** — Target: Hamstrings | Secondary: Glutes, Lower Back
-- **Lunge with Jump** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
-- **Pistol Squat** — Target: Glutes | Secondary: Quadriceps, Hamstrings, Calves
+- **Lunge with Jump** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
+- **Pistol Squat** — Target: Glutes | Secondary: Quads, Hamstrings, Calves
 
 ---
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A band fly where you pull your straight arms apart, from in front of you out to your sides. It works the back of the shoulders and the upper back. Beginner shoulders exercise using resistance band. Targets shoulders, also works upper back, trapezius.
+A band fly where you pull your straight arms apart, from in front of you out to your sides. It works the back of the shoulders and the upper back. Beginner shoulders exercise using resistance band. Targets shoulders, also works upper back, traps.
 
 - **Body Part:** Shoulders
 - **Equipment:** Resistance Band
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Upper Back, Trapezius
+- **Secondary Muscles:** Upper Back, Traps
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Yes. They strengthen the rear delts, rhomboids, and mid-traps, which are the mus
 
 ### What muscles does the Band Reverse Fly work?
 
-The Band Reverse Fly primarily targets the shoulders, with secondary activation in the upper back, trapezius. It's classified as a strength exercise for the shoulders.
+The Band Reverse Fly primarily targets the shoulders, with secondary activation in the upper back, traps. It's classified as a strength exercise for the shoulders.
 
 ### Is the Band Reverse Fly good for beginners?
 

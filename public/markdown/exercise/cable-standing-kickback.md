@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A standing kickback against a low cable strapped to your ankle, pushing one leg straight back. It works the glutes, with help from the hamstrings. Intermediate legs exercise using cable. Targets glutes, also works hamstrings, quadriceps.
+A standing kickback against a low cable strapped to your ankle, pushing one leg straight back. It works the glutes, with help from the hamstrings. Intermediate legs exercise using cable. Targets glutes, also works hamstrings, quads.
 
 - **Body Part:** Legs
 - **Equipment:** Cable
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Hamstrings, Quadriceps
+- **Secondary Muscles:** Hamstrings, Quads
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -44,7 +44,7 @@ Keep your leg mostly straight with just a slight knee bend. A straight leg maxim
 
 ### What muscles does the Cable Standing Kickback work?
 
-The Cable Standing Kickback primarily targets the glutes, with secondary activation in the hamstrings, quadriceps. It's classified as a strength exercise for the legs.
+The Cable Standing Kickback primarily targets the glutes, with secondary activation in the hamstrings, quads. It's classified as a strength exercise for the legs.
 
 ### Is the Cable Standing Kickback good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A standing calf raise with a barbell across your upper back, rocking your body slightly forward and back as you rise and lower. It works the calves. Intermediate legs exercise using barbell. Targets calves, also works hamstrings, quadriceps.
+A standing calf raise with a barbell across your upper back, rocking your body slightly forward and back as you rise and lower. It works the calves. Intermediate legs exercise using barbell. Targets calves, also works hamstrings, quads.
 
 - **Body Part:** Legs
 - **Equipment:** Barbell
 - **Target Muscle:** Calves
-- **Secondary Muscles:** Hamstrings, Quadriceps
+- **Secondary Muscles:** Hamstrings, Quads
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -47,7 +47,7 @@ Yes. The rocking motion through the full range of the ankle joint strengthens th
 
 ### What muscles does the Barbell Standing Rocking Leg Calf Raise work?
 
-The Barbell Standing Rocking Leg Calf Raise primarily targets the calves, with secondary activation in the hamstrings, quadriceps. It's classified as a strength exercise for the legs.
+The Barbell Standing Rocking Leg Calf Raise primarily targets the calves, with secondary activation in the hamstrings, quads. It's classified as a strength exercise for the legs.
 
 ### Is the Barbell Standing Rocking Leg Calf Raise good for beginners?
 

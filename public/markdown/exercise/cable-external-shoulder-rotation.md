@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A standing cable move that swings the forearm outward while the elbow stays pinned to your side. It works the rear shoulders and the small muscles that steady the joint. Beginner shoulders exercise using cable. Targets shoulders, also works rotator cuff, trapezius.
+A standing cable move that swings the forearm outward while the elbow stays pinned to your side. It works the rear shoulders and the small muscles that steady the joint. Beginner shoulders exercise using cable. Targets shoulders, also works rotator cuff, traps.
 
 - **Body Part:** Shoulders
 - **Equipment:** Cable
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Rotator Cuff, Trapezius
+- **Secondary Muscles:** Rotator Cuff, Traps
 - **Difficulty:** Beginner
 - **Category:** Rehabilitation
 
@@ -45,7 +45,7 @@ Include them in your warm-up before pressing or overhead movements, or at the en
 
 ### What muscles does the Cable External Shoulder Rotation work?
 
-The Cable External Shoulder Rotation primarily targets the shoulders, with secondary activation in the rotator cuff, trapezius. It's classified as a rehabilitation exercise for the shoulders.
+The Cable External Shoulder Rotation primarily targets the shoulders, with secondary activation in the rotator cuff, traps. It's classified as a rehabilitation exercise for the shoulders.
 
 ### Is the Cable External Shoulder Rotation good for beginners?
 

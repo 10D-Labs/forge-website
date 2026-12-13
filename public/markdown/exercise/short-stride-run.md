@@ -1,13 +1,13 @@
-# Short Stride Run (Time)
+# Short Stride Run
 
 ## Quick answer
 
-Running with short, quick steps instead of long strides. It raises your heart rate, works the quads, hamstrings and calves, and can help you run more smoothly. Beginner cardio exercise using body weight. Targets cardiovascular, also works quadriceps, hamstrings, calves.
+Running with short, quick steps instead of long strides. It raises your heart rate, works the quads, hamstrings and calves, and can help you run more smoothly. Beginner cardio exercise using body weight. Targets cardiovascular, also works quads, hamstrings, calves.
 
 - **Body Part:** Cardio
 - **Equipment:** Body Weight
 - **Target Muscle:** Cardiovascular
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Beginner
 - **Category:** Cardio
 
@@ -18,7 +18,7 @@ Running with short, quick steps instead of long strides. It raises your heart ra
 1. Find an open space and stand tall with your feet hip-width apart.
 2. Start running with short, quick steps.
 3. Keep your feet close to the ground and don't reach too far forward with each step.
-4. Keep going for the set time.
+4. Keep going for the set time or distance.
 
 ## Pro tips
 
@@ -46,13 +46,13 @@ Start with 30-60 second intervals with 30 seconds rest. Build up to continuous 5
 
 Yes. A higher cadence with shorter strides reduces impact forces per step and lowers injury risk, making it one of the safest ways to start a running program.
 
-### What muscles does the Short Stride Run (Time) work?
+### What muscles does the Short Stride Run work?
 
-The Short Stride Run (Time) primarily targets the cardiovascular, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a cardio exercise for the cardio.
+The Short Stride Run primarily targets the cardiovascular, with secondary activation in the quads, hamstrings, calves. It's classified as a cardio exercise for the cardio.
 
-### Is the Short Stride Run (Time) good for beginners?
+### Is the Short Stride Run good for beginners?
 
-Yes, the Short Stride Run (Time) is rated as a beginner-level exercise. It's a great starting point for building cardiovascular strength.
+Yes, the Short Stride Run is rated as a beginner-level exercise. It's a great starting point for building cardiovascular strength.
 
 ## Related exercises
 

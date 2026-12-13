@@ -13,7 +13,7 @@
 ### Beginner (25 exercises)
 
 - **Inverted Row** — Target: Upper Back | Secondary: Biceps, Forearms
-- **Scapular Pullup** — Target: Traps | Secondary: Biceps, Rhomboids, Rear Deltoids
+- **Scapular Pullup** — Target: Traps | Secondary: Biceps, Rhomboids, Rear Delts
 - **Elbow Lift Reverse Pushup** — Target: Upper Back | Secondary: Triceps, Shoulders
 - **Inverted Row with Feet on Bench** — Target: Upper Back | Secondary: Biceps, Forearms
 - **Inverted Row Bent Knees** — Target: Upper Back | Secondary: Biceps, Forearms
@@ -27,7 +27,7 @@
 - **Side Lying Floor Stretch** — Target: Lats | Secondary: Obliques, Glutes
 - **Sphinx** — Target: Lower Back | Secondary: Glutes, Hamstrings
 - **Spine Stretch** — Target: Lower Back | Secondary: Hamstrings, Glutes
-- **Standing Pelvic Tilt** — Target: Lower Back | Secondary: Abdominals
+- **Standing Pelvic Tilt** — Target: Lower Back | Secondary: Abs
 - **Upper Back Stretch** — Target: Upper Back | Secondary: Shoulders
 - **Upward Facing Dog** — Target: Lower Back | Secondary: Shoulders, Chest
 - **Back Pec Stretch** — Target: Lats | Secondary: Shoulders, Chest

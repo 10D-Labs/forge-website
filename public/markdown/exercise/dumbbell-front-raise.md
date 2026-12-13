@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A standing raise that lifts two dumbbells straight out in front of you to shoulder height. It works the front of the shoulders. Beginner shoulders exercise using dumbbell. Targets shoulders, also works biceps, trapezius.
+A standing raise that lifts two dumbbells straight out in front of you to shoulder height. It works the front of the shoulders. Beginner shoulders exercise using dumbbell. Targets shoulders, also works biceps, traps.
 
 - **Body Part:** Shoulders
 - **Equipment:** Dumbbell
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Biceps, Trapezius
+- **Secondary Muscles:** Biceps, Traps
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -43,7 +43,7 @@ Alternating one arm at a time gives each shoulder a rest and allows you to focus
 
 ### What muscles does the Dumbbell Front Raise work?
 
-The Dumbbell Front Raise primarily targets the shoulders, with secondary activation in the biceps, trapezius. It's classified as a strength exercise for the shoulders.
+The Dumbbell Front Raise primarily targets the shoulders, with secondary activation in the biceps, traps. It's classified as a strength exercise for the shoulders.
 
 ### Is the Dumbbell Front Raise good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A warm-up where you circle your bent knees one way, then the other. It loosens the knees and ankles and works the calves. Beginner legs exercise using body weight. Targets calves, also works hamstrings, quadriceps.
+A warm-up where you circle your bent knees one way, then the other. It loosens the knees and ankles and works the calves. Beginner legs exercise using body weight. Targets calves, also works hamstrings, quads.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Calves
-- **Secondary Muscles:** Hamstrings, Quadriceps
+- **Secondary Muscles:** Hamstrings, Quads
 - **Difficulty:** Beginner
 - **Category:** Mobility
 
@@ -44,7 +44,7 @@ Include them in your warm-up before leg workouts, running, or any activity that 
 
 ### What muscles does the Circles Knee Stretch work?
 
-The Circles Knee Stretch primarily targets the calves, with secondary activation in the hamstrings, quadriceps. It's classified as a mobility exercise for the legs.
+The Circles Knee Stretch primarily targets the calves, with secondary activation in the hamstrings, quads. It's classified as a mobility exercise for the legs.
 
 ### Is the Circles Knee Stretch good for beginners?
 

@@ -17,14 +17,14 @@
 ### Intermediate (10 exercises)
 
 - **Barbell Rear Delt Raise** — Target: Shoulders | Secondary: Traps, Rhomboids
-- **Barbell Rear Delt Row** — Target: Shoulders | Secondary: Trapezius, Rhomboids, Biceps
+- **Barbell Rear Delt Row** — Target: Shoulders | Secondary: Traps, Rhomboids, Biceps
 - **Barbell Seated Overhead Press** — Target: Shoulders | Secondary: Triceps, Upper Back
 - **Barbell Standing Front Raise Over Head** — Target: Shoulders | Secondary: Triceps, Upper Back
 - **Barbell Upright Row** — Target: Shoulders | Secondary: Traps, Biceps
 - **Barbell Standing Wide Military Press** — Target: Shoulders | Secondary: Triceps, Upper Back
 - **Landmine Lateral Raise** — Target: Shoulders | Secondary: Traps, Upper Back
 - **Barbell Wide Grip Upright Row** — Target: Shoulders | Secondary: Traps, Biceps
-- **Barbell Thruster** — Target: Shoulders | Secondary: Quadriceps, Glutes, Hamstrings, Core
+- **Barbell Thruster** — Target: Shoulders | Secondary: Quads, Glutes, Hamstrings, Core
 - **Barbell Standing Close Grip Military Press** — Target: Shoulders | Secondary: Triceps, Upper Back
 
 ### Advanced (1 exercises)

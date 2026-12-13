@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A raise done lying face down on an incline bench, lifting the dumbbells up past your head in a Y shape. It works the upper back and the backs of the shoulders. Intermediate back exercise using dumbbell. Targets upper back, also works shoulders, rear deltoids.
+A raise done lying face down on an incline bench, lifting the dumbbells up past your head in a Y shape. It works the upper back and the backs of the shoulders. Intermediate back exercise using dumbbell. Targets upper back, also works shoulders, rear delts.
 
 - **Body Part:** Back
 - **Equipment:** Dumbbell
 - **Target Muscle:** Upper Back
-- **Secondary Muscles:** Shoulders, Rear Deltoids
+- **Secondary Muscles:** Shoulders, Rear Delts
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ It strengthens the lower traps, which pull the shoulder blades down and back. We
 
 ### What muscles does the Dumbbell Incline Y-raise work?
 
-The Dumbbell Incline Y-raise primarily targets the upper back, with secondary activation in the shoulders, rear deltoids. It's classified as a strength exercise for the back.
+The Dumbbell Incline Y-raise primarily targets the upper back, with secondary activation in the shoulders, rear delts. It's classified as a strength exercise for the back.
 
 ### Is the Dumbbell Incline Y-raise good for beginners?
 

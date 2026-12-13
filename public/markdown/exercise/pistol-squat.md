@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A hard one-leg squat with your free leg and both arms held straight out in front. It works the glutes and quads and needs good balance. Advanced legs exercise using body weight. Targets glutes, also works quadriceps, hamstrings, calves.
+A hard one-leg squat with your free leg and both arms held straight out in front. It works the glutes and quads and needs good balance. Advanced legs exercise using body weight. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Advanced
 - **Category:** Strength
 
@@ -49,7 +49,7 @@ They can serve as a bodyweight alternative, but they don't allow the same progre
 
 ### What muscles does the Pistol Squat work?
 
-The Pistol Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Pistol Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Pistol Squat good for beginners?
 

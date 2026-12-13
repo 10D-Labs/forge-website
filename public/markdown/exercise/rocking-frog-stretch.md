@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A kneeling stretch with your knees spread wide, rocking your hips back and forth while resting on your forearms. It stretches the inner thighs. Beginner legs exercise using body weight. Targets adductors, also works hamstrings, quadriceps.
+A kneeling stretch with your knees spread wide, rocking your hips back and forth while resting on your forearms. It stretches the inner thighs. Beginner legs exercise using body weight. Targets adductors, also works hamstrings, quads.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Adductors
-- **Secondary Muscles:** Hamstrings, Quadriceps
+- **Secondary Muscles:** Hamstrings, Quads
 - **Difficulty:** Beginner
 - **Category:** Stretching
 
@@ -48,7 +48,7 @@ Rock gently for 30-60 seconds per set, or hold the deepest position for 20-30 se
 
 ### What muscles does the Rocking Frog Stretch work?
 
-The Rocking Frog Stretch primarily targets the adductors, with secondary activation in the hamstrings, quadriceps. It's classified as a stretching exercise for the legs.
+The Rocking Frog Stretch primarily targets the adductors, with secondary activation in the hamstrings, quads. It's classified as a stretching exercise for the legs.
 
 ### Is the Rocking Frog Stretch good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A twisting core move with a barbell anchored at one end, swinging the free end in an arc from hip to hip. It works the abs and obliques. Intermediate core exercise using barbell. Targets abs, also works obliques, quadriceps.
+A twisting core move with a barbell anchored at one end, swinging the free end in an arc from hip to hip. It works the abs and obliques. Intermediate core exercise using barbell. Targets abs, also works obliques, quads.
 
 - **Body Part:** Core
 - **Equipment:** Barbell
 - **Target Muscle:** Abs
-- **Secondary Muscles:** Obliques, Quadriceps
+- **Secondary Muscles:** Obliques, Quads
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -44,7 +44,7 @@ Yes. Wedge the end of a barbell into a corner or wrap it in a towel and place it
 
 ### What muscles does the Landmine 180 work?
 
-The Landmine 180 primarily targets the abs, with secondary activation in the obliques, quadriceps. It's classified as a strength exercise for the core.
+The Landmine 180 primarily targets the abs, with secondary activation in the obliques, quads. It's classified as a strength exercise for the core.
 
 ### Is the Landmine 180 good for beginners?
 

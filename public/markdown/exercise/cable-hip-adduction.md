@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A standing cable move where you sweep one leg across your body against a low cable strapped to your ankle. It works the inner thighs. Beginner legs exercise using cable. Targets adductors, also works glutes, quadriceps.
+A standing cable move where you sweep one leg across your body against a low cable strapped to your ankle. It works the inner thighs. Beginner legs exercise using cable. Targets adductors, also works glutes, quads.
 
 - **Body Part:** Legs
 - **Equipment:** Cable
 - **Target Muscle:** Adductors
-- **Secondary Muscles:** Glutes, Quadriceps
+- **Secondary Muscles:** Glutes, Quads
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -44,7 +44,7 @@ Strengthening the adductors can help stabilize the knee joint and improve tracki
 
 ### What muscles does the Cable Hip Adduction work?
 
-The Cable Hip Adduction primarily targets the adductors, with secondary activation in the glutes, quadriceps. It's classified as a strength exercise for the legs.
+The Cable Hip Adduction primarily targets the adductors, with secondary activation in the glutes, quads. It's classified as a strength exercise for the legs.
 
 ### Is the Cable Hip Adduction good for beginners?
 

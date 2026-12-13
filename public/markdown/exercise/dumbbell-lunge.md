@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A forward lunge holding a dumbbell in each hand, alternating legs. It works the glutes, plus the quads, hamstrings and calves. Intermediate legs exercise using dumbbell. Targets glutes, also works quadriceps, hamstrings, calves.
+A forward lunge holding a dumbbell in each hand, alternating legs. It works the glutes, plus the quads, hamstrings and calves. Intermediate legs exercise using dumbbell. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Dumbbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -47,7 +47,7 @@ Lower until your back knee is 1-2 inches from the ground and your front thigh is
 
 ### What muscles does the Dumbbell Lunge work?
 
-The Dumbbell Lunge primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Dumbbell Lunge primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Dumbbell Lunge good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A squat with a weight plate hanging from a belt between your legs, standing on two benches so the plate can drop below your feet. It works the glutes and quads. Intermediate legs exercise using weight plate. Targets glutes, also works quadriceps, hamstrings, calves.
+A squat with a weight plate hanging from a belt between your legs, standing on two benches so the plate can drop below your feet. It works the glutes and quads. Intermediate legs exercise using weight plate. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Weight Plate
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ As deep as you can while keeping your back flat and your heels down.
 
 ### What muscles does the Weighted Squat Between Benches work?
 
-The Weighted Squat Between Benches primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Weighted Squat Between Benches primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Weighted Squat Between Benches good for beginners?
 

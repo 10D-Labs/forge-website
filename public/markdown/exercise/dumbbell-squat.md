@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A squat holding a dumbbell in each hand at your sides. It works the glutes, with help from the quads, hamstrings and calves. Beginner legs exercise using dumbbell. Targets glutes, also works quadriceps, hamstrings, calves.
+A squat holding a dumbbell in each hand at your sides. It works the glutes, with help from the quads, hamstrings and calves. Beginner legs exercise using dumbbell. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Dumbbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ At least to parallel (thighs parallel to floor). Deeper is better for glute acti
 
 ### What muscles does the Dumbbell Squat work?
 
-The Dumbbell Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Dumbbell Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Dumbbell Squat good for beginners?
 

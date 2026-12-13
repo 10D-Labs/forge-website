@@ -14,10 +14,10 @@
 
 - **Band Front Lateral Raise** — Target: Shoulders | Secondary: Traps, Upper Back
 - **Band Front Raise** — Target: Shoulders | Secondary: Triceps, Upper Back
-- **Band Reverse Fly** — Target: Shoulders | Secondary: Upper Back, Trapezius
+- **Band Reverse Fly** — Target: Shoulders | Secondary: Upper Back, Traps
 - **Band Shoulder Press** — Target: Shoulders | Secondary: Triceps, Upper Back
 - **Band Y-raise** — Target: Shoulders | Secondary: Traps, Rhomboids
-- **Band Standing Rear Delt Row** — Target: Shoulders | Secondary: Trapezius, Rhomboids, Biceps
+- **Band Standing Rear Delt Row** — Target: Shoulders | Secondary: Traps, Rhomboids, Biceps
 - **Resistance Band Seated Shoulder Press** — Target: Shoulders | Secondary: Triceps, Upper Back
 
 ### Intermediate (1 exercises)

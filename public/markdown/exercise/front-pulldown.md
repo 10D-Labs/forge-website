@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A seated pulldown on a lever machine, pulling handles from overhead down to your chest. It works the lats, the wide muscles along the sides of your back. Beginner back exercise using machine. Targets lats, also works biceps, rhomboids, rear deltoids.
+A seated pulldown on a lever machine, pulling handles from overhead down to your chest. It works the lats, the wide muscles along the sides of your back. Beginner back exercise using machine. Targets lats, also works biceps, rhomboids, rear delts.
 
 - **Body Part:** Back
 - **Equipment:** Machine
 - **Target Muscle:** Lats
-- **Secondary Muscles:** Biceps, Rhomboids, Rear Deltoids
+- **Secondary Muscles:** Biceps, Rhomboids, Rear Delts
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -45,7 +45,7 @@ Slightly wider than shoulder width (about 1.5x shoulder width) is optimal for la
 
 ### What muscles does the Front Pulldown work?
 
-The Front Pulldown primarily targets the lats, with secondary activation in the biceps, rhomboids, rear deltoids. It's classified as a strength exercise for the back.
+The Front Pulldown primarily targets the lats, with secondary activation in the biceps, rhomboids, rear delts. It's classified as a strength exercise for the back.
 
 ### Is the Front Pulldown good for beginners?
 

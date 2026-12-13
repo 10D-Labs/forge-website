@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A squat with no weight, swinging your arms forward as you sit back to help you balance. It works the glutes and quads. Beginner legs exercise using body weight. Targets glutes, also works quadriceps.
+A squat with no weight, swinging your arms forward as you sit back to help you balance. It works the glutes and quads. Beginner legs exercise using body weight. Targets glutes, also works quads.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps
+- **Secondary Muscles:** Quads
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ No, deep squats are safe for healthy knees. If you have existing knee problems, 
 
 ### What muscles does the Bodyweight Squat work?
 
-The Bodyweight Squat primarily targets the glutes, with secondary activation in the quadriceps. It's classified as a strength exercise for the legs.
+The Bodyweight Squat primarily targets the glutes, with secondary activation in the quads. It's classified as a strength exercise for the legs.
 
 ### Is the Bodyweight Squat good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A barbell back squat with your feet closer together than usual, about hip-width apart. It works the glutes, with help from the quads and hamstrings. Intermediate legs exercise using barbell. Targets glutes, also works quadriceps, hamstrings, calves.
+A barbell back squat with your feet closer together than usual, about hip-width apart. It works the glutes, with help from the quads and hamstrings. Intermediate legs exercise using barbell. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Barbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Squat shoes with a raised heel are very helpful for narrow stance squats because
 
 ### What muscles does the Barbell Narrow Stance Squat work?
 
-The Barbell Narrow Stance Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Barbell Narrow Stance Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Barbell Narrow Stance Squat good for beginners?
 

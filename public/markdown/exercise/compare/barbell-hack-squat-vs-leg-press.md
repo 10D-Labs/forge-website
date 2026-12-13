@@ -15,7 +15,7 @@ Barbell Hack Squat targets the glutes using barbell (Intermediate), while Leg Pr
 | Equipment | Barbell | Machine |
 | Difficulty | Intermediate | Beginner |
 | Category | Strength | Strength |
-| Secondary | Quadriceps, Hamstrings, Calves | Quadriceps, Hamstrings, Calves |
+| Secondary | Quads, Hamstrings, Calves | Quads, Hamstrings, Calves |
 
 ## FAQ
 

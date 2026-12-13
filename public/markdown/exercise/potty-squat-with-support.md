@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A deep bodyweight squat done holding onto a support for balance, which helps while you learn to squat. It works the glutes. Beginner legs exercise using body weight. Targets glutes, also works quadriceps, hamstrings, calves.
+A deep bodyweight squat done holding onto a support for balance, which helps while you learn to squat. It works the glutes. Beginner legs exercise using body weight. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -47,7 +47,7 @@ A doorframe, sturdy chair back, or squat rack upright all work well. The support
 
 ### What muscles does the Potty Squat with Support work?
 
-The Potty Squat with Support primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Potty Squat with Support primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Potty Squat with Support good for beginners?
 

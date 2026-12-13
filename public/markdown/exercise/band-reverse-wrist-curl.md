@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A wrist curl with your palms facing down, lifting the backs of your hands against a band under your feet. It works the muscles on top of your forearms. Beginner arms exercise using resistance band. Targets forearms, also works forearms.
+A wrist curl with your palms facing down, lifting the backs of your hands against a band under your feet. It works the muscles on top of your forearms. Beginner arms exercise using resistance band. Targets forearms.
 
 - **Body Part:** Arms
 - **Equipment:** Resistance Band
 - **Target Muscle:** Forearms
-- **Secondary Muscles:** Forearms
+
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -49,7 +49,7 @@ Yes. Strengthening the wrist extensors is a common rehab protocol for lateral ep
 
 ### What muscles does the Band Reverse Wrist Curl work?
 
-The Band Reverse Wrist Curl primarily targets the forearms, with secondary activation in the forearms. It's classified as a strength exercise for the arms.
+The Band Reverse Wrist Curl primarily targets the forearms. It's classified as a strength exercise for the arms.
 
 ### Is the Band Reverse Wrist Curl good for beginners?
 

@@ -14,7 +14,7 @@
 
 - **Cable Seated Row** — Target: Upper Back | Secondary: Biceps, Forearms
 - **Cable Low Seated Row** — Target: Upper Back | Secondary: Biceps, Forearms
-- **Cable Lat Pulldown** — Target: Lats | Secondary: Biceps, Rhomboids, Rear Deltoids
+- **Cable Lat Pulldown** — Target: Lats | Secondary: Biceps, Rhomboids, Rear Delts
 - **Cable Shrug** — Target: Traps | Secondary: Shoulders
 - **Cable Straight Arm Pulldown** — Target: Lats | Secondary: Shoulders, Biceps
 - **Cable Straight Back Seated Row** — Target: Upper Back | Secondary: Biceps, Forearms, Shoulders
@@ -25,9 +25,9 @@
 
 ### Intermediate (11 exercises)
 
-- **Cable Incline Bench Pullover** — Target: Lats | Secondary: Triceps, Rear Deltoids, Chest
+- **Cable Incline Bench Pullover** — Target: Lats | Secondary: Triceps, Rear Delts, Chest
 - **Cable Twisting Pull** — Target: Lats | Secondary: Shoulders, Biceps
-- **Cable Kayak Row** — Target: Lats | Secondary: Obliques, Rhomboids, Rear Deltoids
+- **Cable Kayak Row** — Target: Lats | Secondary: Obliques, Rhomboids, Rear Delts
 - **Cable Standing Twist Row** — Target: Upper Back | Secondary: Biceps, Shoulders
 - **Cable Palm Rotational Row** — Target: Upper Back | Secondary: Biceps, Forearms
 - **Cable Single Arm Pulldown** — Target: Lats | Secondary: Biceps, Forearms

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A lateral raise done one arm at a time, lifting a dumbbell out to the side until your arm is level with the floor. It works the sides of the shoulders. Beginner shoulders exercise using dumbbell. Targets shoulders, also works trapezius, triceps.
+A lateral raise done one arm at a time, lifting a dumbbell out to the side until your arm is level with the floor. It works the sides of the shoulders. Beginner shoulders exercise using dumbbell. Targets shoulders, also works traps, triceps.
 
 - **Body Part:** Shoulders
 - **Equipment:** Dumbbell
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Triceps
+- **Secondary Muscles:** Traps, Triceps
 - **Difficulty:** Beginner
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ A slight lean away from the working arm extends the range of motion and keeps te
 
 ### What muscles does the Dumbbell Single Arm Lateral Raise work?
 
-The Dumbbell Single Arm Lateral Raise primarily targets the shoulders, with secondary activation in the trapezius, triceps. It's classified as a strength exercise for the shoulders.
+The Dumbbell Single Arm Lateral Raise primarily targets the shoulders, with secondary activation in the traps, triceps. It's classified as a strength exercise for the shoulders.
 
 ### Is the Dumbbell Single Arm Lateral Raise good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A small reaching move done lying back on an incline bench, pushing the dumbbells up by moving only your shoulders. It works the serratus, the muscles along the sides of your ribs. Intermediate core exercise using dumbbell. Targets serratus, also works shoulders, trapezius.
+A small reaching move done lying back on an incline bench, pushing the dumbbells up by moving only your shoulders. It works the serratus, the muscles along the sides of your ribs. Intermediate core exercise using dumbbell. Targets serratus, also works shoulders, traps.
 
 - **Body Part:** Core
 - **Equipment:** Dumbbell
 - **Target Muscle:** Serratus
-- **Secondary Muscles:** Shoulders, Trapezius
+- **Secondary Muscles:** Shoulders, Traps
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Start very light, around 5-10 lbs per hand. This is an isolation movement for a 
 
 ### What muscles does the Dumbbell Incline Shoulder Raise work?
 
-The Dumbbell Incline Shoulder Raise primarily targets the serratus, with secondary activation in the shoulders, trapezius. It's classified as a strength exercise for the core.
+The Dumbbell Incline Shoulder Raise primarily targets the serratus, with secondary activation in the shoulders, traps. It's classified as a strength exercise for the core.
 
 ### Is the Dumbbell Incline Shoulder Raise good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A jump squat where you land with your feet together, then hop them apart and drop back into a deep squat. It works the glutes, with the quads, hamstrings and calves helping. Intermediate legs exercise using body weight. Targets glutes, also works quadriceps, hamstrings, calves.
+A jump squat where you land with your feet together, then hop them apart and drop back into a deep squat. It works the glutes, with the quads, hamstrings and calves helping. Intermediate legs exercise using body weight. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Plyometrics
 
@@ -49,7 +49,7 @@ Keep reps low (3-5 per set) with full recovery between sets. This is a power exe
 
 ### What muscles does the Bodyweight Drop Jump Squat work?
 
-The Bodyweight Drop Jump Squat primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a plyometrics exercise for the legs.
+The Bodyweight Drop Jump Squat primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a plyometrics exercise for the legs.
 
 ### Is the Bodyweight Drop Jump Squat good for beginners?
 

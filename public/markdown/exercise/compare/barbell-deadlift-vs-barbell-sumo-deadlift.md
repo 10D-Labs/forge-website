@@ -15,7 +15,7 @@ Barbell Deadlift targets the glutes using barbell (Intermediate), while Barbell 
 | Equipment | Barbell | Barbell |
 | Difficulty | Intermediate | Intermediate |
 | Category | Strength | Strength |
-| Secondary | Hamstrings, Lower Back | Hamstrings, Quadriceps, Lower Back |
+| Secondary | Hamstrings, Lower Back | Hamstrings, Quads, Lower Back |
 
 ## FAQ
 

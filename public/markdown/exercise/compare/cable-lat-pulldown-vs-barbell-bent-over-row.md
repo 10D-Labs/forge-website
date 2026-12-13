@@ -15,7 +15,7 @@ Cable Lat Pulldown targets the lats using cable (Beginner), while Barbell Bent O
 | Equipment | Cable | Barbell |
 | Difficulty | Beginner | Intermediate |
 | Category | Strength | Strength |
-| Secondary | Biceps, Rhomboids, Rear Deltoids | Biceps, Forearms |
+| Secondary | Biceps, Rhomboids, Rear Delts | Biceps, Forearms |
 
 ## FAQ
 

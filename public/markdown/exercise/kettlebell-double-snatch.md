@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A fast lift that takes two kettlebells from in front of your thighs to straight overhead in one move. It works the shoulders, with the upper back, forearms and abs helping. Advanced shoulders exercise using kettlebell. Targets shoulders, also works trapezius, forearms, core.
+A fast lift that takes two kettlebells from in front of your thighs to straight overhead in one move. It works the shoulders, with the upper back, forearms and abs helping. Advanced shoulders exercise using kettlebell. Targets shoulders, also works traps, forearms, core.
 
 - **Body Part:** Shoulders
 - **Equipment:** Kettlebell
 - **Target Muscle:** Shoulders
-- **Secondary Muscles:** Trapezius, Forearms, Core
+- **Secondary Muscles:** Traps, Forearms, Core
 - **Difficulty:** Advanced
 - **Category:** Strength
 
@@ -45,7 +45,7 @@ It's a full-body exercise: glutes and hamstrings drive the hike, traps and shoul
 
 ### What muscles does the Kettlebell Double Snatch work?
 
-The Kettlebell Double Snatch primarily targets the shoulders, with secondary activation in the trapezius, forearms, core. It's classified as a strength exercise for the shoulders.
+The Kettlebell Double Snatch primarily targets the shoulders, with secondary activation in the traps, forearms, core. It's classified as a strength exercise for the shoulders.
 
 ### Is the Kettlebell Double Snatch good for beginners?
 

@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-Lunges that move forward, with a high knee lift before each step. It raises your heart rate and works the quads, hamstrings, glutes and calves. Beginner cardio exercise using body weight. Targets cardiovascular, also works quadriceps, hamstrings, glutes, calves.
+Lunges that move forward, with a high knee lift before each step. It raises your heart rate and works the quads, hamstrings, glutes and calves. Beginner cardio exercise using body weight. Targets cardiovascular, also works quads, hamstrings, glutes, calves.
 
 - **Body Part:** Cardio
 - **Equipment:** Body Weight
 - **Target Muscle:** Cardiovascular
-- **Secondary Muscles:** Quadriceps, Hamstrings, Glutes, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Glutes, Calves
 - **Difficulty:** Beginner
 - **Category:** Cardio
 
@@ -49,7 +49,7 @@ Excellent warm-up movement. It activates the glutes, quads, hip flexors, and cor
 
 ### What muscles does the Walking High Knees Lunge work?
 
-The Walking High Knees Lunge primarily targets the cardiovascular, with secondary activation in the quadriceps, hamstrings, glutes, calves. It's classified as a cardio exercise for the cardio.
+The Walking High Knees Lunge primarily targets the cardiovascular, with secondary activation in the quads, hamstrings, glutes, calves. It's classified as a cardio exercise for the cardio.
 
 ### Is the Walking High Knees Lunge good for beginners?
 

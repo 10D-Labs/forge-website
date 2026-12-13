@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A lying stretch where you pull both knees into your chest and hug them. It stretches the glutes and the lower back. Beginner legs exercise using body weight. Targets glutes, also works hamstrings, quadriceps.
+A lying stretch where you pull both knees into your chest and hug them. It stretches the glutes and the lower back. Beginner legs exercise using body weight. Targets glutes, also works hamstrings, quads.
 
 - **Body Part:** Legs
 - **Equipment:** Body Weight
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Hamstrings, Quadriceps
+- **Secondary Muscles:** Hamstrings, Quads
 - **Difficulty:** Beginner
 - **Category:** Mobility
 
@@ -48,7 +48,7 @@ It works well as part of a morning routine, before bed, or after any lower body 
 
 ### What muscles does the Hug Knees to Chest work?
 
-The Hug Knees to Chest primarily targets the glutes, with secondary activation in the hamstrings, quadriceps. It's classified as a mobility exercise for the legs.
+The Hug Knees to Chest primarily targets the glutes, with secondary activation in the hamstrings, quads. It's classified as a mobility exercise for the legs.
 
 ### Is the Hug Knees to Chest good for beginners?
 

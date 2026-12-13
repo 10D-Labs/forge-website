@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A wide-stance squat that drops onto one leg at a time while the other stays straight, holding a plate at your chest. It works the glutes, quads and hamstrings. Advanced legs exercise using weight plate. Targets glutes, also works quadriceps, hamstrings, calves.
+A wide-stance squat that drops onto one leg at a time while the other stays straight, holding a plate at your chest. It works the glutes, quads and hamstrings. Advanced legs exercise using weight plate. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Weight Plate
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Advanced
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Extremely. They build lateral mobility, adductor strength, and single-leg stabil
 
 ### What muscles does the Weighted Cossack Squats work?
 
-The Weighted Cossack Squats primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Weighted Cossack Squats primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Weighted Cossack Squats good for beginners?
 

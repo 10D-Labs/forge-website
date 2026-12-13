@@ -15,7 +15,7 @@ Barbell Full Squat targets the glutes using barbell (Intermediate), while Leg Pr
 | Equipment | Barbell | Machine |
 | Difficulty | Intermediate | Beginner |
 | Category | Strength | Strength |
-| Secondary | Quadriceps, Hamstrings, Calves, Core | Quadriceps, Hamstrings, Calves |
+| Secondary | Quads, Hamstrings, Calves, Core | Quads, Hamstrings, Calves |
 
 ## FAQ
 

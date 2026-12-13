@@ -1,13 +1,13 @@
-# Run (Time)
+# Run
 
 ## Quick answer
 
-A run at your own pace, outdoors or on a track, tracked by time. It builds endurance and works your heart, lungs and leg muscles. Beginner cardio exercise using body weight. Targets cardiovascular, also works quadriceps, hamstrings, calves, glutes.
+A run at your own pace, outdoors or on a track. It builds endurance and works your heart, lungs and leg muscles. Beginner cardio exercise using body weight. Targets cardiovascular, also works quads, hamstrings, calves, glutes.
 
 - **Body Part:** Cardio
 - **Equipment:** Body Weight
 - **Target Muscle:** Cardiovascular
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves, Glutes
+- **Secondary Muscles:** Quads, Hamstrings, Calves, Glutes
 - **Difficulty:** Beginner
 - **Category:** Cardio
 
@@ -19,7 +19,7 @@ A run at your own pace, outdoors or on a track, tracked by time. It builds endur
 2. Run at a comfortable pace, landing on the middle of your foot.
 3. Keep your arms bent at 90 degrees and let them swing naturally with each stride.
 4. Stay upright with your head up and your shoulders relaxed.
-5. Keep going for the set time.
+5. Keep going for the set time or distance.
 
 ## Pro tips
 
@@ -47,13 +47,13 @@ Start with 3 days per week with at least one rest day between runs. This gives y
 
 Both. Breathe through your nose and mouth simultaneously to maximize oxygen intake. Try a rhythmic pattern like inhaling for 2-3 steps and exhaling for 2-3 steps.
 
-### What muscles does the Run (Time) work?
+### What muscles does the Run work?
 
-The Run (Time) primarily targets the cardiovascular, with secondary activation in the quadriceps, hamstrings, calves, glutes. It's classified as a cardio exercise for the cardio.
+The Run primarily targets the cardiovascular, with secondary activation in the quads, hamstrings, calves, glutes. It's classified as a cardio exercise for the cardio.
 
-### Is the Run (Time) good for beginners?
+### Is the Run good for beginners?
 
-Yes, the Run (Time) is rated as a beginner-level exercise. It's a great starting point for building cardiovascular strength.
+Yes, the Run is rated as a beginner-level exercise. It's a great starting point for building cardiovascular strength.
 
 ## Related exercises
 

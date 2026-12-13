@@ -2,12 +2,12 @@
 
 ## Quick answer
 
-A step-up onto a flat bench with a barbell across your upper back, alternating legs. It works the glutes, plus the quads and hamstrings. Intermediate legs exercise using barbell. Targets glutes, also works quadriceps, hamstrings, calves.
+A step-up onto a flat bench with a barbell across your upper back, alternating legs. It works the glutes, plus the quads and hamstrings. Intermediate legs exercise using barbell. Targets glutes, also works quads, hamstrings, calves.
 
 - **Body Part:** Legs
 - **Equipment:** Barbell
 - **Target Muscle:** Glutes
-- **Secondary Muscles:** Quadriceps, Hamstrings, Calves
+- **Secondary Muscles:** Quads, Hamstrings, Calves
 - **Difficulty:** Intermediate
 - **Category:** Strength
 
@@ -48,7 +48,7 @@ Yes. Front rack stepups keep you more upright and place less stress on the lower
 
 ### What muscles does the Barbell Stepup work?
 
-The Barbell Stepup primarily targets the glutes, with secondary activation in the quadriceps, hamstrings, calves. It's classified as a strength exercise for the legs.
+The Barbell Stepup primarily targets the glutes, with secondary activation in the quads, hamstrings, calves. It's classified as a strength exercise for the legs.
 
 ### Is the Barbell Stepup good for beginners?
 
