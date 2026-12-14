@@ -1,9 +1,9 @@
 ---
-title: "How to Track Fitness Progress: 7 Proven Methods"
+title: "How to Track and Measure Fitness Progress: 7 Methods That Work"
 date: "2025-12-29"
-excerpt: "Learn how to track fitness progress with 7 proven methods. Why the scale fails, what to measure instead, and how technology makes tracking effortless."
+excerpt: "How to track and measure fitness progress, at the gym or at home: strength, measurements, photos, performance and consistency. Why the scale misleads you and what to measure instead."
 author: "The Forge Team"
-keywords: ["how to track fitness progress", "fitness tracking methods", "track workout progress", "body composition tracking", "progressive overload tracking"]
+keywords: ["how to track fitness progress", "how to measure fitness progress", "how to track workout progress at home", "fitness tracking methods", "track workout progress", "body composition tracking", "progressive overload tracking"]
 category: "fitness-technology"
 ---
 You've been hitting the gym consistently for two months. Three times a week, without fail. Your arms feel stronger. Your jeans fit differently. You can finally do those push-ups that used to leave you gasping on the floor.

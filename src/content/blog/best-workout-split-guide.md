@@ -17,7 +17,7 @@ This guide cuts through the noise. You'll learn what the research actually says 
 
 ## Key Takeaways
 
-- Training each muscle group 2-3 times per week is optimal for hypertrophy; the traditional once-a-week bro split is less efficient for most people
+- Training each muscle group 2-3 times per week is optimal for [hypertrophy](/blog/best-hypertrophy-programs-2026); the traditional once-a-week bro split is less efficient for most people
 - A 2024 meta-analysis found that split routines and full-body routines produce similar muscle growth when total weekly volume is matched
 - Choose your split based on available training days: 2-3 days = full-body, 4 days = upper/lower, 5 days = hybrid, 6 days = push/pull/legs
 - Beginners should start with full-body routines for the first year; complexity works against you early on

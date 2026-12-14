@@ -28,7 +28,7 @@ This guide covers everything you need to know about deloading: what it actually 
 
 ## What Is a Deload Week?
 
-A deload week is a planned period, typically five to seven days, where you intentionally reduce your training volume, intensity, or both. Think of it as scheduled recovery that allows your body to heal while maintaining the adaptations you've built through training.
+A deload week is a planned period, typically five to seven days, where you intentionally reduce your [training volume](/blog/how-to-calculate-training-volume), intensity, or both. Think of it as scheduled recovery that allows your body to heal while maintaining the adaptations you've built through training.
 
 Notice the word "planned" there. This isn't an injury forcing you to take time off or skipping the gym because you're feeling lazy. You're still training during a deload week, just at a reduced capacity that gives your body breathing room to recover.
 

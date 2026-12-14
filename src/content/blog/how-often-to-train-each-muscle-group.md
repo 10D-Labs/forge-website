@@ -15,7 +15,7 @@ What follows is the research, stripped of noise and tribal loyalty.
 
 ## Quick answer: How often should you train each muscle group?
 
-Train each muscle group 2-3 times per week for optimal muscle growth. [Research shows](https://pubmed.ncbi.nlm.nih.gov/30558493/) that when total weekly volume is equal, training frequency has minimal impact on hypertrophy. But splitting volume across 2-3 sessions per week allows you to accumulate more quality sets without excessive fatigue. Beginners can train more frequently (3-4x/week with lower volumes), while advanced lifters may need more recovery between sessions (2x/week with higher volumes).
+Train each muscle group 2-3 times per week for optimal muscle growth. [Research shows](https://pubmed.ncbi.nlm.nih.gov/30558493/) that when total weekly volume is equal, training frequency has minimal impact on [hypertrophy](/blog/best-hypertrophy-programs-2026). But splitting volume across 2-3 sessions per week allows you to accumulate more quality sets without excessive fatigue. Beginners can train more frequently (3-4x/week with lower volumes), while advanced lifters may need more recovery between sessions (2x/week with higher volumes).
 
 ## Training frequency vs. training volume: Know the difference
 

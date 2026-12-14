@@ -394,7 +394,7 @@ The question isn't "Can I afford training?" but rather "Can I afford to continue
 
 ## Affordable Alternatives to Traditional Personal Training
 
-If traditional training prices put professional guidance out of reach, several alternatives work well.
+If traditional training prices put professional guidance out of reach, several [alternatives](/blog/personal-trainer-alternatives) work well.
 
 **Group fitness classes** cost $15-$35 per class and provide professional coaching in a group setting. You don't get personalized programming, but you get expert-led workouts and community accountability. Unlimited monthly packages often cost $100-$200.
 

@@ -90,7 +90,7 @@ Fixing junk volume requires honest assessment and strategic adjustment.
 
 As Eric Helms puts it: "It's more practical to be on the lower side of volume, doing the minimum amount while still progressing rather than the maximum amount you can recover from."
 
-**Use RPE-based autoregulation.** [Research on RPE](https://pubmed.ncbi.nlm.nih.gov/29786623/) shows it allows training volume to adjust to your daily readiness. Feel great? Push closer to failure. Feel terrible? Back off. This prevents accumulating junk volume on days when your body can't handle your usual workload.
+**Use RPE-based autoregulation.** [Research on RPE](https://pubmed.ncbi.nlm.nih.gov/29786623/) shows it allows [training volume](/blog/how-to-calculate-training-volume) to adjust to your daily readiness. Feel great? Push closer to failure. Feel terrible? Back off. This prevents accumulating junk volume on days when your body can't handle your usual workload.
 
 ## Recovery determines your volume ceiling
 

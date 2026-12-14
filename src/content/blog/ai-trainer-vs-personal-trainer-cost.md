@@ -146,7 +146,7 @@ The best training program is the one you'll actually follow. For most people, AI
 
 Stop thinking about cost in isolation. Think about cost per outcome.
 
-**Budget under $100/month?** AI is your only realistic option for personalized guidance. The alternative is generic YouTube workouts or free apps that don't adapt to you. [Forge](https://forgetrainer.ai) delivers professional-level programming at a price that works for normal humans.
+**Budget under $100/month?** AI is your only realistic option for personalized guidance. The [alternative](/blog/personal-trainer-alternatives) is generic YouTube workouts or free apps that don't adapt to you. [Forge](https://forgetrainer.ai) delivers professional-level programming at a price that works for normal humans.
 
 **Budget $100-300/month?** You have options. Consider the hybrid model (AI + quarterly human check-ins) or online personal training if you value human interaction.
 

@@ -15,7 +15,7 @@ That's exactly what you're getting. This guide includes full 3-day and 6-day PPL
 
 This is the fork in the road. A 3-day PPL means you train push, pull, and legs once per week. Each muscle group gets hit once every seven days. A 6-day PPL runs the same three workouts twice, giving you two push days, two pull days, and two leg days per week.
 
-Training each muscle group twice weekly produces better results than once weekly for most people. The [research is clear on this](https://pubmed.ncbi.nlm.nih.gov/27102172/). A 2016 meta-analysis by Schoenfeld and colleagues found that training muscles 2x per week generates superior hypertrophy compared to 1x per week when volume is matched.
+Training each muscle group twice weekly produces better results than once weekly for most people. The [research is clear on this](https://pubmed.ncbi.nlm.nih.gov/27102172/). A 2016 meta-analysis by Schoenfeld and colleagues found that training muscles 2x per week generates superior [hypertrophy](/blog/best-hypertrophy-programs-2026) compared to 1x per week when volume is matched.
 
 Why? Muscle protein synthesis (the actual process of building new muscle) stays elevated for 36-48 hours after training in most people. If you crush chest on Monday and don't touch it again until next Monday, you're leaving six days of potential growth unstimulated.
 
@@ -345,7 +345,7 @@ The [research on junk volume](/blog/junk-volume-explained) shows that when you'r
 
 Six weeks into a 6-day PPL, you'll feel it. Your joints might ache. Weights that felt manageable now feel heavy. Sleep quality drops. Motivation tanks. These are signs you need a [deload week](/blog/deload-week-complete-guide).
 
-Every 6-8 weeks, reduce your training volume or intensity by 40-50% for one week. Keep the same exercises and frequency, just cut the sets in half or reduce the weight significantly. This gives your body a chance to fully recover and adapt to the accumulated stress.
+Every 6-8 weeks, reduce your [training volume](/blog/how-to-calculate-training-volume) or intensity by 40-50% for one week. Keep the same exercises and frequency, just cut the sets in half or reduce the weight significantly. This gives your body a chance to fully recover and adapt to the accumulated stress.
 
 Most people skip deloads because they fear losing progress. You won't. You'll come back stronger.
 

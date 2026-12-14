@@ -39,7 +39,7 @@ Here's where it gets interesting: your muscles adapt relatively quickly. Within 
 
 Research published in the [Journal of Strength and Conditioning Research](https://journals.lww.com/nsca-jscr/pages/default.aspx) consistently shows that trained individuals need progressive increases in training variables to continue making gains. Beginners can make progress with almost any consistent program (often called "newbie gains"), but even they will eventually plateau without progression.
 
-The hypertrophy equation is straightforward: mechanical tension plus metabolic stress plus muscle damage equals growth. Progressive overload ensures you're continually providing adequate mechanical tension, which research suggests is the primary driver of muscle hypertrophy.
+The [hypertrophy](/blog/best-hypertrophy-programs-2026) equation is straightforward: mechanical tension plus metabolic stress plus muscle damage equals growth. Progressive overload ensures you're continually providing adequate mechanical tension, which research suggests is the primary driver of muscle hypertrophy.
 
 ## Seven Methods to Apply Progressive Overload
 
@@ -65,7 +65,7 @@ Rep progression is also valuable when training at home with limited equipment. I
 
 Increasing total [training volume](/tools/training-volume-calculator) by adding sets is another effective strategy. You might start with 3 sets of an exercise and gradually work up to 4 or 5 sets over time.
 
-Research shows there's a dose-response relationship between training volume and muscle growth, up to a point. A [meta-analysis in the Journal of Sports Sciences](https://www.tandfonline.com/loi/rjsp20) found that performing at least 10 weekly sets per muscle group can drive additional hypertrophy compared to lower volumes.
+Research shows there's a dose-response relationship between [training volume](/blog/how-to-calculate-training-volume) and muscle growth, up to a point. A [meta-analysis in the Journal of Sports Sciences](https://www.tandfonline.com/loi/rjsp20) found that performing at least 10 weekly sets per muscle group can drive additional hypertrophy compared to lower volumes.
 
 However, more isn't always better. There's a threshold where additional sets lead to diminishing returns and increased recovery demands. Most people do well with 10 to 20 sets per muscle group per week when training for hypertrophy.
 

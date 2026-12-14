@@ -16,7 +16,7 @@ You know you need help with your workouts. You've watched enough form-check vide
 
 A personal trainer would fix this. But when [the average trainer costs $55 per hour](https://www.nasm.org/become-a-personal-trainer/personal-trainer-salary) and most people need 2-3 sessions weekly, you're looking at $440-660 per month. That's rent money. That's a car payment. That's not happening.
 
-The sticker price isn't your only option, though. Trainers negotiate. Gyms offer deals you don't know exist. And several legitimate alternatives provide real training guidance at prices that won't wreck your budget.
+The sticker price isn't your only option, though. Trainers negotiate. Gyms offer deals you don't know exist. And several legitimate [alternatives](/blog/personal-trainer-alternatives) provide real training guidance at prices that won't wreck your budget.
 
 These seven strategies won't magically make personal training free. But they can cut your costs by 50-90% while still getting the structure, accountability, and expertise you actually need.
 

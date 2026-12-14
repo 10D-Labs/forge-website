@@ -15,7 +15,7 @@ Program hopping is the fitness equivalent of constantly replanting a garden befo
 
 Program hopping means switching your workout routine before giving it adequate time to produce results. We're not talking about smart periodization or planned progression. We're talking about the restless abandonment of perfectly good programs in favor of whatever looks more promising this week.
 
-There's a difference between intelligent program changes and destructive hopping. Switching from a strength program to a hypertrophy focus after completing a 16-week cycle? That's smart training. Jumping from Starting Strength to 5/3/1 to German Volume Training in eight weeks because none of them felt right? That's hopping.
+There's a difference between intelligent program changes and destructive hopping. Switching from a strength program to a [hypertrophy](/blog/best-hypertrophy-programs-2026) focus after completing a 16-week cycle? That's smart training. Jumping from Starting Strength to 5/3/1 to German Volume Training in eight weeks because none of them felt right? That's hopping.
 
 Here's what makes program hopping so insidious: it feels productive. You're researching, learning, trying new things. You're not being lazy or complacent. But while you're busy switching programs, someone else is running the same basic routine you started with three months ago, and they're adding weight to the bar every week. They look different now. You look the same.
 

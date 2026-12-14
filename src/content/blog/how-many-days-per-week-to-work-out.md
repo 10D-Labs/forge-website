@@ -281,7 +281,7 @@ On the flip side, these indicators suggest you might benefit from adding another
 
 **Increasing gym restlessness:** You feel energized and ready to train again quickly after sessions, and rest days feel boring.
 
-**Stalled progress despite good nutrition and sleep:** You're doing everything right but not seeing the results you want, suggesting insufficient training volume.
+**Stalled progress despite good nutrition and sleep:** You're doing everything right but not seeing the results you want, suggesting insufficient [training volume](/blog/how-to-calculate-training-volume).
 
 **Completion of workouts well under time limits:** Your training sessions finish in 30-40 minutes when you have time for 60 minutes, suggesting room for more volume.
 

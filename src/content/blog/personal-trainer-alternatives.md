@@ -31,7 +31,7 @@ The best alternatives to hiring an in-person personal trainer ($300-500/month) a
 ## Key Takeaways
 
 - Personal trainers cost $300-500/month, but legitimate alternatives ranging from $0 to $200/month can deliver 70-90% of the value at 10-50% of the cost.
-- AI trainers ($5/month) sit in the middle ground between generic workout apps and human coaches, offering personalized adaptive programming and 24/7 availability.
+- AI trainers like Forge ($5/month) sit in the middle ground between generic workout apps and human coaches, offering personalized adaptive programming and 24/7 availability.
 - Group fitness classes ($109-150/month unlimited) provide social accountability and professional instruction but zero personalization for your specific goals.
 - Online coaching ($50-300/month) offers custom programming from real trainers at 50-80% less than in-person, but quality varies wildly and requires self-motivation.
 - Hybrid approaches (combining two or more alternatives) typically deliver the best results, such as an AI trainer for daily programming plus quarterly in-person form checks for $70/month total.
